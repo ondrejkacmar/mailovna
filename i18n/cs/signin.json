@@ -1,0 +1,44 @@
+{
+	"app/signin/actions.js": {
+		"Couldn't send the code. Try again in a minute.": "Kód se nepodařilo odeslat. Zkuste to za minutu znovu.",
+		"This sign-in link expired. Go back to the app and connect Mailovna again.": "Platnost přihlašovacího odkazu vypršela. Vraťte se do aplikace a připojte Mailovnu znovu.",
+		"This code is wrong or expired": "Kód je nesprávný nebo už neplatí",
+		"Enter a valid email": "Zadejte platný e-mail",
+		"Too many codes. Try again in 15 minutes.": "Příliš mnoho kódů. Zkuste to za 15 minut.",
+		"Too many codes today. Try again tomorrow.": "Dnes už jste si vyžádali příliš mnoho kódů. Zkuste to zítra.",
+		"Sign in with the address your invitation went to": "Přihlaste se adresou, na kterou přišla pozvánka",
+		"Did you mean {0}?": "Nemysleli jste {0}?",
+		"This email's domain can't receive email": "Doména tohoto e-mailu nepřijímá poštu",
+		"Enter the 6-digit code": "Zadejte šestimístný kód",
+		"Too many tries. Try again in 15 minutes.": "Příliš mnoho pokusů. Zkuste to za 15 minut."
+	},
+	"app/signin/page.js": {
+		"Sign in": "Přihlášení",
+		"Log in to Mailovna": "Přihlášení do Mailovny",
+		"Log in to Mailovna, or sign up, with Google or a code sent to your email.": "Přihlaste se nebo si založte účet přes Google či kódem, který vám pošleme na e-mail.",
+		"{0} invited you to work on it with them, as {1}. Sign in with the address your invitation went to.": "{0} vás zve ke spolupráci. Vaše role: {1}. Přihlaste se adresou, na kterou pozvánka přišla.",
+		"an admin": "správce",
+		"a member": "člen",
+		"Join {0}": "Přidejte se k {0}",
+		"Sign in to Mailovna": "Přihlášení do Mailovny",
+		"<0/>or<1/>": "<0/>nebo<1/>",
+		"Google sign-in failed. Try again.": "Přihlášení přes Google se nepodařilo. Zkuste to znovu.",
+		"This sign-in link expired. Go back to the app and connect Mailovna again.": "Platnost přihlašovacího odkazu vypršela. Vraťte se do aplikace a připojte Mailovnu znovu.",
+		"{0} wants to connect to your Mailovna account. Sign in first.": "{0} se chce připojit k vašemu účtu v Mailovně. Nejdřív se přihlaste.",
+		"Your account is deleted. Sign in within {0} days to restore it.": "Váš účet je smazaný. Pokud ho chcete obnovit, přihlaste se do {0} {0|dne|dnů|dnů}.",
+		"You're invited to a newsletter's team. Sign in with the address your invitation went to.": "Máte pozvánku do týmu newsletteru. Přihlaste se adresou, na kterou přišla.",
+		"Only the emails this server allows can sign in.": "Přihlásit se můžou jen povolené e-maily."
+	},
+	"components/FormSignin.jsx": {
+		"Email": "E-mail",
+		"Email me a code": "Poslat kód na e-mail",
+		"Enter the code sent to <0/>": "Zadejte kód, který jsme poslali na <0/>",
+		"Code": "Kód",
+		"Sign in": "Přihlásit se",
+		"Use another email": "Použít jiný e-mail",
+		"Sending…": "Posíláme…",
+		"Send a new code": "Poslat nový kód"
+	},
+	"components/BadgeLastUsed.jsx": { "Last used": "Naposledy" },
+	"components/ButtonSigninGoogle.jsx": { "<0/>Continue with Google": "<0/>Pokračovat přes Google" }
+}

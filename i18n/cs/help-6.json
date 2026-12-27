@@ -1,0 +1,39 @@
+{
+	"app/(site)/help/api-and-ai/page.js": { "API keys": "API klíče" },
+	"app/(site)/help/automations/page.js": { "Plans": "Tarify" },
+	"app/(site)/help/contacts/page.js": { "Active": "Aktivní", "Pending": "Čeká", "Dormant": "Spící", "Complained": "Stížnost" },
+	"app/(site)/help/list-cleanup/page.js": {
+		"Why it exists": "Proč existuje",
+		"How it works": "Jak funguje",
+		"The last-chance email": "Poslední výzva",
+		"Before you send": "Před odesláním",
+		"Spam domains and domains without mail": "Spamové domény a domény bez pošty",
+		"Domains that can’t receive email": "Domény, které nepřijímají poštu",
+		"List cleanup is always on.": "Čištění seznamu je vždy zapnuté.",
+		"List cleanup is on for new newsletters.": "U nových newsletterů je čištění seznamu zapnuté.",
+		"turn it off, or change": "ho vypnete nebo změníte"
+	},
+	"app/(site)/help/newsletters/page.js": { "General": "Obecné", "Signup forms": "Přihlašovací formuláře", "Design": "Vzhled", "Team": "Tým", "Notifications": "Oznámení" },
+	"app/(site)/help/notifications/page.js": { "Emails": "E-maily" },
+	"app/(site)/help/plans/page.js": {
+		"Plans": "Tarify",
+		"Monthly": "Měsíčně",
+		"Your first payment": "První platba",
+		"What counts as an email": "Co se počítá jako e-mail",
+		"What counts as a subscriber": "Co se počítá jako odběratel",
+		"At the limit": "Na limitu",
+		"Signup limits": "Limity přihlášení",
+		"Signup emails every 10 minutes": "E-maily po přihlášení za 10 minut",
+		"Confirmation emails a day": "Potvrzovací e-maily za den",
+		"API signups an hour": "Přihlášení přes API za hodinu",
+		"Form signups every 10 minutes": "Přihlášení formulářem za 10 minut",
+		"Without a plan": "Bez tarifu",
+		"Changing or canceling": "Změna a zrušení"
+	},
+	"app/(site)/help/sender-addresses/page.js": {
+		"The shared address": "Sdílená adresa",
+		"When a record changes": "Když se záznam změní",
+		"Switching to your domain": "Přechod na vlastní doménu",
+		"Removing a domain": "Odebrání domény"
+	}
+}

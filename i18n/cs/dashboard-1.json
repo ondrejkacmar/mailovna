@@ -1,0 +1,533 @@
+{
+	"components/ArticleHelp.jsx": {
+		"More articles": "Další články",
+		"Still stuck? <0>Chat with us</0> from your dashboard.": "Pořád si nevíte rady? <0>Napište nám</0>."
+	},
+	"components/AsideInvitation.jsx": {
+		"You're invited to work on {0}": "Máte pozvánku ke spolupráci na {0}",
+		"Joining as {0}": "Vaše role: {0}",
+		"invited you{0}": "vás zve{0}",
+		", from {0}": ", {0}",
+		"an admin": "správce",
+		"a member": "člen"
+	},
+	"components/BadgeMadeWith.jsx": {
+		"Made with <0>Mailovna</0>": "Vytvořeno v <0>Mailovně</0>"
+	},
+	"components/BannerBlocked.jsx": {
+		"Account blocked{0}<0/>": "Účet je zablokovaný{0}<0/>",
+		"Clean your list": "Vyčistit seznam",
+		"An admin can unblock it": "Odblokovat ho může správce"
+	},
+	"components/BannerPlan.jsx": {
+		"{0} a month": "{0} měsíčně",
+		"{0} fits your list, at {1}": "Vašemu seznamu stačí {0} za {1}",
+		"From {0}": "Od {0}",
+		"See plans<0/>": "Zobrazit tarify<0/>"
+	},
+	"components/BannerPlanEnding.jsx": {
+		"Your plan ends on {0}<0> · Then sending stops, and your website and forms go offline</0>": "Tarif končí {0}<0> · Potom se zastaví odesílání a vypne web i formuláře</0>"
+	},
+	"components/BannerUsage.jsx": {
+		"<0/> {0} Campaigns can't go out either.": "<0/> {0} Kampaně také nemůžou odejít.",
+		"You have {0} subscribers and your plan allows {1}. Campaigns can't go out until you upgrade.": "Máte {0} odběratelů, ale tarif jich dovoluje {1}. Kampaně nemůžou odejít, dokud nepřejdete na vyšší tarif.",
+		"This month's emails are used up. Campaigns can't go out until you upgrade or the month resets.": "E-maily na tento měsíc jsou vyčerpané. Kampaně můžou odejít s vyšším tarifem, nebo až začne nové období.",
+		"You've sent {0} of your {1} emails this month.": "Tento měsíc jste odeslali {0} z {1} e-mailů."
+	},
+	"components/BarContactSelection.jsx": {
+		"Selected contacts": "Vybrané kontakty",
+		"Clear selection": "Zrušit výběr",
+		"{0} selected": "Vybráno: {0}",
+		"<0/>Remove tags": "<0/>Odebrat štítky"
+	},
+	"components/BarSave.jsx": {
+		"You have unsaved changes": "Máte neuložené změny",
+		"Unsaved": "Neuloženo",
+		"Leave without saving your changes?": "Odejít bez uložení změn?"
+	},
+	"components/BlockCallout.jsx": {
+		"Box color: {0}": "Barva rámečku: {0}",
+		"Box color": "Barva rámečku",
+		"<0/>Remove the box, keep its content": "<0/>Odebrat rámeček, obsah ponechat"
+	},
+	"components/BlockHtml.jsx": {
+		"Delete HTML block": "Smazat blok HTML",
+		"Paste or type HTML": "Vložte nebo napište HTML",
+		"Nothing to show: scripts, forms and frames are removed": "Není co zobrazit, skripty, formuláře a rámy se odstraňují",
+		"Add HTML": "Přidat HTML",
+		"Use inline styles: scripts, forms and style tags are removed. <0/>": "Používejte inline styly, skripty, formuláře a značky style se odstraňují. <0/>",
+		"HTML block": "Blok HTML"
+	},
+	"components/BlockPrompt.jsx": {
+		"Prompt": "Zadání pro AI",
+		"Show less": "Zobrazit méně"
+	},
+	"components/BlockSection.jsx": {
+		"Pick who sees this section": "Vyberte, kdo sekci uvidí",
+		"Who sees this section": "Kdo sekci uvidí",
+		"Everyone except them<0/>": "Všichni kromě nich<0/>",
+		"Show it in": "Zobrazit",
+		"Add a version for {0}": "Přidat verzi pro {0}",
+		"Remove the section, keep its content": "Odebrat sekci, obsah ponechat",
+		"How sections work": "Jak fungují sekce",
+		"Readers tagged": "Čtenáři se štítkem",
+		"Loading tags…": "Načítáme štítky…",
+		"No tags yet. <0>Tagging contacts</0>": "Zatím žádné štítky. <0>Jak označovat kontakty</0>",
+		"Readers in a segment": "Čtenáři v segmentu",
+		"No segments yet. <0/>": "Zatím žádné segmenty. <0/>",
+		"Add segments": "Přidat segmenty",
+		"them": "ně"
+	},
+	"components/BlockVideo.jsx": {
+		"Couldn't add the video, try again": "Video se nepodařilo přidat, zkuste to znovu",
+		"Change video link": "Změnit odkaz na video",
+		"Delete video": "Smazat video",
+		"Paste a YouTube or Vimeo link": "Vložte odkaz z YouTube nebo Vimea",
+		"Video link": "Odkaz na video",
+		"{0}Add video": "{0}Přidat video",
+		"Delete video block": "Smazat blok s videem"
+	},
+	"components/ButtonAddContact.jsx": {
+		"<0/>Add contact": "<0/>Přidat kontakt"
+	},
+	"components/ButtonAssistantListing.jsx": {
+		"<0/>Add to {0}<1/>": "<0/>Přidat do {0}<1/>"
+	},
+	"components/ButtonCheckDomain.jsx": {
+		"Everything is in place": "Všechno je na místě"
+	},
+	"components/ButtonClickMap.jsx": {
+		"<0/>Click map": "<0/>Mapa kliknutí"
+	},
+	"components/ButtonMergeTag.jsx": {
+		"Copy {0}": "Kopírovat {0}",
+		"Type it in an email to print it": "Napište ho do e-mailu a doplní se hodnota"
+	},
+	"components/ButtonNewCampaign.jsx": {
+		"New": "Nová"
+	},
+	"components/ButtonNotifications.jsx": {
+		"Notifications, {0} unread": "Oznámení, nepřečtená: {0}",
+		"Notifications": "Oznámení",
+		"{0} new": "Nová: {0}",
+		"Clear all": "Vymazat vše",
+		"{0}Show older": "{0}Zobrazit starší",
+		"New:": "Nové:",
+		"No notifications": "Žádná oznámení",
+		"A paused campaign, a finished import or anything else that needs you shows up here. <0/>": "Najdete tu pozastavené kampaně, dokončené importy a všechno, co vyžaduje vaši pozornost. <0/>"
+	},
+	"components/ButtonPeriod.jsx": {
+		"Period": "Období",
+		"Last days": "Poslední dny",
+		"Custom range": "Vlastní období"
+	},
+	"components/ButtonRevoke.jsx": {
+		"Revoke": "Zneplatnit"
+	},
+	"components/ButtonsContacts.jsx": {
+		"<0/>Segments": "<0/>Segmenty",
+		"<0/>Fields": "<0/>Pole",
+		"<0/>Add contacts": "<0/>Přidat kontakty",
+		"<0/>Contact fields": "<0/>Pole kontaktů",
+		"<0/>How contacts work<1/>": "<0/>Jak fungují kontakty<1/>"
+	},
+	"components/ButtonsSegment.jsx": {
+		"<0/>Edit": "<0/>Upravit",
+		"<0/>Delete segment": "<0/>Smazat segment",
+		"<0/>How segments work<1/>": "<0/>Jak fungují segmenty<1/>",
+		"Delete this segment?": "Smazat tento segment?",
+		"<0/> goes, but its contacts stay. Campaigns sent to it keep their reports.": "<0/> zmizí, jeho kontakty ale zůstanou. Kampaním, které na něj odešly, zůstanou i přehledy."
+	},
+	"components/BylineAuthor.jsx": {
+		"By <0/>": "Autor: <0/>"
+	},
+	"components/CanvasAutomation.jsx": {
+		"An automation has {0} emails at most": "Automatizace může mít nejvýš {0} e-mailů",
+		"An automation has {0} steps at most": "Automatizace může mít nejvýš {0} kroků",
+		"Conditions go {0} deep at most": "Podmínky jde vnořit nejvýš do {0} úrovní",
+		"Add this one higher up the path.": "Přidejte ji výš v cestě.",
+		"And {0} more to fix before it can go on.": "Před spuštěním je potřeba opravit ještě {0}.",
+		"Your welcome email is off: its first email welcomes new subscribers now.": "Uvítací e-mail je vypnutý, nové odběratele teď vítá první e-mail automatizace.",
+		"An email is in review: the people who reach it wait until it's approved.": "Jeden e-mail kontrolujeme. Kdo se k němu dostane, počká na schválení.",
+		"Automation on": "Automatizace je zapnutá",
+		"Everyone it starts for from now on gets its emails.": "Její e-maily dostane každý, pro koho se od teď spustí.",
+		"Automation off": "Automatizace je vypnutá",
+		"Nobody new enters, and the people in it wait where they are.": "Nikdo nový se nepřidá a lidé uvnitř počkají tam, kde jsou.",
+		"Back to automations": "Zpět na automatizace",
+		"Saving…": "Ukládáme…",
+		"{0}Turn off": "{0}Vypnout",
+		"{0}Turn on": "{0}Zapnout",
+		"<0/>Delete automation": "<0/>Smazat automatizaci",
+		"<0/>It turned itself off: {0}. The people in it wait where they are until you turn it back on.": "<0/>Sama se vypnula: {0}. Lidé uvnitř počkají, dokud ji zase nezapnete.",
+		"Delete this condition?": "Smazat tuto podmínku?",
+		"Its branches go with it: {0}. The people waiting in them reach the end of their path.": "Zmizí i její větve: {0}. Lidem, kteří v nich čekají, cesta skončí.",
+		"Delete this automation?": "Smazat tuto automatizaci?",
+		"Save the email first": "Nejdřív uložte e-mail",
+		"Drag onto the path, or click": "Přetáhněte do cesty, nebo klikněte",
+		"Add {0}": "Přidat: {0}",
+		"{0} things to fix": "K opravě: {0}",
+		"Fit the whole automation": "Zobrazit celou automatizaci",
+		"Redo": "Znovu",
+		"Gets the tag “{0}”": "Dostane štítek „{0}“",
+		"Clicks a link to {0}": "Klikne na odkaz na {0}",
+		"One contact at a time, by hand or API": "Po jednom kontaktu, ručně nebo přes API",
+		"In any of your issues": "V kterémkoli e-mailu",
+		"Any link in any of your issues": "Kterýkoli odkaz v kterémkoli e-mailu",
+		"From their page, or through the API": "Z jejich stránky, nebo přes API",
+		"Once they confirm their address": "Jakmile potvrdí svou adresu",
+		"As soon as they sign up": "Hned po přihlášení",
+		"Only people in “{0}”": "Jen lidé v segmentu „{0}“",
+		"Add a step here": "Přidat sem krok",
+		"It stops, and the {0} {1} on their way through it get none of its next emails. The emails it sent stay on each contact's page.": "Zastaví se a lidé, kteří jí právě procházejí ({0}), už další e-maily nedostanou. Odeslané e-maily zůstanou na stránce každého kontaktu."
+	},
+	"components/CardAddContacts.jsx": {
+		"No contacts yet": "Zatím žádné kontakty",
+		"Add them in one of three ways.": "Přidat je můžete třemi způsoby.",
+		"Import your list": "Importujte svůj seznam",
+		"Import a CSV from beehiiv, Substack or Mailchimp.": "Nahrajte CSV z Ecomailu, SmartEmailingu nebo Emailkampane.cz.",
+		"Add them with the API": "Přidejte je přes API",
+		"Sign people up from your site or app, one request each.": "Přihlašujte lidi ze svého webu nebo aplikace, každého jedním požadavkem.",
+		"Request": "Požadavek",
+		"Paste a signup form on your site, blog or link page.": "Vložte formulář na web, blog nebo stránku s odkazy.",
+		"<0/>Set up the form": "<0/>Nastavit formulář",
+		"Trying it out? Add yourself as a contact.": "Jen zkoušíte? Přidejte jako kontakt sebe."
+	},
+	"components/CardBlockCleanup.jsx": {
+		"Review asked on {0}": "O kontrolu požádáno {0}",
+		"Clean your list, then ask for a review": "Vyčistěte seznam a požádejte o kontrolu",
+		"{0} never opened, clicked or confirmed anything.": "{0} nikdy nic neotevřelo, nekliklo ani nepotvrdilo.",
+		"No active contact who joined over a month ago is left without opening, clicking or confirming.": "Všechny aktivní kontakty starší než měsíc už něco otevřely, klikly nebo potvrdily.",
+		"What to clean": "Co vyčistit",
+		"{0}Mark them dormant": "{0}Označit je jako spící",
+		"Ask again": "Požádat znovu",
+		"Ask for a review": "Požádat o kontrolu",
+		"Review asked": "O kontrolu je požádáno",
+		"Ask for a review?": "Požádat o kontrolu?",
+		"A person looks at what you cleaned. You get an email once it's unblocked.": "Na provedené čištění se podívá člověk. Až účet odblokujeme, přijde vám e-mail.",
+		"What you changed": "Co jste změnili",
+		"What you changed (optional)": "Co jste změnili (nepovinné)"
+	},
+	"components/CardImports.jsx": {
+		"Importing {0}": "Importujeme {0}",
+		"Import of {0} stopped": "Import {0} se zastavil",
+		"Imported {0}": "Importováno: {0}",
+		"Left out<0/>": "Vynecháno<0/>",
+		"{0} already there": "{0} už v seznamu",
+		"{0} left out": "{0} vynecháno",
+		"Receiving the file: {0} of {1} rows": "Nahráváme soubor: {0} z {1} řádků",
+		"{0} of {1} rows": "{0} z {1} řádků",
+		"Imported {0} new {1}": "Nově importováno: {0}"
+	},
+	"components/CardInboxCheck.jsx": {
+		"Get Mailovna's emails in your inbox": "Ať vám e-maily od Mailovny chodí do schránky",
+		"Mailovna only emails you when it matters, like a campaign that needs you or your summary. Never marketing.": "Mailovna píše, jen když je to důležité, třeba kvůli kampani nebo souhrnu. Reklamu neposílá.",
+		"Sent to {0}": "Odesláno na {0}",
+		"Reply to it with anything, like “got it”": "Odpovězte na něj čímkoli, třeba „mám to“",
+		"Not in your inbox? Look in your other folders and move it to your inbox.": "Není v doručené poště? Podívejte se do dalších složek a přesuňte ho tam.",
+		"{0}Send again": "{0}Odeslat znovu",
+		"Send yourself an email": "Pošlete si e-mail",
+		"From Mailovna, to the address you sign in with.": "Od Mailovny na adresu, kterou se přihlašujete.",
+		"{0}Send me an email": "{0}Poslat mi e-mail",
+		"Reply to it with anything": "Odpovězte na něj čímkoli"
+	},
+	"components/CardIssueHold.jsx": {
+		"Sending goes on by itself once it's done, and you'll get an email.": "Po kontrole bude odesílání samo pokračovat a přijde vám e-mail.",
+		"Your sending is in review": "Vaše odesílání kontrolujeme",
+		"This issue is in review": "Tento e-mail kontrolujeme",
+		"{0} issues are in review": "Kontrolujeme e-mail: {0}",
+		"An issue is in review": "Jeden e-mail kontrolujeme"
+	},
+	"components/CardLocation.jsx": {
+		"Location": "Poloha",
+		"Where they signed up from": "Odkud se přihlásil",
+		"Where they first clicked from": "Odkud poprvé klikl",
+		"No location yet": "Poloha zatím není známá",
+		"It shows once they sign up, confirm or click a link in your emails.": "Ukáže se, až se kontakt přihlásí, potvrdí odběr nebo klikne na odkaz v e-mailu."
+	},
+	"components/CardPageViews.jsx": {
+		"Best day": "Nejlepší den",
+		"Page views": "Zobrazení stránky",
+		"Once per reader a day{0}": "Každý čtenář jednou denně{0}",
+		", and day by day since {0}": ", po dnech od {0}"
+	},
+	"components/CardPublishedPage.jsx": {
+		"View page": "Zobrazit stránku",
+		"<0/>Pinned": "<0/>Připnuto",
+		"<0/>View": "<0/>Zobrazit"
+	},
+	"components/CardSenderReview.jsx": {
+		"We look at new newsletters before they send because we care about your deliverability: when something could be better, we hold your issues first.": "Nové newslettery si před odesláním prohlížíme, protože nám záleží na doručitelnosti. Když jde něco zlepšit, e-mail nejdřív podržíme.",
+		"Learn why": "Proč to děláme",
+		"A few questions about {0}": "Pár otázek k newsletteru {0}",
+		"To finish its review, we'd like to know a bit more from its owner, who answers on their overview.": "K dokončení kontroly potřebujeme pár informací od majitele. Odpoví na svém přehledu.",
+		"Thanks, we're reading your answers": "Děkujeme, odpovědi právě čteme",
+		"We're checking {0}": "Kontrolujeme {0}",
+		"It's a quick look before its issues go out, which usually takes a few minutes. There's nothing to do meanwhile: they go out on their own once it's done, and we'll email you if we need anything.": "Než e-maily odejdou, rychle se na newsletter podíváme, obvykle to trvá pár minut. Nic dělat nemusíte. Po kontrole odejdou samy, a kdybychom něco potřebovali, napíšeme vám.",
+		"{0} can't send for now": "{0} zatím nemůže odesílat",
+		"{0} Its issues stay unsent, and we're happy to talk about it in the chat.": "{0} E-maily zůstávají neodeslané. Rádi to s vámi probereme.",
+		"It doesn't follow Mailovna's acceptable use policy.": "Newsletter neodpovídá pravidlům používání Mailovny.",
+		"{0} is in review": "{0} kontrolujeme"
+	},
+	"components/CardSignupHold.jsx": {
+		"Signup emails are in review": "E-maily pro nové odběratele kontrolujeme"
+	},
+	"components/CardSubscription.jsx": {
+		"Free {0} plan from Mailovna": "Tarif {0} zdarma od Mailovny",
+		"Ends {0}": "Končí {0}",
+		"per year": "za rok",
+		"per month": "za měsíc",
+		"Not billed while blocked": "Při zablokování se neplatí",
+		"Ends {0} unless unblocked": "Končí {0}, pokud účet neodblokujeme",
+		"Renews {0}": "Obnoví se {0}",
+		"Your last payment failed. Update your card in billing to keep sending.": "Poslední platba neprošla. Aktualizujte kartu v Platbách, ať můžete dál odesílat."
+	},
+	"components/CardSummaryEmail.jsx": {
+		"Summary emails turned off": "Souhrnné e-maily jsou vypnuté",
+		"You'll get it {0}": "Bude chodit {0}",
+		"How often": "Jak často",
+		"The address you sign in with.": "Adresa, kterou se přihlašujete.",
+		"Every morning at {0} AM, your time, with yesterday's numbers. Days with no news are skipped.": "Každé ráno v {0}:00 vašeho času se včerejšími čísly. Dny bez novinek přeskočíme.",
+		"Every Monday at {0} AM, your time: last week's subscribers and your latest issue.": "Každé pondělí v {0}:00 vašeho času: odběratelé za minulý týden a poslední e-mail.",
+		"Mailovna won't send you summaries of this newsletter.": "Souhrny k tomuto newsletteru vám Mailovna nebude posílat.",
+		"Daily": "Denně",
+		"Weekly": "Týdně"
+	},
+	"components/CardTips.jsx": {
+		"Tips for more opens": "Tipy pro víc otevření"
+	},
+	"components/CardUsage.jsx": {
+		"Resets {0}": "Nové období od {0}",
+		"All newsletters": "Všechny newslettery",
+		"of {0}": "z {0}"
+	},
+	"components/CardWebPage.jsx": {
+		"Same as the subject": "Stejný jako předmět",
+		"Same as the preview text": "Stejný jako text náhledu",
+		"{0} saved": "Uloženo: {0}"
+	},
+	"components/ChartOpens.jsx": {
+		"Peak": "Nejvíc",
+		"No opens yet": "Zatím žádná otevření",
+		"{0} day{1}": "{0} {0|den|dny|dnů}",
+		"{0} h after": "{0} h poté",
+		"first {0} days": "prvních {0} dní",
+		"first {0} hours": "prvních {0} hodin",
+		"{0} opens and {1} clicks in the {2} after sending{3}": "Otevření: {0}, prokliky: {1}, období po odeslání: {2}{3}",
+		", most opens at {0}": ", nejvíc otevření: {0}"
+	},
+	"components/ChartPageViews.jsx": {
+		"Views": "Zobrazení",
+		"To come": "Teprve přijde",
+		"{0} page views from {1} to {2}": "Zobrazení stránky od {1} do {2}: {0}",
+		"Each day's views show here as readers open the page": "Až čtenáři stránku otevřou, uvidíte tu zobrazení po dnech"
+	},
+	"components/ChartSends.jsx": {
+		"{0} emails sent": "Odeslané e-maily: {0}",
+		"No emails sent in this period": "V tomto období neodešel žádný e-mail"
+	},
+	"components/ChartSubscribers.jsx": {
+		"Joined": "Přibylo",
+		"Subscribers from {0} to {1}: {2} to {3}": "Odběratelé od {0} do {1}: z {2} na {3}"
+	},
+	"components/CheckboxContact.jsx": {
+		"Select {0}": "Vybrat {0}",
+		"Select all contacts": "Vybrat všechny kontakty"
+	},
+	"components/DialogAddContact.jsx": {
+		"Add a contact": "Přidat kontakt",
+		"They join <0/> right away, with no confirmation email.": "Zapíše se do <0/> hned, bez potvrzovacího e-mailu.",
+		"<0/>This person agreed to get my emails": "<0/>Tato osoba souhlasila, že jí můžu psát"
+	},
+	"components/DialogAddContacts.jsx": {
+		"Import a CSV": "Importovat CSV",
+		"Your list from another app": "Seznam z jiné aplikace",
+		"With the API": "Přes API",
+		"Sign people up from your code": "Přihlašování z vlastního kódu",
+		"Readers sign up on their own": "Čtenáři se přihlásí sami",
+		"By hand": "Ručně",
+		"One person at a time": "Po jednom"
+	},
+	"components/DialogCampaignName.jsx": {
+		"Internal name saved": "Interní název je uložený",
+		"Internal name removed": "Interní název je odebraný",
+		"Set internal name": "Nastavit interní název",
+		"Internal name": "Interní název",
+		"Use the subject": "Použít předmět"
+	},
+	"components/DialogChangePlan.jsx": {
+		"<0/>Change plan": "<0/>Změnit tarif",
+		"Change plan": "Změnit tarif"
+	},
+	"components/DialogContactDetails.jsx": {
+		"Contact saved": "Kontakt je uložený",
+		"<0/>. In your emails, what's on the right of a field, like {0}, prints their value.": "<0/>. Značka vpravo od pole, třeba {0}, v e-mailu doplní jeho hodnotu.",
+		"Jane": "Jana"
+	},
+	"components/DialogContactFields.jsx": {
+		"Contact fields": "Pole kontaktů",
+		"Every contact has a first name and tags. Add your own, like a company or a birthday. In your emails, a field between double braces prints each reader's own value:": "Každý kontakt má jméno a štítky. Přidejte si vlastní pole, třeba firmu nebo narozeniny. Pole ve dvojitých složených závorkách v e-mailu doplní hodnotu každého čtenáře:",
+		"You write": "Napíšete",
+		"Hi {0},": "Dobrý den, {0},",
+		"{0} gets": "{0} dostane",
+		"New field, e.g. Company": "Nové pole, např. Firma",
+		"Field name": "Název pole",
+		"Add field": "Přidat pole"
+	},
+	"components/DialogContactTags.jsx": {
+		"Tags saved": "Štítky jsou uložené",
+		"<0/>. Tags are labels like vip or customer, to filter your list and build segments. Unlike fields, they never show in emails.": "<0/>. Štítky jako vip nebo zákazník slouží k filtrování seznamu a tvorbě segmentů. Na rozdíl od polí se v e-mailech nikdy neukážou."
+	},
+	"components/DialogContactsApi.jsx": {
+		"Add contacts with the API": "Přidávání kontaktů přes API",
+		"Sign people up to <0/> from your site or app, one request each. A key with the Signups only level can add contacts and nothing else, so it's safe in your site's code.": "Přihlašujte lidi do <0/> ze svého webu nebo aplikace, každého jedním požadavkem. Klíč s úrovní Jen přihlášení odběru umí jen přidávat kontakty, takže může být i v kódu webu.",
+		"Request": "Požadavek"
+	},
+	"components/DialogCreateApiKey.jsx": {
+		"<0/>New": "<0/>Nový",
+		"Copy your key": "Zkopírujte si klíč",
+		"It is shown once. It can only add contacts, so it can go in your website's code.": "Zobrazí se jen jednou. Umí jen přidávat kontakty, takže může být v kódu webu.",
+		"It is shown once. Keep it on a server or in your AI assistant's settings, never in a web page.": "Zobrazí se jen jednou. Uložte ho na server nebo do nastavení AI asistenta, nikdy ne do webové stránky.",
+		"Copy key": "Zkopírovat klíč",
+		"New API key": "Nový API klíč",
+		"For the REST API and the MCP server.": "Pro REST API a MCP server.",
+		"Name, e.g. Website signups": "Název, např. Přihlášení z webu",
+		"Create": "Vytvořit",
+		"Everything the dashboard does: campaigns, contacts, domains, billing. For scripts and AI assistants.": "Všechno, co umí administrace: kampaně, kontakty, domény, platby. Pro skripty a AI asistenty.",
+		"Adds contacts and nothing else, for signup forms on your website.": "Umí jen přidávat kontakty, pro formuláře na webu.",
+		"What you do on {0} in the dashboard. For scripts and AI assistants.": "Všechno, co v administraci děláte pro {0}. Pro skripty a AI asistenty."
+	},
+	"components/DialogCropImage.jsx": {
+		"Crop the {0}": "Oříznout: {0}",
+		"Drag it into place and zoom until it fits the square.": "Posuňte obrázek a přibližte ho tak, aby vyplnil čtverec.",
+		"Couldn't open this image. Try another one.": "Obrázek se nepodařilo otevřít. Zkuste jiný.",
+		"Zoom": "Přiblížení"
+	},
+	"components/DialogDeleteAccount.jsx": {
+		"New code sent to {0}": "Nový kód odešel na {0}",
+		"Delete your account?": "Smazat účet?",
+		"It stops at once: you're signed out everywhere, API keys and connected apps stop working, and nothing more is sent.": "Účet přestane fungovat hned. Všude vás odhlásíme, API klíče a připojené aplikace přestanou fungovat a nic dalšího neodejde.",
+		"In {0} days, its newsletters, contacts, campaigns and images are deleted for good. Sign in before then to restore it.": "Za {0} {0|den|dny|dnů} se natrvalo smažou newslettery, kontakty, kampaně i obrázky. Když se do té doby přihlásíte, účet obnovíte.",
+		"Email me a code": "Poslat kód na e-mail",
+		"Confirm it's you": "Potvrďte, že jste to vy",
+		"Enter the code sent to <0/>, then type your email address.": "Zadejte kód, který jsme poslali na <0/>, a pak svou e-mailovou adresu.",
+		"Code": "Kód",
+		"Sending…": "Posíláme…",
+		"Send a new code": "Poslat nový kód"
+	},
+	"components/DialogDeleteContacts.jsx": {
+		"{0} deleted": "Smazáno: {0}",
+		"They leave your contacts with their history, and it can't be undone. Those who unsubscribed, bounced or complained stay blocked, so adding them again won't email them.": "Zmizí z kontaktů i s historií a nejde to vrátit. Kdo se odhlásil, má nedoručitelnou adresu nebo si stěžoval, zůstane blokovaný a ani po novém přidání mu nic nepřijde."
+	},
+	"components/DialogDiscardCampaign.jsx": {
+		"Campaign discarded, it won't go out": "Kampaň je zahozená a neodejde",
+		"Draft discarded": "Koncept je zahozený",
+		"Discard this issue?": "Zahodit tento e-mail?",
+		"Discard this scheduled campaign?": "Zahodit naplánovanou kampaň?",
+		"Discard this draft?": "Zahodit tento koncept?",
+		"will leave your campaigns and won’t go out, even after approval. Your newsletter’s review stays the same.": "zmizí z kampaní a neodejde ani po schválení. Na kontrole newsletteru se nic nemění.",
+		"won't go out on {0} and leaves your campaigns.": "{0} neodejde a zmizí z kampaní.",
+		"leaves your campaigns. Nothing is sent.": "zmizí z kampaní. Nic se neodešle."
+	},
+	"components/DialogImagePicker.jsx": {
+		"Choose an image": "Vyberte obrázek",
+		"Upload one, or use an image you uploaded before.": "Nahrajte nový, nebo použijte některý z dřívějších.",
+		"Drop an image here or click to upload": "Přetáhněte sem obrázek, nebo klikněte a nahrajte ho",
+		"Uploading…": "Nahráváme…",
+		"Couldn't load your images": "Obrázky se nepodařilo načíst",
+		"No images yet": "Zatím žádné obrázky",
+		"The images you upload show here, ready to use again.": "Nahrané obrázky tu najdete a můžete je použít znovu.",
+		"Uploaded before": "Dříve nahrané",
+		"Image uploaded {0}": "Obrázek nahraný {0}",
+		"{0}Show more": "{0}Zobrazit další"
+	},
+	"components/DialogInviteMember.jsx": {
+		"<0/>Invite": "<0/>Pozvat",
+		"Invitation sent to {0}": "Pozvánka odešla na {0}",
+		"Invite to your team": "Pozvat do týmu",
+		"They get an email with a link that works for {0} days, and sign in with this address to join.": "Přijde e-mail s odkazem, který platí {0} {0|den|dny|dnů}. K připojení je potřeba přihlásit se touto adresou.",
+		"Send invitation": "Odeslat pozvánku"
+	},
+	"components/DialogNewAutomation.jsx": {
+		"Use a template": "Použít šablonu",
+		"New automation": "Nová automatizace"
+	},
+	"components/DialogNewCampaign.jsx": {
+		"Copy a campaign": "Zkopírovat kampaň",
+		"New campaign": "Nová kampaň"
+	},
+	"components/DialogPreviewWebPage.jsx": {
+		"Web page preview": "Náhled webové stránky"
+	},
+	"components/DialogRemoveDomain.jsx": {
+		"Newsletters can't send from it anymore. You can add it again later.": "Newslettery z ní už nebudou moct odesílat. Později ji můžete přidat znovu."
+	},
+	"components/DialogSearch.jsx": {
+		"Close search": "Zavřít hledání",
+		"Search can't load right now. Try again in a moment.": "Hledání se teď nepodařilo načíst. Zkuste to za chvíli.",
+		"Loading…": "Načítáme…",
+		"No results for “<0/>”.": "Pro „<0/>“ jsme nic nenašli.",
+		"Browse the help center": "Procházet nápovědu",
+		"Results": "Výsledky",
+		"Suggestions": "Návrhy",
+		"<0/><1/> to move": "<0/><1/> pohyb",
+		"<0/> to open": "<0/> otevřít",
+		"<0>esc</0> to close": "<0>esc</0> zavřít"
+	},
+	"components/DialogSegmentContacts.jsx": {
+		"New segment of {0}": "Nový segment: {0}",
+		"Send campaigns to them only, and see how they read. <0/>": "Posílejte kampaně jen jim a sledujte, jak čtou. <0/>",
+		"They get the tag <0/>, which the segment picks: tag anyone else later to add them.{0}": "Dostanou štítek <0/>, podle kterého je segment vybírá. Další lidi přidáte stejným štítkem.{0}",
+		"They get its name as a tag, which the segment picks: tag anyone else later to add them.": "Jako štítek dostanou název segmentu a ten je podle něj vybírá. Další lidi přidáte stejným štítkem.",
+		"Create segment": "Vytvořit segment"
+	},
+	"components/DialogSendMore.jsx": {
+		"Next step started": "Další krok začal",
+		"<0/>Send to more": "<0/>Odeslat dalším",
+		"{0} got it so far. The next most engaged contacts get it, and nobody receives it twice.": "Zatím ho dostalo {0}. Teď přijde dalším nejaktivnějším kontaktům a nikdo ho nedostane dvakrát.",
+		"How many more": "Kolika dalším"
+	},
+	"components/DialogSendTest.jsx": {
+		"Test sent to {0}": "Test odešel na {0}",
+		"Up to {0} addresses, separated by commas": "Nejvýš {0} adres oddělených čárkou",
+		"Your team's addresses, up to {0}, separated by commas": "Adresy vašeho týmu, nejvýš {0}, oddělené čárkou",
+		"<0/>Save as my default test {0}": "<0/>Uložit jako výchozí pro testy",
+		"<0/>Send": "<0/>Odeslat"
+	},
+	"components/DialogTagContacts.jsx": {
+		"{0} tagged": "Štítek dostalo {0}",
+		"Tags taken off {0}": "Štítky odebrány: {0}",
+		"They already had these tags": "Tyto štítky už měli",
+		"None of them had these tags": "Tyto štítky nikdo z nich neměl",
+		"Add tags to {0}": "Přidat štítky: {0}",
+		"Remove tags from {0}": "Odebrat štítky: {0}",
+		"They keep the tags they have. Tags are labels like vip or customer, to filter your list and build segments.": "Dosavadní štítky jim zůstanou. Štítky jako vip nebo zákazník slouží k filtrování seznamu a tvorbě segmentů.",
+		"Their other tags stay.": "Ostatní štítky zůstanou.",
+		"Their tags": "Jejich štítky",
+		"Add tags": "Přidat štítky",
+		"Remove tags": "Odebrat štítky"
+	},
+	"components/DialogUnpublishCampaign.jsx": {
+		"Removed from your website": "Odebráno z webu",
+		"Remove this issue from your website?": "Odebrat tento e-mail z webu?",
+		"leaves your website and your campaigns. It went out on the web only.": "zmizí z webu i z kampaní. Vyšlo jen na webu.",
+		"leaves your website, and the Read online link in its emails stops working. It stays in your campaigns as email only.": "zmizí z webu a odkaz Přečíst na webu v jeho e-mailech přestane fungovat. V kampaních zůstane jako e-mail."
+	},
+	"components/EditorEmail.jsx": {
+		"<0/>Add the button": "<0/>Přidat tlačítko"
+	},
+	"components/EditorRich.jsx": {
+		"Heading": "Nadpis",
+		"Write, or press / for commands": "Pište, nebo stiskněte / pro příkazy"
+	},
+	"components/CampaignReport.jsx": {
+		"{0} came after {1}.": "Později než za {1}: {0}."
+	},
+	"components/BadgeViews.jsx": {
+		"{0} {1} read this": "Přečteno: {0}"
+	},
+	"components/DialogImportContacts.jsx": {
+		"Import {0} {1}": "Importovat ({0})",
+		", {0} unique valid {1}": ", platných adres: {0}",
+		"{0} {1} {2}, like {3}<0/>": "Neimportované sloupce: {0}, např. {3}<0/>"
+	}
+}

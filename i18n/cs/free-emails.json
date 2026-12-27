@@ -1,0 +1,42 @@
+{
+	"lib/account-state.js": {
+		"{0} left": "Zbývá {0}",
+		"You have {0} subscribers and free emails go to a list of {1} at most. Pick a plan to send.": "Máte {0} {0|odběratele|odběratele|odběratelů} a e-maily zdarma platí pro seznam nejvýš {1} odběratelů. K odeslání si vyberte tarif.",
+		"This send needs {0} and you have {1} left. Pick a plan to send.": "Pro tohle odeslání potřebujete {0}, zbývá vám {1}. K odeslání si vyberte tarif."
+	},
+	"lib/free-email-claims.js": {
+		"Your email address already used its free emails on another account. Pick a plan to send.": "E-maily zdarma jste už na tuto adresu vyčerpali v jiném účtu. K odeslání si vyberte tarif.",
+		"Too many new accounts are trying Mailovna today. Send tomorrow, or pick a plan to send now.": "Dnes Mailovnu zkouší hodně nových účtů. Odešlete zítra, nebo si vyberte tarif a pošlete to hned."
+	},
+	"lib/sending.js": {
+		"the free emails are used up": "e-maily zdarma jsou vyčerpané"
+	},
+	"lib/actions/contacts.js": {
+		"Without a plan, your list holds {0} contacts. Pick a plan to add more.": "Bez tarifu se do seznamu vejde {0} {0|kontakt|kontakty|kontaktů}. K přidání dalších si vyberte tarif."
+	},
+	"lib/campaign-steps.js": {
+		"You have {0} left": "Zbývá vám jen {0}"
+	},
+	"app/(app)/campaigns/[id]/page.js": {
+		"Free emails go to a list of {0} at most": "E-maily zdarma platí pro seznam nejvýš {0} odběratelů",
+		"Your free emails are used up": "E-maily zdarma jste vyčerpali"
+	},
+	"components/BannerPlan.jsx": {
+		"{0} left to try it": "Máte {0}",
+		"Your free emails are used up": "E-maily zdarma jste vyčerpali",
+		"Pick a plan to start sending": "Vyberte tarif a začněte odesílat"
+	},
+	"app/(site)/help/contacts/page.js": {
+		" Without a plan, a new account's list holds up to {0} contacts, added by hand or imported.": " Bez tarifu se do seznamu nového účtu vejde až {0} kontaktů, přidaných ručně nebo ze souboru."
+	},
+	"app/(site)/help/getting-started/page.js": {
+		"A new account sends {0} emails for free, once, to a list of up to {1} contacts. Your own domain, automations, website, signup forms, API keys and AI assistants start with a plan. <0>Without a plan</0>": "Nový účet má jednorázově {0} e-mailů zdarma, pro seznam až {1} kontaktů. Vlastní doména, automatizace, web, formuláře, API klíče a AI asistenti fungují s tarifem. <0>Co jde bez tarifu</0>"
+	},
+	"app/(site)/help/plans/page.js": {
+		"A new account sends {0} emails for free, once, without a card. Write a campaign, add or import up to {1} contacts, and send it from your newsletter's shared address, now or at a time you pick. The bar at the top of your dashboard shows how many are left. Test emails to yourself don't count toward them.": "Nový účet má jednorázově {0} e-mailů zdarma a nepotřebujete k tomu kartu. Napište kampaň, přidejte nebo nahrajte až {1} kontaktů a odešlete ji ze sdílené adresy newsletteru, hned nebo v čase, který si vyberete. Kolik e-mailů zbývá, ukazuje lišta nahoře v aplikaci. Testy na vlastní adresu se nepočítají.",
+		"Your own domain, turning on automations, exports, API keys and AI assistants need a plan, and so do your website and its signup form, so these emails have no Read online link. When the free emails run out, your drafts and contacts stay, and a plan sends the rest: its month starts with all its emails. Each person gets them once, on an account that never had a plan.": "Tarif potřebujete pro vlastní doménu, zapnutí automatizací, exporty, API klíče, AI asistenty, web a formulář. E-maily zdarma proto nemají odkaz Číst online. Když je vyčerpáte, koncepty i kontakty zůstanou a dál posíláte s tarifem, který začíná s plným počtem e-mailů. E-maily zdarma má každý jen jednou a platí pro účty, které ještě neměly tarif."
+	},
+	"lib/actions/campaigns.js": {
+		"Your free emails are used up. Pick a plan to send.": "E-maily zdarma jste vyčerpali. K odeslání si vyberte tarif."
+	}
+}

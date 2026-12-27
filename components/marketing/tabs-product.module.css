@@ -1,0 +1,20 @@
+.progress { display: none; }
+
+@media (prefers-reduced-motion: no-preference) {
+	/* Only a fade: what's inside has its own entrance. */
+	.screen { animation: screen 200ms cubic-bezier(0.23, 1, 0.32, 1) backwards; }
+	.progress {
+		display: block;
+		position: absolute;
+		inset-inline: 0.75rem;
+		bottom: 2px;
+		height: 1px;
+		background: currentColor;
+		opacity: 0.4;
+		transform-origin: left;
+		animation: fill var(--time) linear both;
+	}
+}
+
+@keyframes screen { from { opacity: 0; } }
+@keyframes fill { from { scale: 0 1; } }

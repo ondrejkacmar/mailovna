@@ -1,0 +1,330 @@
+{
+	"lib/languages.js": {
+		"Potvrďte svůj e-mail a další vydání vám přijde do schránky.": "Potvrďte svůj e-mail a další newsletter vám přijde do schránky.",
+		"Už nějakou dobu jste žádné vydání neotevřeli, a tak se ptám, než ho přestanu posílat.": "Už nějakou dobu jste newsletter neotevřeli, a tak se ptám, než ho přestanu posílat.",
+		"Od teď odebíráte {name}. Další vydání přijde z adresy {sender}. Pokud skončí v Promoakcích, přetáhněte ho do Primární složky.": "Od teď odebíráte {name}. Další newsletter přijde z adresy {sender}. Pokud skončí v Promoakcích, přetáhněte ho do Primární složky.",
+		"Přečíst starší vydání": "Přečíst starší newslettery",
+		"Stačí jedno kliknutí a další vydání vám přijde do schránky.": "Stačí jedno kliknutí a další newsletter vám přijde do schránky.",
+		"Děkuji za odpověď. Další vydání vám přijde do schránky.": "Děkuji za odpověď. Další newsletter vám přijde do schránky.",
+		"English": "angličtina",
+		"Czech": "Čeština",
+		"French": "francouzština",
+		"Spanish": "španělština",
+		"German": "němčina",
+		"Portuguese": "portugalština",
+		"Italian": "italština",
+		"Dutch": "nizozemština",
+		"Polish": "polština",
+		"Turkish": "turečtina",
+		"Hebrew": "hebrejština",
+		"Arabic": "arabština",
+		"Persian": "perština",
+		"Japanese": "japonština",
+		"Chinese (Simplified)": "čínština (zjednodušená)"
+	},
+	"components/BannerBlocked.jsx": {
+		" · Nothing is sent or billed until it's unblocked": " · Do odblokování se nic neodesílá ani neplatí",
+		" · Nothing is sent until it's unblocked": " · Do odblokování se nic neodesílá"
+	},
+	"components/BlockSection.jsx": {
+		"everyone else": "všechny ostatní"
+	},
+	"components/CalendarMonth.jsx": {
+		", selected": ", vybráno"
+	},
+	"components/CampaignReport.jsx": {
+		"Paused: Gmail asked to slow down": "Pozastaveno: Gmail požádal o zpomalení",
+		"vs avg": "proti průměru"
+	},
+	"components/CanvasAutomation.jsx": {
+		"1 thing to fix": "1 věc k opravě",
+		"right away": "hned"
+	},
+	"components/CardSummaryEmail.jsx": {
+		"every morning": "každé ráno",
+		"every Monday": "každé pondělí",
+		" It starts once you pick a plan.": " Začne chodit, až si vyberete tarif.",
+		"Every morning at {0} AM, your time, with yesterday's numbers. Days with no news are skipped.": "Každé ráno v {0}:00 vašeho času, s čísly za včerejšek. Dny bez novinek se přeskakují.",
+		"Every Monday at {0} AM, your time: last week's subscribers and your latest issue.": "Každé pondělí v {0}:00 vašeho času: noví odběratelé za minulý týden a poslední e-mail."
+	},
+	"components/ChartOpens.jsx": {
+		"first hour": "první hodina",
+		"first day": "první den"
+	},
+	"components/ChartPageViews.jsx": {
+		"{0} · Published": "{0} · Zveřejněno"
+	},
+	"components/DialogAuthor.jsx": {
+		"I write about building small software companies.": "Píšu o malém podnikání a řemesle."
+	},
+	"components/DialogCropImage.jsx": {
+		"Picture: drag it, or move it with the arrow keys and zoom with + and -": "Obrázek: posouvejte tažením nebo šipkami, přibližujte klávesami + a -"
+	},
+	"components/DialogImagePicker.jsx": {
+		"PNG, JPEG, GIF or WebP under 4 MB. Pasting works too.": "PNG, JPEG, GIF nebo WebP do 4 MB. Můžete ho i vložit ze schránky."
+	},
+	"components/DialogImportContacts.jsx": {
+		"A CSV with an email column: exports from beehiiv, Substack, Mailchimp, Kit and others work as they are.": "CSV se sloupcem s e-mailem. Hodí se export z Ecomailu, SmartEmailingu, Mailchimpu, Substacku i z Excelu."
+	},
+	"components/DialogPreviewEmail.jsx": {
+		"9:41 AM": "9:41",
+		"9:12 AM": "9:12",
+		"8:30 AM": "8:30",
+		"Reminder: dentist at 11:00": "Připomínka: zubař v 11:00",
+		"Re: Plans for the weekend": "Re: Plány na víkend"
+	},
+	"components/DialogSegment.jsx": {
+		" contact matches": " odpovídající kontakt",
+		" contacts match": " odpovídajících kontaktů"
+	},
+	"components/DialogSegmentContacts.jsx": {
+		" Everyone who already has it is in the segment too.": " V segmentu bude i každý, kdo ho už má."
+	},
+	"components/FormCampaign.jsx": {
+		"Next: review": "Dál: kontrola",
+		"Next: send": "Dál: odeslání"
+	},
+	"components/NoticeWarmup.jsx": {
+		"Next: {0}": "Další: {0}"
+	},
+	"components/FormEmbed.jsx": {
+		"Empty: no headline.": "Prázdné pole nadpis nezobrazí."
+	},
+	"components/FormNewsletter.jsx": {
+		"newsletter image": "obrázek newsletteru",
+		" It's the only email they get: say what comes next.": " Jiný e-mail nedostanou, napište v něm, co bude dál.",
+		" Confirmation emails count toward your plan's monthly emails.": " Potvrzovací e-maily se počítají do měsíčního limitu.",
+		" Welcome emails count toward your plan's monthly emails.": " Uvítací e-maily se počítají do měsíčního limitu.",
+		"Last-chance email": "Poslední výzva",
+		" Contacts on a known spam domain stop getting issues at once.": " Kontaktům na známých spamových doménách přestaneme psát hned.",
+		", and new subscribers get this email from then on": " a noví odběratelé pak dostanou tento e-mail"
+	},
+	"components/FormOnboarding.jsx": {
+		"A link to it shows on your newsletter's website.": "Odkaz na něj se ukáže na webu newsletteru."
+	},
+	"components/FormProfile.jsx": {
+		"Name": "Jméno"
+	},
+	"components/FormSignupForms.jsx": {
+		" Turn it on, then save, to take signups.": ". Formuláře zapněte a uložte, ať začnou přijímat odběratele."
+	},
+	"components/FormWebPage.jsx": {
+		"A line under the title": "Řádek pod nadpisem"
+	},
+	"components/FormWebsiteEditor.jsx": {
+		"{0} · Customized": "{0} · Upravený"
+	},
+	"lib/settings-summary.js": {
+		"{0} · Customized": "{0} · Upravený"
+	},
+	"components/ListCleanupPreview.jsx": {
+		"become dormant": "přejdou mezi spící"
+	},
+	"components/MenuAccount.jsx": {
+		" Its plan stays paused while it's blocked.": " Během zablokování zůstane tarif pozastavený.",
+		" Its plan is billed again.": " Tarif se zase začne platit."
+	},
+	"components/MenuButton.jsx": {
+		"Link: {0}": "Odkaz: {0}"
+	},
+	"components/PanelAutomationStep.jsx": {
+		"1 hour": "1 hodina",
+		"1 day": "1 den",
+		"2 days": "2 dny",
+		"3 days": "3 dny",
+		"1 week": "1 týden",
+		"A link in the email right before it on their way": "Odkaz v předchozím e-mailu",
+		"A tag they have when they reach it": "Štítek, který v tu chvíli mají"
+	},
+	"components/PanelSend.jsx": {
+		" Send it to more later from its page.": " Dalším ho můžete poslat později z jeho stránky.",
+		" It won't be on your website.": " Na webu nebude.",
+		" and {0} more": " a další ({0})",
+		" except {0}": " kromě: {0}"
+	},
+	"components/SliderPricing.jsx": {
+		", your current plan": ", váš současný tarif"
+	},
+	"components/TableTeam.jsx": {
+		"an admin": "správce",
+		"a member": "člen"
+	},
+	"components/TooltipMergeTag.jsx": {
+		"A reader sees": "Čtenář uvidí"
+	},
+	"app/(app)/contacts/[id]/page.js": {
+		"Last-chance email": "Poslední výzva",
+		"by you": "vámi",
+		"through the API": "přes API",
+		"by an AI assistant": "AI asistentem",
+		"Stopped: their domain can't receive email": "Zastaveno: doména nepřijímá poštu",
+		"Stopped: their domain is a known spam domain": "Zastaveno: známá spamová doména",
+		"Stopped: their address can't receive email": "Zastaveno: adresa nepřijímá poštu",
+		"Back: their domain can receive email again": "Obnoveno: doména zase přijímá poštu",
+		"Back: their domain is off the spam list": "Obnoveno: doména už není na spamovém seznamu",
+		"Back: their address can receive email after all": "Obnoveno: adresa poštu přijímá",
+		"Back: their domain is fine again": "Obnoveno: doména je zase v pořádku",
+		" on your website": " na vašem webu",
+		" with the form on your site": " formulářem na vašem webu",
+		" through the API": " přes API",
+		"Stopped: their address bounced": "Zastaveno: adresa je nedoručitelná",
+		"Stopped: they marked an email as spam": "Zastaveno: e-mail byl označen jako spam"
+	},
+	"app/(account)/account/page.js": {
+		"GDPR Article 28 agreement for your subscribers, with EU standard contractual clauses.": "Smlouva podle čl. 28 GDPR o údajích vašich odběratelů."
+	},
+	"app/(account)/billing/cancel/page.js": {
+		", nor the other sends scheduled after it": ", ani další naplánované",
+		" {0} came in through the API in the last {1} days.": " Přes API za posledních {1} dní přibylo: {0}."
+	},
+	"app/(account)/billing/page.js": {
+		"A paid plan takes over from your free plan.": "Placený tarif nahradí tarif zdarma."
+	},
+	"lib/account-state.js": {
+		"an admin": "správce"
+	},
+	"lib/actions/authors.js": {
+		"A campaign by this author is scheduled or in review: give it another author, or wait until it's out": "Kampaň od tohoto autora je naplánovaná nebo se kontroluje. Dejte jí jiného autora, nebo počkejte, až odejde"
+	},
+	"lib/actions/errors.js": {
+		"A service Mailovna uses didn't answer, try again in a few minutes": "Služba, kterou Mailovna používá, neodpověděla. Zkuste to za pár minut"
+	},
+	"lib/actions/newsletters.js": {
+		"A newsletter's first signup form stays. Turn the forms off instead.": "První formulář smazat nejde. Můžete formuláře vypnout."
+	},
+	"lib/actions/segments.js": {
+		"A scheduled or sending campaign goes to this segment: change who it goes to first": "Do segmentu míří naplánovaná nebo odesílaná kampaň, nejdřív jí změňte příjemce",
+		"A scheduled or sending campaign leaves out this segment: change who it leaves out first": "Naplánovaná nebo odesílaná kampaň tento segment vynechává, nejdřív to změňte",
+		"A scheduled or sending campaign has a section for this segment: change who sees it first": "Naplánovaná nebo odesílaná kampaň má sekci pro tento segment, nejdřív změňte, kdo ji uvidí"
+	},
+	"lib/automation-rules.js": {
+		"A contact gets a tag": "Kontakt dostane štítek",
+		"A contact is added to it by hand or through the API": "Kontakt přidáte ručně nebo přes API",
+		"right away": "hned"
+	},
+	"lib/automation-templates.js": {
+		"A few issues to start with": "Pár newsletterů na začátek",
+		"A couple of days ago, you got the guide. What did you think of it?": "Před pár dny jste dostali průvodce. Co na něj říkáte?"
+	},
+	"lib/automations.js": {
+		"an automation": "automatizace"
+	},
+	"lib/contact-fields.js": {
+		"a number": "číslo",
+		"a date, YYYY-MM-DD": "datum ve tvaru RRRR-MM-DD"
+	},
+	"lib/contact-status.js": {
+		" while your account is blocked": ", dokud je účet zablokovaný"
+	},
+	"lib/content-warnings.js": {
+		"shows its #: make the line a heading instead": "znak # bude vidět, udělejte z řádku nadpis",
+		" in an HTML block": " v bloku HTML"
+	},
+	"lib/csv-import.js": {
+		"Field: {0}": "Pole: {0}"
+	},
+	"lib/domain-dns-rules.js": {
+		"signature (DKIM)": "podpis (DKIM)"
+	},
+	"lib/import-checks.js": {
+		"invalid address": "neplatná adresa",
+		"misspelled domain (gmial.com…)": "překlep v doméně (gmial.com…)",
+		"role address (info@, support@…)": "obecná adresa (info@, podpora@…)",
+		"throwaway inbox": "dočasná schránka",
+		"spam domain": "spamová doména",
+		"unsubscribed, bounced or complained before": "dřív odhlášená, nedoručitelná nebo se stížností"
+	},
+	"lib/last-chance-content.js": {
+		"Last-chance email needs a subject": "Poslední výzva musí mít předmět"
+	},
+	"lib/merge-tags.js": {
+		"first name": "jméno"
+	},
+	"lib/newsletter-settings.js": {
+		"Reply-to email is invalid": "E-mail pro odpovědi není platný"
+	},
+	"lib/rate-levels.js": {
+		"bounce rate": "míra nedoručení",
+		"complaint rate": "míra stížností",
+		"refusal rate": "míra odmítnutí",
+		"unsubscribe rate": "míra odhlášení"
+	},
+	"lib/sections.js": {
+		"A section's readers can't be read: pick who sees it": "U sekce nejde zjistit, komu patří, vyberte, kdo ji uvidí",
+		"A section's segment was deleted: pick who sees it": "Segment sekce byl smazaný, vyberte, kdo ji uvidí"
+	},
+	"lib/segments.js": {
+		"A segment it leaves out was deleted: pick who it leaves out": "Vynechaný segment byl smazaný, vyberte, koho vynechat",
+		"a date, YYYY-MM-DD": "datum ve tvaru RRRR-MM-DD",
+		"a source, 100 characters at most": "zdroj, nejvýš 100 znaků",
+		"some text, 254 characters at most": "text, nejvýš 254 znaků",
+		"a number": "číslo",
+		"at least": "aspoň",
+		"fewer than": "méně než",
+		"isn't": "není",
+		"ends with": "končí na",
+		"is known": "je známé",
+		"is unknown": "není známé",
+		"is set": "je vyplněné",
+		"isn't set": "není vyplněné",
+		"less than": "menší než",
+		"an import": "import",
+		"the dashboard": "administrace",
+		"the API": "API"
+	},
+	"lib/summary-email.js": {
+		" · so far": " · zatím",
+		"Subscribers: {0}{1}": "Odběratelé: {0}{1}",
+		"New: {0}{1}": "Noví: {0}{1}",
+		"Unsubscribed: {0}": "Odhlášení: {0}"
+	},
+	"lib/upload-image.js": {
+		"GIFs must be under 4 MB": "GIF může mít nejvýš 4 MB"
+	},
+	"lib/warmup-status.js": {
+		"A look at the new contacts your other sends reached this week": "Kontrola nových kontaktů, kterým jste tento týden psali"
+	},
+	"lib/website-code.js": {
+		"leave out <head>: custom code already goes in the head of your pages.": "vynechte <head>, vlastní kód se do hlavičky vkládá sám.",
+		"leave out <body>: code a tool says to put in the body works here too.": "vynechte <body>, kód určený do těla stránky tu funguje také.",
+		"leave out <base>: it would change where every link on your website goes.": "vynechte <base>, změnil by cíl všech odkazů na webu.",
+		"this JSON-LD isn't valid JSON. Check its commas, quotes and brackets.": "tento JSON-LD není platný JSON. Zkontrolujte čárky, uvozovky a závorky."
+	},
+	"lib/welcome-content.js": {
+		"the newsletter": "newsletter"
+	},
+	"lib/signup-email-review.js": {
+		"Last-chance email": "Poslední výzva"
+	},
+	"components/CardContentReview.jsx": {
+		" · {0}% sure": " · jistota {0} %"
+	},
+	"components/CardSignupHold.jsx": {
+		" at {0}": " · {0}"
+	},
+	"components/DialogStatusContacts.jsx": {
+		" The other {0} stay as they are: {1}.": " Ostatní ({0}) zůstanou beze změny: {1}."
+	},
+	"components/FieldsTheme.jsx": {
+		" in {0}": " ({0})"
+	},
+	"app/(app)/domains/page.js": {
+		" once {0}": ", až {0}"
+	},
+	"app/layout.js": {
+		"en": "cs"
+	},
+	"app/not-found.js": {
+		"Page not found": "Stránka nenalezena",
+		"The link may be old, or the address has a typo.": "Odkaz je možná starý, nebo je v adrese překlep.",
+		"Go to the start": "Na úvod"
+	},
+	"components/FormAddDomain.jsx": {
+		"yourdomain.com": "vasedomena.cz"
+	},
+	"app/c/[token]/route.js": {
+		"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"robots\" content=\"noindex\"><title>This link is disabled</title><style>\n:root{--site:#fafafa;--ink:#0a0a0a;--muted:#737373;--dot:rgb(10 10 10/14%);color-scheme:light dark}\n@media (prefers-color-scheme:dark){:root{--site:#0d0d0d;--ink:#fafafa;--muted:#a1a1a1;--dot:rgb(250 250 250/14%)}}\nbody{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:0 20px;box-sizing:border-box;background:var(--site);color:var(--ink);font-family:Geist,ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}\nbody::before{content:\"\";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 0) 0 0/22px 22px;-webkit-mask-image:radial-gradient(ellipse 50% 40% at 50% 45%,#000 20%,transparent 70%);mask-image:radial-gradient(ellipse 50% 40% at 50% 45%,#000 20%,transparent 70%)}\nmain{max-width:24rem;padding-bottom:8vh;text-align:center}\nh1{margin:0;font:480 2rem/1.05 Newsreader,\"Iowan Old Style\",Georgia,serif;letter-spacing:-0.03em;text-wrap:balance}\np{margin:12px 0 0;font-size:15px;line-height:24px;color:var(--muted);text-wrap:pretty}\n@media (min-width:640px){h1{font-size:2.5rem}}\n</style></head><body><main><h1>This link is disabled</h1><p>The sender's account is suspended.</p></main></body></html>": "<!doctype html><html lang=\"cs\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"robots\" content=\"noindex\"><title>Tento odkaz nefunguje</title><style>\n:root{--site:#fafafa;--ink:#0a0a0a;--muted:#737373;--dot:rgb(10 10 10/14%);color-scheme:light dark}\n@media (prefers-color-scheme:dark){:root{--site:#0d0d0d;--ink:#fafafa;--muted:#a1a1a1;--dot:rgb(250 250 250/14%)}}\nbody{margin:0;min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:0 20px;box-sizing:border-box;background:var(--site);color:var(--ink);font-family:Geist,ui-sans-serif,system-ui,sans-serif;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}\nbody::before{content:\"\";position:fixed;inset:0;z-index:-1;background:radial-gradient(circle at 1px 1px,var(--dot) 1px,transparent 0) 0 0/22px 22px;-webkit-mask-image:radial-gradient(ellipse 50% 40% at 50% 45%,#000 20%,transparent 70%);mask-image:radial-gradient(ellipse 50% 40% at 50% 45%,#000 20%,transparent 70%)}\nmain{max-width:24rem;padding-bottom:8vh;text-align:center}\nh1{margin:0;font:480 2rem/1.05 Newsreader,\"Iowan Old Style\",Georgia,serif;letter-spacing:-0.03em;text-wrap:balance}\np{margin:12px 0 0;font-size:15px;line-height:24px;color:var(--muted);text-wrap:pretty}\n@media (min-width:640px){h1{font-size:2.5rem}}\n</style></head><body><main><h1>Tento odkaz nefunguje</h1><p>Účet odesílatele je pozastavený.</p></main></body></html>",
+		"<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"robots\" content=\"noindex\"><title>Continue</title></head>\n<body style=\"margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#27272a;\"><main style=\"max-width:32rem;margin:20vh auto;padding:0 20px;\"><p>This link goes to:</p><p><a href=\"{0}\" rel=\"noopener noreferrer nofollow\" style=\"color:#18181b;word-break:break-all;\">{1}</a></p></main></body></html>": "<!doctype html><html lang=\"cs\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"><meta name=\"robots\" content=\"noindex\"><title>Pokračovat</title></head>\n<body style=\"margin:0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#27272a;\"><main style=\"max-width:32rem;margin:20vh auto;padding:0 20px;\"><p>Tento odkaz vede na:</p><p><a href=\"{0}\" rel=\"noopener noreferrer nofollow\" style=\"color:#18181b;word-break:break-all;\">{1}</a></p></main></body></html>"
+	},
+	"lib/sender-warmup.js": { "en-US": "cs-CZ" }
+}

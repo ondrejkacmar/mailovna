@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 1.5 43 43">
+  <style>
+    path { fill: #0a0a0a; }
+    @media (prefers-color-scheme: dark) {
+      path { fill: #fafafa; }
+    }
+  </style>
+  <path d="M4.41 14.63A4.5 4.5 0 0 1 8.5 12H33.5A4.5 4.5 0 0 1 37.59 14.63L21 27.9ZM4 18.9L21 32.5 38 18.9V36.5A4.5 4.5 0 0 1 33.5 41H8.5A4.5 4.5 0 0 1 4 36.5Z"/>
+  <path d="M15.5 5H40.5A4.5 4.5 0 0 1 45 9.5V29.5A4.5 4.5 0 0 1 41.4 33.91V16.1A7.5 7.5 0 0 0 33.9 8.6H11.09A4.5 4.5 0 0 1 15.5 5Z" fill-opacity="0.45"/>
+</svg>

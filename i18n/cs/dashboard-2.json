@@ -1,0 +1,704 @@
+{
+	"components/FooterEmail.jsx": {
+		"<0/>Added to every email": "<0/>Přidává se do každého e-mailu",
+		"Edit name": "Upravit název",
+		"Edit address": "Upravit adresu",
+		"Add a postal address": "Přidat poštovní adresu"
+	},
+	"components/FooterSite.jsx": {
+		"Footer": "Patička",
+		"Newsletters sent from your own server.": "Newslettery odesílané z vlastního serveru.",
+		"Source code": "Zdrojový kód"
+	},
+	"components/FormAddDomain.jsx": {
+		"{0} added. Add its DNS records next.": "Doména {0} je přidaná. Teď přidejte její DNS záznamy.",
+		"Send from an address at your domain.": "Odesílejte z adresy na své doméně.",
+		"Domain": "Doména",
+		"Sends from": "Odesílá z"
+	},
+	"components/FormCancelReason.jsx": {
+		"One tap: what made you leave?": "Stačí jedno kliknutí: proč odcházíte?"
+	},
+	"components/FormConsent.jsx": {
+		"Works on": "Kde bude pracovat",
+		"Allow": "Povolit"
+	},
+	"components/FormProfile.jsx": {
+		"Profile": "Profil",
+		"Photo": "Fotka",
+		"Square, 128×128 or larger": "Čtvercová, aspoň 128 × 128",
+		"Jane Doe": "Jana Nováková"
+	},
+	"components/FormRestore.jsx": {
+		"Restore account": "Obnovit účet",
+		"Your API keys and connected apps stay off. Create new ones once it's back.": "API klíče a připojené aplikace zůstanou vypnuté. Po obnovení si vytvořte nové."
+	},
+	"components/FormSenderAnswers.jsx": {
+		"Thanks, a person at Mailovna reads your answers next": "Děkujeme, odpovědi si přečte člověk z Mailovny",
+		"{0}Send answers": "{0}Odeslat odpovědi"
+	},
+	"components/FormSignupForms.jsx": {
+		"Paste your forms on your site, blog or link page: whoever signs up there joins {0}. <0/>{1}{2}": "Vložte formuláře na web, blog nebo stránku s odkazy. Kdo se tam přihlásí, začne odebírat {0}. <0/>{1}{2}",
+		"It takes signups once you pick a plan. <0>Pick a plan</0>": "Začne přijímat odběratele, až si vyberete tarif. <0>Vybrat tarif</0>",
+		"Forms": "Formuláře",
+		"Any site<0/>": "Kterýkoli web<0/>",
+		"{0}New form": "{0}Nový formulář",
+		"{0} forms at most": "Nejvýš {0} formulářů",
+		"They confirm their address first.": "Nejdřív potvrdí svou adresu.",
+		"They join at once and get your welcome email.": "Zapíšou se hned a dostanou uvítací e-mail.",
+		"They join at once.": "Zapíšou se hned."
+	},
+	"components/FormSwitchToDomain.jsx": {
+		"{0} sends from {1}": "{0} odesílá z {1}",
+		"Send <0/> from": "Odesílat <0/> z",
+		"Use this address": "Použít tuto adresu"
+	},
+	"components/FrameIssue.jsx": {
+		"Issue": "Váš e-mail"
+	},
+	"components/GutterProblems.jsx": {
+		", and {0} more": " a další ({0})",
+		"{0} more": "Další: {0}"
+	},
+	"components/HeaderSite.jsx": {
+		"Main": "Hlavní",
+		"Sign in": "Přihlásit se"
+	},
+	"components/IconEmailOutcome.jsx": {
+		"Marked as spam": "Označeno jako spam",
+		"Received": "Přijato",
+		"Sending": "Odesílá se"
+	},
+	"components/InputAudienceLimit.jsx": {
+		"All {0}": "Všichni ({0})"
+	},
+	"components/InputCampaignSlug.jsx": {
+		"URL saved": "Adresa je uložená",
+		"<0/>Links to the current URL stop working: sent emails, shares and search results.": "<0/>Odkazy na současnou adresu přestanou fungovat, a to i v odeslaných e-mailech, sdíleních a vyhledávačích."
+	},
+	"components/InputConfirmCount.jsx": {
+		"To confirm, type <0/>": "Pro potvrzení napište <0/>"
+	},
+	"components/InputContact.jsx": {
+		"Search your contacts": "Hledat v kontaktech"
+	},
+	"components/InputDate.jsx": {
+		"Pick a date": "Vyberte datum",
+		"Clear the date": "Vymazat datum"
+	},
+	"components/InputImage.jsx": {
+		"Change": "Změnit",
+		"Choose": "Vybrat",
+		"or drop a file here": "nebo sem přetáhněte soubor"
+	},
+	"components/InputSearch.jsx": {
+		"Clear the search": "Vymazat hledání"
+	},
+	"components/InputSites.jsx": {
+		"{0} isn't a site's address. Use one like example.com": "{0} není adresa webu. Zadejte ji třeba jako example.com",
+		"Any site. Type one, like example.com": "Kterýkoli web. Napište adresu, např. example.com",
+		"Your domains": "Vaše domény"
+	},
+	"components/InputSocialLinks.jsx": {
+		"<0/>Add a link": "<0/>Přidat odkaz"
+	},
+	"components/InputTags.jsx": {
+		"Type a tag, then press Enter": "Napište štítek a stiskněte Enter",
+		"Tags you've used": "Použité štítky"
+	},
+	"components/LinkHelpFields.jsx": {
+		"How to add names and fields to contacts": "Jak kontaktům přidat jména a pole"
+	},
+	"components/ListChecks.jsx": {
+		"Checklist": "Kontrolní seznam"
+	},
+	"components/ListCleanupPreview.jsx": {
+		"Couldn't count the list cleanup. It still runs when the issue goes out.": "Čištění seznamu se nepodařilo spočítat. Při odeslání e-mailu ale proběhne.",
+		"get the <0/> instead": "dostane místo e-mailu <0/>",
+		"skip it while they have time to answer": "ho vynechá, dokud mají čas odpovědět",
+		"Nobody in this send is cold.": "Mezi příjemci nikdo neaktivní není.",
+		"last-chance email": "poslední výzvu",
+		"They stopped opening your issues. Instead of this one, they get an email asking if they still want them, and one click keeps them.": "Přestali e-maily otevírat. Místo tohoto dostanou e-mail s dotazem, jestli o ně ještě stojí. Jedním kliknutím v seznamu zůstanou."
+	},
+	"components/ListDnsSteps.jsx": {
+		"If your DNS provider asks for the full name, use <0/>": "Pokud správa DNS chce celý název, použijte <0/>",
+		"On Cloudflare, set each CNAME to DNS only (grey cloud). Proxied (orange cloud), it hides where it points.": "Na Cloudflare nastavte každý CNAME na DNS only (šedý mrak). S proxy (oranžový mrak) není vidět, kam směřuje."
+	},
+	"components/ListImportGuides.jsx": {
+		"How to export your list": "Jak vyexportovat seznam"
+	},
+	"components/ListLeftOut.jsx": {
+		"Left out to protect your deliverability. Bring back the ones you know signed up. <0>Learn more</0>": "Vynechali jsme je kvůli doručitelnosti. Vraťte ty, o kterých víte, že se přihlásili. <0>Zjistit více</0>",
+		"Search left-out addresses": "Hledat ve vynechaných adresách",
+		"No left-out address matches “{0}”.": "Žádná vynechaná adresa neodpovídá „{0}“.",
+		"Couldn't bring it back, try again.": "Nepodařilo se ji vrátit, zkuste to znovu.",
+		"<0/>Brought back": "<0/>Vráceno",
+		"Bring back {0}": "Vrátit {0}",
+		"Bring back": "Vrátit",
+		"Can come back": "Jde vrátit",
+		"Stay out": "Zůstanou vynechané",
+		"Couldn't load them, try again.": "Nepodařilo se je načíst, zkuste to znovu."
+	},
+	"components/ListStats.jsx": {
+		"No earlier data": "Žádná starší data"
+	},
+	"components/MenuAddToAutomation.jsx": {
+		"They can't be added to it": "Kontakt do ní přidat nejde",
+		"Its segment leaves them out.": "Segment automatizace ho nezahrnuje.",
+		"Added to {0}": "Přidáno do {0}",
+		"They get its first email at its time.": "První e-mail dostane v nastavený čas.",
+		"{0}Add": "{0}Přidat",
+		"Add them to": "Přidat do"
+	},
+	"components/MenuButton.jsx": {
+		"Button link": "Odkaz tlačítka",
+		"Delete button": "Smazat tlačítko",
+		"Add a link": "Přidat odkaz",
+		"Each reader gets their own link": "Každý čtenář dostane vlastní odkaz"
+	},
+	"components/MenuCampaign.jsx": {
+		"Link copied": "Odkaz je zkopírovaný",
+		"Couldn't copy the link": "Odkaz se nepodařilo zkopírovat",
+		"Open report": "Otevřít přehled",
+		"<0/>Copy link": "<0/>Zkopírovat odkaz"
+	},
+	"components/MenuContactStatus.jsx": {
+		"Status:": "Stav:",
+		"Change their status": "Změnit stav"
+	},
+	"components/MenuFormat.jsx": {
+		"Bold": "Tučně",
+		"Italic": "Kurzíva",
+		"Strikethrough": "Přeškrtnutí",
+		"Link (⌘K)": "Odkaz (⌘K)",
+		"Who sees this": "Kdo to uvidí"
+	},
+	"components/MenuImage.jsx": {
+		"Alt": "Popis",
+		"Describe this picture": "Popište obrázek",
+		"Alt text": "Popis obrázku",
+		"Alt text: {0}": "Popis obrázku: {0}",
+		"Add alt text": "Přidat popis obrázku",
+		"Delete image": "Smazat obrázek",
+		"Align left": "Zarovnat vlevo",
+		"Align right": "Zarovnat vpravo"
+	},
+	"components/MenuNewsletter.jsx": {
+		"Newsletters": "Newslettery",
+		"Shared with you": "Sdílené s vámi",
+		"<0/>Newsletter settings": "<0/>Nastavení newsletteru"
+	},
+	"components/MenuUser.jsx": {
+		"<0/>Account": "<0/>Účet",
+		"<0/>Billing": "<0/>Platby",
+		"<0/>Help": "<0/>Nápověda",
+		"<0/><1/>Theme": "<0/><1/>Motiv",
+		"<0/>Sign out": "<0/>Odhlásit se"
+	},
+	"components/NavArticleSections.jsx": {
+		"On this page": "Na této stránce"
+	},
+	"components/NavHelp.jsx": {
+		"All articles": "Všechny články"
+	},
+	"components/NavLinks.jsx": {
+		"Admin": "Správa"
+	},
+	"components/NavSidebar.jsx": {
+		"Keep sidebar open": "Nechat boční panel otevřený",
+		"Collapse sidebar": "Sbalit boční panel",
+		"Expand sidebar": "Rozbalit boční panel"
+	},
+	"components/NodesAutomation.jsx": {
+		"Send an email": "Odeslat e-mail",
+		"Wait": "Čekat",
+		"Pause before the next step": "Pauza před dalším krokem",
+		"Split the path in two": "Rozdělí cestu na dvě",
+		"Action": "Akce",
+		"Tag them, or update a field": "Přidá štítek, nebo změní pole",
+		"When someone": "Když někdo",
+		"Live": "Běží",
+		"{0} entered": "Vstoupilo: {0}",
+		"Starts when you turn it on": "Spustí se po zapnutí",
+		"Delete email {0}": "Smazat e-mail {0}",
+		"Email {0}{1}": "E-mail {0}{1}",
+		"{0} on the way": "Na cestě: {0}",
+		"Untitled email": "E-mail bez názvu",
+		"No preview text": "Bez textu náhledu",
+		"Can't be sent": "Nejde odeslat",
+		"{0} opened": "Otevřelo: {0}",
+		"Not sent yet": "Zatím neodesláno",
+		"Delete this condition": "Smazat podmínku",
+		"If they": "Pokud",
+		"{0} yes": "Ano: {0}",
+		"{0} no": "Ne: {0}",
+		"Nobody checked yet": "Zatím se u nikoho neověřovala",
+		"Delete this action": "Smazat akci",
+		"Then": "Potom",
+		"{0} done": "Hotovo: {0}",
+		"Nobody yet": "Zatím nikdo",
+		"Delete this wait": "Smazat čekání",
+		"End": "Konec",
+		"<0/>Drop here": "<0/>Pusťte sem"
+	},
+	"components/NoticeOwnDomain.jsx": {
+		"{0} is verified": "Doména {0} je ověřená",
+		"{0} still sends from the shared address.": "{0} pořád odesílá ze sdílené adresy.",
+		"{0} is verified.": "Doména {0} je ověřená.",
+		"Send from it": "Odesílat z ní",
+		"Finish setting up {0}": "Dokončit nastavení domény {0}",
+		"Add its DNS records, then send from your own address.": "Přidejte její DNS záznamy a odesílejte z vlastní adresy.",
+		"Open Domains": "Otevřít Domény",
+		"{0} isn't verified yet.": "Doména {0} ještě není ověřená.",
+		"Send from your own domain": "Odesílejte z vlastní domény",
+		"It helps your emails reach inboxes and puts your name in the from line.": "E-maily se lépe doručí a u odesílatele bude vaše jméno.",
+		"Shared address. Your own domain helps delivery and your brand.": "Sdílená adresa. Vlastní doména zlepší doručování a posílí vaši značku."
+	},
+	"components/NoticePace.jsx": {
+		"{0} new contacts get it in {1} steps": "Nové kontakty ({0}) ho dostanou v {1} krocích",
+		"A domain of your own builds its own reputation: <0>Add a domain</0>": "Vlastní doména si buduje vlastní pověst: <0>Přidat doménu</0>",
+		"Moving a domain that already sends newsletters elsewhere? <0>Chat with us</0> and it starts at its usual pace.": "Převádíte doménu, ze které už newslettery chodí odjinud? <0>Napište nám</0> a začne svým obvyklým tempem.",
+		"Gmail gets it more slowly for now": "Na Gmail zatím odchází pomaleji",
+		"Gmail readers get it over {0} days": "Čtenáři na Gmailu ho dostanou během {0} dnů",
+		"Some Gmail readers get it tomorrow": "Část čtenářů na Gmailu ho dostane zítra"
+	},
+	"components/NoticeWarmup.jsx": {
+		"Day {0} of {1}": "Den {0} z {1}",
+		"Next: {0}": "Další: {0}"
+	},
+	"components/OverlayClicks.jsx": {
+		"{0} invisible": "Neviditelné: {0}"
+	},
+	"components/PanelAutomationStep.jsx": {
+		"The email right before it on their way, since it went out": "E-mail těsně před podmínkou, od jeho odeslání",
+		"One of your segments, as they are when they reach it": "Některý ze segmentů, podle stavu ve chvíli, kdy k podmínce dojdou",
+		"Gives them a tag, which can start another automation": "Přidá štítek, který může spustit jinou automatizaci",
+		"Takes a tag off them": "Odebere štítek",
+		"Gives one of your fields a value": "Nastaví hodnotu některého pole",
+		"Trigger": "Spouštěč",
+		"Email {0}": "E-mail {0}",
+		"Pick a segment": "Vyberte segment",
+		"You have no segments yet. <0>Create one</0> from your contacts' filters.": "Zatím nemáte segmenty. <0>Vytvořte</0> ho z filtrů kontaktů.",
+		"Signs up and confirms their address": "Přihlásí se a potvrdí adresu",
+		"Signs up on your website, your form or through the API": "Přihlásí se na webu, ve formuláři nebo přes API",
+		"Gets a tag, one contact at a time: a lead magnet, a purchase": "Dostane štítek, po jednom kontaktu: e-book zdarma, nákup",
+		"Clicks a link in one of your issues, any link or one you pick": "Klikne na odkaz v e-mailech, na kterýkoli nebo vámi vybraný",
+		"You add them from their page, or an app adds them through the API": "Přidáte ho z jeho stránky, nebo ho přidá aplikace přes API",
+		"Starts when someone": "Spustí se, když někdo",
+		"The tag": "Štítek",
+		"Give one contact the tag on their page, or through the API, like your site does when someone asks for a guide. Tagging many contacts at once, or an import, never starts it.": "Přidejte kontaktu štítek na jeho stránce nebo přes API, třeba když si na webu někdo vyžádá průvodce. Hromadné označení ani import ji nespustí.",
+		"The link <0>(optional)</0>": "Odkaz <0>(nepovinné)</0>",
+		"Only clicks on links that start with it, like a product page or a guide. Empty, any link in any of your issues starts it.": "Počítají se jen kliknutí na odkazy, které takto začínají, třeba stránka produktu. Když pole necháte prázdné, spustí ji kterýkoli odkaz v kterémkoli e-mailu.",
+		"Add someone from their page on Contacts, in About, or through the API with add_to_automation. Only one contact at a time, and only people who asked for it.": "Kontakt přidáte na jeho stránce v části O kontaktu, nebo přes API pomocí add_to_automation. Vždy jen jeden a jen ten, kdo o to stál.",
+		"People in a segment": "Lidé v segmentu",
+		"Only people whose trigger happens while it's on enter it, and each of them once. People already on your list don't get it. <0/>": "Vstoupí jen lidé, u kterých spouštěč nastane, když je zapnutá, a každý jen jednou. Lidé, kteří už v seznamu jsou, ji nedostanou. <0/>",
+		"Counts from when each person enters.": "Počítá se od vstupu každého člověka.",
+		"Counts from when each person reaches the condition before it.": "Počítá se od chvíle, kdy člověk dojde k předchozí podmínce.",
+		"Counts from when each person reaches the action before it.": "Počítá se od chvíle, kdy člověk dojde k předchozí akci.",
+		"Wait for": "Čekat",
+		"If they": "Pokud",
+		"The segment": "Segment",
+		"Each person who reaches it goes down Yes when it's true for them, and down No otherwise. Each branch goes on with its own steps. An empty branch ends their path. <0/>": "Kdo podmínku splní, pokračuje větví Ano, ostatní větví Ne. Každá větev má vlastní kroky. Prázdnou větví cesta končí. <0/>",
+		"<0/>Delete condition": "<0/>Smazat podmínku",
+		"Then": "Potom",
+		"You have no fields yet.": "Zatím nemáte žádná pole.",
+		"The field": "Pole",
+		"Pick a field": "Vyberte pole",
+		"Its new value": "Nová hodnota",
+		"Empty clears it": "Prázdné pole ji vymaže",
+		"Each person who reaches it gets the change on their contact, then goes on to the next step. <0/>": "Každému, kdo sem dojde, se kontakt upraví a pokračuje dalším krokem. <0/>",
+		"<0/>Delete action": "<0/>Smazat akci",
+		"This email can't be sent{0}. The people who reach it wait until you change it.": "Tento e-mail nejde odeslat{0}. Kdo k němu dojde, počká, dokud ho nezměníte.",
+		"In review: a person at Mailovna checks this email before it goes out. {0}. The people who reach it wait meanwhile.": "Kontrolujeme: než e-mail začne odcházet, projde ho člověk z Mailovny. {0}. Kdo k němu zatím dojde, počká.",
+		"Email {0} saves as you write.": "E-mail {0} se ukládá průběžně.",
+		"<0/>Delete email": "<0/>Smazat e-mail",
+		"Sends this email as it's saved, with [Test] before its subject.": "Odešle uloženou verzi e-mailu s označením [Test] před předmětem.",
+		"This email as this contact would get it, with their first name and fields.": "E-mail tak, jak by ho dostal tento kontakt, s jeho jménem a poli.",
+		"hour": "hodina",
+		"hours": "hodin",
+		"day": "den",
+		"days": "dní"
+	},
+	"components/PickerAuthor.jsx": {
+		"Author saved": "Autor je uložený",
+		"Choose an author": "Vyberte autora",
+		"Authors": "Autoři",
+		"Chosen": "Vybraný",
+		"Edit {0}": "Upravit {0}",
+		"<0/>Add an author": "<0/>Přidat autora"
+	},
+	"components/PickerLanguage.jsx": {
+		"Search languages": "Hledat jazyk",
+		"No language matches “{0}”": "Žádný jazyk neodpovídá „{0}“"
+	},
+	"components/PickerReader.jsx": {
+		"Sample reader": "Ukázkový čtenář",
+		"Search contacts": "Hledat kontakty",
+		"Called {0}": "Jménem {0}",
+		"Readers your sections name": "Čtenáři podle vašich sekcí",
+		"Sample reader, called {0}": "Ukázkový čtenář jménem {0}"
+	},
+	"components/PickerSendTime.jsx": {
+		"Time": "Čas"
+	},
+	"components/PickerTag.jsx": {
+		"Pick a tag": "Vyberte štítek",
+		"Search tags": "Hledat štítky",
+		"Searching…": "Hledáme…",
+		"No tags match": "Žádný štítek neodpovídá",
+		"Use “<0/>”": "Použít „<0/>“"
+	},
+	"components/PickerTheme.jsx": {
+		"Customize": "Upravit",
+		"Preview all themes<0/>": "Zobrazit všechny motivy<0/>",
+		"Themes": "Motivy"
+	},
+	"components/PickerTimeZone.jsx": {
+		"Time zone:": "Časové pásmo:",
+		"Search time zones": "Hledat časové pásmo",
+		"City, country or GMT offset": "Město, země nebo posun GMT",
+		"Time zone": "Časové pásmo",
+		"Your time zone": "Vaše časové pásmo",
+		"All time zones": "Všechna časová pásma",
+		"No time zone matches “{0}”. Try a city, like Chicago, or an offset, like GMT-6.": "Žádné časové pásmo neodpovídá „{0}“. Zkuste město, třeba Prague, nebo posun, třeba GMT+1."
+	},
+	"components/PickerWebImage.jsx": {
+		"Picture {0} of the issue": "Obrázek {0} z e-mailu",
+		"Image you picked": "Vybraný obrázek",
+		"Card with the title": "Karta s nadpisem",
+		"<0/>Upload": "<0/>Nahrát"
+	},
+	"components/PreviewNewsletter.jsx": {
+		"Your newsletter": "Váš newsletter",
+		"Your name": "Vaše jméno",
+		"Your first issue, as readers get it": "Váš první newsletter, jak ho uvidí čtenáři",
+		"<0/>Inbox": "<0/>Doručená pošta",
+		"9:00 AM": "9:00",
+		"The first issue of <0/>": "První e-mail newsletteru <0/>",
+		"What it's about, in one line": "O čem je, jednou větou",
+		"Unsubscribe · <0/>": "Odhlásit odběr · <0/>"
+	},
+	"components/PreviewTheme.jsx": {
+		"Read more": "Číst dál",
+		"Oct 11": "11. 10.",
+		"Oct 18": "18. 10.",
+		"Worth your time": "Stojí za přečtení",
+		"Thanks for reading. Here's what I found this week, with <0>one link</0> I keep coming back to and <1>a note on what's next</1>.": "Děkuji, že čtete. Tady je, co jsem tento týden našla, včetně <0>odkazu</0>, ke kterému se pořád vracím, a <1>poznámky, co bude dál</1>.",
+		"Make it work, make it right, make it fast.": "Nejdřív ať to funguje, pak ať je to správně, nakonec ať je to rychlé.",
+		"Reply to this email: I read every answer.": "Odpovězte na tento e-mail, čtu všechno.",
+		"Read the full issue": "Přečíst celý newsletter"
+	},
+	"components/PreviewWebsite.jsx": {
+		"Here's what I found this week, in five minutes or less.": "Co jsem tento týden našla, do pěti minut čtení.",
+		"One thing that worked, and one I'd skip next time.": "Jedna věc, která se povedla, a jedna, kterou příště vynechám.",
+		"Why the slower path was the right one this month.": "Proč byla tento měsíc pomalejší cesta ta správná."
+	},
+	"components/ProgressWarmup.jsx": {
+		"Progress": "Průběh"
+	},
+	"components/ProviderNotifications.jsx": {
+		"Could not clear your notifications": "Oznámení se nepodařilo vymazat"
+	},
+	"components/ProviderPaywall.jsx": {
+		"Every plan has every feature. Your newsletter and drafts are saved.": "Všechny tarify mají všechny funkce. Newsletter i koncepty zůstávají uložené.",
+		"Pick a plan to start sending": "Vyberte tarif a začněte odesílat",
+		"Pick a plan to send your campaign": "K odeslání kampaně si vyberte tarif",
+		"Pick a plan to schedule your campaign": "K naplánování kampaně si vyberte tarif",
+		"Pick a plan to turn on your automation": "K zapnutí automatizace si vyberte tarif",
+		"Pick a plan to send test emails": "K odesílání testů si vyberte tarif",
+		"Pick a plan to grow your list": "K rozšíření seznamu si vyberte tarif",
+		"Pick a plan to add subscribers": "K přidání odběratelů si vyberte tarif",
+		"Pick a plan to add more contacts": "K přidání dalších kontaktů si vyberte tarif",
+		"Pick a plan to send from your own domain": "K odesílání z vlastní domény si vyberte tarif",
+		"Pick a plan to use the API": "K používání API si vyberte tarif",
+		"Pick a plan to upload more images": "K nahrání dalších obrázků si vyberte tarif",
+		"Pick a plan to put your website online": "Ke spuštění webu si vyberte tarif",
+		"Pick a plan to put your website on your own domain": "K webu na vlastní doméně si vyberte tarif",
+		"Pick a plan to invite your team": "K pozvání týmu si vyberte tarif"
+	},
+	"components/SectionRecipients.jsx": {
+		"Didn't open": "Neotevřeli",
+		"Recipients to show": "Zobrazit příjemce",
+		"No one yet": "Zatím nikdo",
+		"An open counts when an email's images load, which Gmail and some other inboxes do as it arrives. <0/>": "Otevření se počítá při načtení obrázků v e-mailu. Gmail a některé další služby je načítají hned při doručení. <0/>"
+	},
+	"components/SheetAutomationPeople.jsx": {
+		"{0} left the automation": "{0} už v automatizaci není",
+		"{0} entered since it started.": "Od spuštění vstoupilo: {0}.",
+		"Nobody is on their way through it now. People enter as their trigger happens while it's on.": "Právě jí nikdo neprochází. Lidé vstupují, když je zapnutá a nastane spouštěč.",
+		"Nobody got every email yet.": "Zatím nikdo nedostal všechny e-maily.",
+		"Nobody left before the end.": "Nikdo neodešel před koncem.",
+		"At a condition, {0}": "U podmínky, {0}",
+		"At an action, {0}": "U akce, {0}",
+		"Email {0} {1}": "E-mail {0} {1}"
+	},
+	"components/StatusSaved.jsx": {
+		"<0/>Saved": "<0/>Uloženo"
+	},
+	"components/StatusSubscribe.jsx": {
+		"Open {0}": "Otevřít {0}",
+		"Not in your inbox? Check Promotions or Spam.": "Není v doručené poště? Podívejte se do Promoakcí nebo Spamu."
+	},
+	"components/TableCampaignLinks.jsx": {
+		"Counted since {0}. <0/>": "Počítáno od {0}. <0/>"
+	},
+	"components/TableConnectedApps.jsx": {
+		"ChatGPT, Claude and Grok Bot connect with your Mailovna sign-in instead of a key. Add this URL to the app, <0>step by step</0>.": "ChatGPT, Claude a Grok Bot se připojují přihlášením do Mailovny místo klíče. Přidejte do aplikace tuto adresu, <0>krok za krokem</0>.",
+		"Copy URL": "Zkopírovat adresu",
+		"App": "Aplikace",
+		"Disconnect {0}? It loses access now.": "Odpojit {0}? Přístup ztratí hned.",
+		"App disconnected": "Aplikace je odpojená"
+	},
+	"components/TableContacts.jsx": {
+		"{0}–{1} of {2}": "{0}–{1} z {2}"
+	},
+	"components/TableDnsRecords.jsx": {
+		"Host": "Název",
+		"Copy host": "Zkopírovat název",
+		"Copy value": "Zkopírovat hodnotu"
+	},
+	"components/TableTeam.jsx": {
+		"Remove {0} from the team? They lose access now.": "Odebrat {0} z týmu? Přístup ztratí hned.",
+		"Cancel {0}'s invitation?": "Zrušit pozvánku pro {0}?",
+		"Removed from the team": "Odebráno z týmu",
+		"Invitation canceled": "Pozvánka je zrušená",
+		"{0} is now {1}": "{0}, nová role: {1}",
+		"{0}'s role": "Role: {0}",
+		"More for {0}": "Více pro {0}",
+		"<0/>Send invitation again": "<0/>Odeslat pozvánku znovu",
+		"Invitation sent again to {0}": "Pozvánka znovu odešla na {0}",
+		"Remove from team": "Odebrat z týmu",
+		"Cancel invitation": "Zrušit pozvánku",
+		"Joined {0}": "V týmu od {0}",
+		"Invitation expired": "Pozvánka vypršela",
+		"Invited · link works until {0}": "Pozvánka odeslaná · odkaz platí do {0}"
+	},
+	"components/TextContactUs.jsx": {
+		"More than {0} emails? <0>Chat with us</0>": "Víc než {0} e-mailů? <0>Napište nám</0>"
+	},
+	"components/TextEmpty.jsx": {
+		"None": "Nic"
+	},
+	"components/TooltipMergeTag.jsx": {
+		"Each reader's {0}": "Hodnota každého čtenáře: {0}",
+		"{0} sees": "{0} uvidí",
+		"No {0}": "Chybí {0}",
+		"{0} Pick a reader in Preview to see it for real.": "{0} Skutečnou hodnotu uvidíte, když v Náhledu vyberete čtenáře.",
+		"“{0}” comes from after the <0/>.": "„{0}“ je text za <0/>.",
+		"Fill the gap: add <0/> and a word inside the braces.": "Doplňte náhradu: do závorek přidejte <0/> a slovo."
+	},
+	"app/(app)/(overview)/page.js": {
+		"Emails sent": "Odeslané e-maily",
+		"No newsletters yet": "Zatím žádné newslettery",
+		"{0} plan": "Tarif {0}"
+	},
+	"app/(app)/api-keys/page.js": {
+		"No API keys yet": "Zatím žádné API klíče",
+		"Revoke \"{0}\"? Apps using it stop working.": "Zneplatnit klíč „{0}“? Aplikace, které ho používají, přestanou fungovat.",
+		"Key revoked": "Klíč je zneplatněný",
+		"Connected apps": "Připojené aplikace",
+		"Run your newsletter with your AI agent": "Veďte newsletter se svým AI agentem",
+		"Connect Mailovna to your AI agent. It writes, schedules and sends for you.": "Připojte Mailovnu ke svému AI agentovi. Bude za vás psát, plánovat a odesílat.",
+		"API reference<0/>": "Přehled API<0/>"
+	},
+	"app/(app)/automations/[id]/page.js": {
+		"Automation": "Automatizace"
+	},
+	"app/(app)/automations/page.js": {
+		"<0/>New automation": "<0/>Nová automatizace",
+		"No automations yet": "Zatím žádné automatizace",
+		"An automation sends its emails on its own, to each person at their pace: a welcome over their first week, the guide they asked for, or a short course. <0/>": "Automatizace posílá e-maily sama, každému jeho tempem: uvítání během prvního týdne, vyžádaného průvodce nebo krátký kurz. <0/>",
+		", over {0}": ", během {0}",
+		"Entered": "Vstoupili"
+	},
+	"app/(app)/campaigns/[id]/page.js": {
+		"Over your plan's subscriber limit": "Překročený limit odběratelů v tarifu",
+		"This month's emails are used up": "E-maily na tento měsíc jsou vyčerpané"
+	},
+	"app/(app)/domains/actions.js": {
+		"{0} failed, try again in a minute": "{0} se nepodařilo, zkuste to za minutu znovu",
+		"Adding the domain": "Přidání domény",
+		"Checking the domain": "Ověření domény",
+		"Removing the domain": "Odebrání domény",
+		"Domain not found": "Doména nenalezena",
+		"{0} isn't verified yet": "Doména {0} ještě není ověřená"
+	},
+	"app/(app)/domains/page.js": {
+		"See how Gmail rates your domain": "Jak vaši doménu hodnotí Gmail",
+		"Shared address": "Sdílená adresa",
+		"Not in use": "Nepoužívá se",
+		"Email provider not set up": "Odesílací služba není nastavená",
+		"Starts with a plan": "Funguje s tarifem",
+		"Used until you switch": "Používá se, dokud nepřepnete",
+		"Setting up": "Nastavuje se",
+		"{0} still sends from the shared address": "{0} pořád odesílá ze sdílené adresy",
+		"<0/> is verified. Send from it instead.": "Doména <0/> je ověřená. Můžete odesílat z ní.",
+		"Edit sender": "Upravit odesílatele",
+		"DNS records<0/>": "DNS záznamy<0/>",
+		"All found": "Všechny nalezené",
+		"its records are fixed": "budou její záznamy opravené",
+		"it's verified": "bude ověřená",
+		"<0/> sends from <1/>{0}": "<0/> odesílá z <1/>{0}",
+		"Once {0}, you can send <0/> from it here.": "Až {0}, můžete z ní odesílat <0/>."
+	},
+	"app/(app)/newsletters/design/page.js": {
+		"Design": "Vzhled"
+	},
+	"app/(app)/newsletters/general/page.js": {
+		"General": "Obecné"
+	},
+	"app/(app)/newsletters/team/page.js": {
+		"Invite up to {0} people to work on {1} with you. Admins can do everything on it except billing and domains; members write drafts and add contacts. {2}<0/>": "Ke spolupráci na {1} můžete pozvat nejvýš {0} lidí. Správci můžou všechno kromě plateb a domén, členové píšou koncepty a přidávají kontakty. {2}<0/>",
+		"On this server, they also need to be on ALLOWED_EMAILS to sign in. ": "Na tomto serveru musí být také v ALLOWED_EMAILS, aby se mohli přihlásit. ",
+		"A newsletter's team has {0} people at most: remove someone to invite someone else.": "Tým může mít nejvýš {0} lidí. Chcete-li pozvat dalšího, někoho odeberte."
+	},
+	"app/(app)/newsletters/website/page.js": {
+		"<0/>Edit website": "<0/>Upravit web"
+	},
+	"components/FormEmbed.jsx": {
+		"Your forms are off. <0>Turn them on</0> to take signups.": "Formuláře jsou vypnuté. <0>Zapněte je</0> a začněte sbírat odběratele.",
+		"Form": "Formulář",
+		"Blog popup": "Okno na blogu",
+		"Shows": "Zobrazí se",
+		"Layout": "Rozvržení",
+		"Headline": "Nadpis",
+		"Under the headline. Empty: none.": "Pod nadpisem. Prázdné pole se nezobrazí.",
+		"Saved as their first name, which <0/> prints in your emails. <1/>": "Uloží se jako jméno, které v e-mailech doplní <0/>. <1/>",
+		"<0/>Ask for it above the email, optional for readers": "<0/>Ptát se nad e-mailem, pro čtenáře nepovinné",
+		"Placeholder": "Nápověda v poli",
+		"Code to paste": "Kód ke vložení",
+		"<0/>Delete form": "<0/>Smazat formulář",
+		"Where its code is pasted, it says signups are closed. Contacts who signed up with it stay.": "Tam, kde je vložený jeho kód, se ukáže, že přihlašování je uzavřené. Kontakty z něj zůstanou.",
+		"Signup form preview": "Náhled formuláře",
+		"AI agent": "AI agent",
+		"Script": "Skript",
+		"Where to paste it": "Kam ho vložit",
+		"For the AI agent that builds your site, like Cursor, Claude Code, Codex or Lovable: it picks the code that fits your site, adds the form, then tells you what's left to do here.": "Pro AI agenta, který vám tvoří web, třeba Cursor, Claude Code, Codex nebo Lovable. Vybere vhodný kód, přidá formulář a řekne, co zbývá udělat tady.",
+		"Paste it once on each page it should open on, like in your site's footer. Changes you save here reach your site on their own.": "Vložte ho jednou na každou stránku, kde se má otevřít, třeba do patičky. Uložené změny se na webu projeví samy.",
+		"Your theme, and the thank-you shows in place. Changes you save here reach your site on their own.": "Má váš motiv a poděkování se ukáže na místě. Uložené změny se na webu projeví samy.",
+		"Works without JavaScript and takes your site's font. Copy it again after changing the form's text or layout.": "Funguje bez JavaScriptu a převezme písmo webu. Po změně textu nebo rozvržení ho zkopírujte znovu.",
+		"Popups and slide-ins open with the script. Use the script.": "Vyskakovací a vyjížděcí okna otevírá skript. Použijte ho.",
+		"Off while your sites are listed: a plain form can't prove which site it's on. Use the script.": "Nejde použít, když máte vyjmenované weby. Prostý formulář neumí doložit, na kterém webu je. Použijte skript.",
+		"Inline": "V textu",
+		"Popup": "Vyskakovací okno",
+		"Plain": "Prostý",
+		"Slide-in": "Vyjížděcí okno"
+	},
+	"components/FieldsTheme.jsx": {
+		"Colors": "Barvy",
+		"{0} colors": "Barvy: {0}",
+		"<0/>Text and page are hard to tell apart{0}": "<0/>Text je na pozadí špatně čitelný{0}",
+		"Fonts": "Písma",
+		"Gmail and Outlook show a close system font. <0/>": "Gmail a Outlook zobrazí podobné systémové písmo. <0/>",
+		"Heading weight": "Tloušťka nadpisů",
+		"Corners": "Rohy",
+		"Shadow": "Stín",
+		"Spacing": "Rozestupy",
+		"Text direction": "Směr textu",
+		"Alignment": "Zarovnání",
+		"<0/>Emails only": "<0/>Jen e-maily",
+		"Email alignment": "Zarovnání e-mailu",
+		"{0} hex code": "{0}, hex kód",
+		"{0} font": "Písmo: {0}",
+		"Page": "Pozadí",
+		"Accent": "Zvýraznění",
+		"Auto": "Automaticky",
+		"Each reader sees light or dark, as their device is set.": "Každý čtenář uvidí světlou nebo tmavou verzi podle svého zařízení.",
+		"Everyone sees the light colors, on your website and in emails.": "Všichni uvidí světlé barvy, na webu i v e-mailech.",
+		"Everyone sees the dark colors, on your website and in emails.": "Všichni uvidí tmavé barvy, na webu i v e-mailech.",
+		"Headings": "Nadpisy",
+		"None": "Žádné",
+		"Small": "Malé",
+		"Medium": "Střední",
+		"Large": "Velké",
+		"Full": "Plné",
+		"Soft": "Jemný",
+		"Lifted": "Vystouplý",
+		"Hard": "Ostrý",
+		"Compact": "Úsporné",
+		"Comfortable": "Pohodlné",
+		"Spacious": "Vzdušné",
+		"Left to right": "Zleva doprava",
+		"Right to left": "Zprava doleva"
+	},
+	"components/FormTheme.jsx": {
+		"Customize {0}": "Upravit {0}",
+		"Applying": "Používáme",
+		"Applied": "Použitý",
+		"Customized": "Upravený",
+		"<0/>Customize": "<0/>Upravit",
+		"<0/>Reset": "<0/>Obnovit",
+		"Preview in": "Zobrazit",
+		"Preview in {0}": "Zobrazit: {0}"
+	},
+	"components/FormWebsiteEditor.jsx": {
+		"<0/>Exit": "<0/>Zavřít",
+		"Subscribe button": "Tlačítko odběru",
+		"Reader count": "Počet čtenářů",
+		"{0} is how many readers you have, shown from {1}": "{0} je počet vašich čtenářů, zobrazuje se od {1}",
+		"Under the form": "Pod formulářem",
+		"After signing up": "Po přihlášení",
+		"Title after signing up": "Nadpis po přihlášení",
+		"Text after signing up": "Text po přihlášení",
+		"Before they confirm": "Před potvrzením",
+		"Readers see it once signups need confirming": "Čtenáři ho uvidí, když je potřeba odběr potvrdit",
+		"Title before they confirm": "Nadpis před potvrzením",
+		"Text before they confirm": "Text před potvrzením",
+		"Bio and social links, on Sender": "Medailonek a sociální sítě v části Odesílatel",
+		"Colors and fonts": "Barvy a písma",
+		"For the website and emails, on Design": "Pro web i e-maily v části Vzhled",
+		"Preview in": "Zobrazit",
+		"Preview in {0}": "Zobrazit: {0}",
+		"Home": "Úvod",
+		"Confirming": "Potvrzení"
+	},
+	"components/FormWebPage.jsx": {
+		"Update page": "Aktualizovat stránku",
+		"Changes update your website": "Změny se projeví na webu",
+		"Changes update your website, not the email": "Změny se projeví na webu, ne v e-mailu",
+		"On your website and in link previews": "Na webu a v náhledech odkazů",
+		"Picture": "Obrázek",
+		"First on your website's home page": "První na úvodní stránce webu",
+		"Restore the first version": "Obnovit první verzi",
+		"Restore the email's content": "Obnovit obsah z e-mailu"
+	},
+	"components/FormCancelPlan.jsx": {
+		"What made you pick it?": "Proč zrovna tu?",
+		"What's missing?": "Co vám chybí?",
+		"What would you need?": "Co byste potřebovali?",
+		"It helps us decide what to build next.": "Pomůže nám to rozhodnout, co vylepšit.",
+		"What happened?": "Co se stalo?",
+		"Anything we should know?": "Chcete nám něco vzkázat?",
+		"What's making you leave?": "Proč odcházíte?",
+		"Which one?": "Kterou?",
+		"Nothing changes before {0} either way.": "Do {0} se v žádném případě nic nezmění.",
+		"No need to cancel to avoid a surprise charge: we'll email you on {0}, {1} days before your plan renews.<0/>": "Kvůli nečekané platbě rušit nemusíte. Napíšeme vám {0}, tedy {1} {1|den|dny|dnů} před obnovením tarifu.<0/>",
+		"Not sure yet?": "Ještě váháte?",
+		"Remind me instead": "Raději mi to připomeňte",
+		"Chat with us: we'll help you bring your list in and send your first issue before {0}.<0/>": "Napište nám. Pomůžeme vám převést seznam a odeslat první newsletter do {0}.<0/>",
+		"Let's get it set up together": "Nastavme to spolu",
+		"Everything stays here between issues: pick a plan when you send again, and it's all back as it was.": "Všechno tu zůstane i mezi kampaněmi. Až budete zase odesílat, vyberte tarif a všechno bude jako dřív.",
+		"Your newsletter waits for you": "Newsletter na vás počká",
+		"a year": "za rok",
+		"a month": "za měsíc",
+		"{0} {1} instead of {2}, from {3}. Stripe shows what you'll pay before you confirm.<0/>": "{0} {1} místo {2}, od {3}. Než platbu potvrdíte, uvidíte přesnou částku.<0/>",
+		"Switch to {0}": "Přejít na {0}",
+		"{0} a year instead of {1} for 12 months, with the same emails every month. Stripe shows what you'll pay before you confirm.<0/>": "{0} ročně místo {1} za 12 měsíců, se stejným počtem e-mailů každý měsíc. Než platbu potvrdíte, uvidíte přesnou částku.<0/>",
+		"Pay yearly, get {0} months free": "Plaťte ročně, {0} měsíce máte zdarma",
+		"Switch to yearly": "Přejít na roční platbu",
+		"Chat with us, and we'll look at it with you before {0}.<0/>": "Napište nám a do {0} se na to spolu podíváme.<0/>",
+		"Tell us what happened": "Řekněte nám, co se stalo"
+	},
+	"components/CardWebsiteDomain.jsx": {
+		"Your website is live on your domain": "Web běží na vaší doméně",
+		"Add the DNS records below, then check.": "Přidejte níže uvedené DNS záznamy a pak je zkontrolujte.",
+		"{0} is live": "{0} je v provozu",
+		"{0} doesn't point at Mailovna anymore. Add its CNAME record back.": "{0} už nesměřuje na Mailovnu. Vraťte její záznam CNAME.",
+		"Put your website and the links in your emails on a subdomain of yours, like news.example.com. <0/>": "Přesuňte web a odkazy v e-mailech na svou subdoménu, třeba news.example.com. <0/>",
+		"Subdomain for your website": "Subdoména pro web",
+		"Add these records where your domain's DNS is managed, then check. DNS changes can take up to a few hours. <0/>": "Přidejte tyto záznamy tam, kde spravujete DNS domény, a pak je zkontrolujte. Změny se můžou projevit až za několik hodin. <0/>",
+		"Your website and the links in your next emails go back to {0}. Links in emails you already sent keep working while {1} points at Mailovna.": "Web a odkazy v dalších e-mailech se vrátí na {0}. Odkazy v už odeslaných e-mailech fungují, dokud {1} směřuje na Mailovnu.",
+		"You can add it again later.": "Později ji můžete přidat znovu."
+	},
+	"components/SliderPricing.jsx": {}
+}

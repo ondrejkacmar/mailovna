@@ -1,0 +1,65 @@
+{
+	"lib/sns.js": {
+		"Type": "Type",
+		"Subject": "Subject"
+	},
+	"lib/ses-event-mapping.js": {
+		"Send": "Send"
+	},
+	"lib/actions/contacts.js": {
+		"compare: Import not found": "Import nenalezen"
+	},
+	"components/ArticleHelp.jsx": {
+		"compare: Next": "Další",
+		"compare: Previous": "Předchozí"
+	},
+	"components/CanvasAutomation.jsx": {
+		"compare: Add an email": "Přidejte e-mail",
+		"compare: Untitled automation": "Automatizace bez názvu"
+	},
+	"components/DialogSearch.jsx": {
+		"compare: API and MCP": "API a MCP"
+	},
+	"app/(app)/contacts/[id]/page.js": {
+		"Left": "Ukončeno"
+	},
+	"components/ChartSubscribers.jsx": {
+		"Left": "Odešlo"
+	},
+	"components/SheetAutomationPeople.jsx": {
+		"Left": "Ukončeno"
+	},
+	"components/FormSwitchToDomain.jsx": {
+		"hi": "ahoj"
+	},
+	"components/FormNewsletter.jsx": {
+		"hi": "ahoj"
+	},
+	"components/FormAddNewsletter.jsx": {
+		"hi": "ahoj"
+	},
+	"lib/sender-rules.js": {
+		"hi": "ahoj",
+		"hello": "ahoj"
+	},
+	"lib/newsletter-form.js": {
+		"hi": "ahoj"
+	},
+	"components/CardAddContacts.jsx": {
+		"beehiiv": "Ecomail",
+		"substack": "SmartEmailing",
+		"Substack": "SmartEmailing",
+		"mailchimp": "Emailkampane.cz",
+		"Mailchimp": "Emailkampane.cz"
+	},
+	"lib/onboarding.js": {
+		"beehiiv": "Ecomail",
+		"Mailchimp": "SmartEmailing",
+		"Substack": "Emailkampane.cz"
+	},
+	"lib/plan-cancellation-rules.js": {
+		"beehiiv": "Ecomail",
+		"Kit": "SmartEmailing",
+		"Substack": "Emailkampane.cz"
+	}
+}

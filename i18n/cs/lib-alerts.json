@@ -1,0 +1,312 @@
+{
+	"lib/billing.js": {
+		"Your plan is canceled": "Tarif je zrušený",
+		"Your {0}plan runs until {1}, and everything works until then. Then sending stops and your website and forms go offline, while your newsletter, subscribers and issues stay here for when you come back. Changed your mind? Keep your plan from the billing page, in one click.": "Tarif {0}běží do {1} a do té doby všechno funguje. Potom se zastaví odesílání, web i formuláře. Newsletter, odběratelé a kampaně tu na vás počkají. Rozmysleli jste si to? Na stránce plateb si tarif jedním kliknutím ponecháte.",
+		"Your plan ended": "Tarif skončil",
+		"Your newsletter, subscribers and issues are kept, and your website and forms are offline until you pick a plan again. Pick one anytime, and everything is back as it was. Thanks for sending with Mailovna.": "Newsletter, odběratelé a kampaně zůstávají uložené. Web a formuláře jsou vypnuté, dokud si znovu nevyberete tarif. Můžete kdykoli a všechno bude jako dřív. Děkujeme, že jste posílali s Mailovnou.",
+		"Your card's bank reported a {0} payment to Mailovna as unauthorized, so we refunded it and ended the plan it paid for. Your newsletters, contacts and campaigns are kept. If you made this payment, chat with us.": "Banka vaší karty nahlásila platbu {0} pro Mailovnu jako neoprávněnou. Vrátili jsme ji a ukončili tarif, který hradila. Newslettery, kontakty a kampaně zůstávají. Pokud byla platba vaše, napište nám."
+	},
+	"lib/billing-pause.js": {
+		"Your plan ended": "Tarif skončil",
+		"Your account has been blocked for {0} days, so we ended its plan, which wasn't billed meanwhile. Your newsletters, contacts and campaigns are kept, and you can pick a plan again once it's unblocked. {1}": "Účet je zablokovaný už {0} dní, proto jsme ukončili tarif. Během blokace se neúčtoval. Newslettery, kontakty a kampaně zůstávají a po odblokování si můžete tarif znovu vybrat. {1}"
+	},
+	"lib/plan-cancellation.js": {
+		"Your plan renews on {0}": "Tarif se obnoví {0}",
+		"Your {0}plan renews on {1}{2}, and there's nothing to do to keep it. To stop it instead, use Cancel plan on the billing page before then: it runs until {3} either way.": "Tarif {0}se obnoví {1}{2}. Pokud ho chcete nechat, nemusíte nic dělat. Zrušit ho můžete předtím na stránce plateb volbou Zrušit tarif, i tak poběží do {3}.",
+		" for {0}": " za {0}"
+	},
+	"lib/new-account-refund.js": {
+		"A person at Mailovna is reviewing your account. We're happy to talk about it in the chat.": "Váš účet právě kontroluje člověk z Mailovny. Rádi s vámi vše probereme e-mailem.",
+		"We canceled your plan and refunded your payment in full: it's back on your card within 5 to 10 business days.": "Tarif jsme zrušili a celou platbu vrátili, na kartu dorazí do 5 až 10 pracovních dnů.",
+		"Your payment is refunded": "Vrátili jsme vám platbu",
+		"Since we couldn't take your newsletter on board, {0}{1} We're happy to talk about it in the chat.": "Váš newsletter jsme nemohli přijmout, proto platí: {0}{1} Rádi to s vámi probereme, napište nám."
+	},
+	"lib/sender-review.js": {
+		"its issues go out as soon as it's approved": "e-maily odejdou hned po schválení",
+		"you can send {0} to more contacts as soon as it's approved": "po schválení můžete {0} poslat dalším kontaktům",
+		"{0} goes out as scheduled once it's approved": "{0} po schválení odejde podle plánu",
+		"{0} goes out as soon as it's approved": "{0} odejde hned po schválení",
+		"Your newsletter is in review": "Váš newsletter kontrolujeme",
+		"A person at Mailovna{0} takes a look at {1} before its next issues go out. {2}, and {3}. {4}": "Než odejdou další e-maily, podívá se člověk z Mailovny{0} na newsletter {1}. {2} a {3}. {4}"
+	},
+	"lib/sender-review-decisions.js": {
+		"A few questions about your newsletter": "Pár otázek k vašemu newsletteru",
+		"It doesn't follow Mailovna's acceptable use policy": "Nesplňuje pravidla používání Mailovny",
+		"the account has no active plan": "účet nemá aktivní tarif",
+		"a later issue went out when its newsletter was approved": "po schválení newsletteru odešel novější e-mail",
+		"a later issue was discarded during review": "během kontroly byl novější e-mail zahozen",
+		"Send didn't start": "Odesílání nezačalo",
+		"Your newsletter was approved, but {0} couldn't go out: {1}.": "Newsletter je schválený, ale {0} se nepodařilo odeslat: {1}.",
+		"{0} more": "další ({0})",
+		"{0} and {1}": "{0} a {1}",
+		"{0}, {1}, {2} back in your drafts, so you can check {3} before sending.": "Starší čekající e-maily {1} najdete zpět v konceptech, před odesláním je zkontrolujte.",
+		"{0} had started going out: {1} paused until you resume {2}.": "Odesílání {0} už předtím začalo a zůstává pozastavené, dokud ho neobnovíte.",
+		"Your newsletter is approved": "Newsletter je schválený",
+		"Thanks for your patience: {0} is approved, and can send as soon as your account is unblocked.{1}": "Děkujeme za trpělivost. Newsletter {0} je schválený a může odesílat, jakmile bude účet odblokovaný.{1}",
+		" Your plan isn't billed until then, and ends on {0} if it's still blocked then.": " Tarif se do té doby neúčtuje a skončí {0}, pokud bude účet pořád zablokovaný.",
+		"Thanks for your patience: {0} is approved. Pick a plan on the billing page to send it, and its issues that waited are in your drafts, ready to go.": "Děkujeme za trpělivost. Newsletter {0} je schválený. Vyberte si na stránce plateb tarif a můžete odesílat, čekající e-maily najdete v konceptech.",
+		"Thanks for your patience: {0} sends as usual now{1}.": "Děkujeme za trpělivost. Newsletter {0} už odesílá jako obvykle{1}.",
+		", and {0} is on the way": " a {0} je na cestě",
+		"its latest issue": "poslední e-mail",
+		"To finish the review of {0}, we'd like to know: {1} Answer them on your overview, it takes a minute: your answers go straight to a person at Mailovna{2}, and we typically reply within {3} hours.": "Abychom dokončili kontrolu newsletteru {0}, potřebujeme vědět: {1} Odpovězte na přehledu, zabere to minutu. Odpovědi si přečte člověk z Mailovny{2} a obvykle se ozveme do {3} hodin.",
+		"There's nothing to answer for this newsletter": "U tohoto newsletteru není na co odpovídat",
+		"Answer every question": "Odpovězte na všechny otázky",
+		"Thanks for your answers": "Děkujeme za odpovědi",
+		"A person at Mailovna{0} reads your answers about {1}. {2}, and its issues wait until then. {3}": "Odpovědi k newsletteru {1} si přečte člověk z Mailovny{0}. {2}, e-maily zatím počkají. {3}",
+		"Your account is under review": "Účet kontrolujeme",
+		"We can't take your newsletter on board": "Váš newsletter nemůžeme přijmout",
+		"Your newsletter can't send for now": "Newsletter teď nemůže odesílat",
+		"We can't take {0} on board. {1}. {2} We're happy to talk about it in the chat.": "Newsletter {0} nemůžeme přijmout. {1}. {2} Rádi to s vámi probereme, napište nám.",
+		"We can't take {0} on board. {1}. {2}": "Newsletter {0} nemůžeme přijmout. {1}. {2}",
+		"{0}. Its issues stay unsent, and we're happy to talk about it in the chat.": "{0}. E-maily neodejdou. Rádi to s vámi probereme, napište nám.",
+		"Your newsletter is in review": "Váš newsletter kontrolujeme",
+		"A person at Mailovna{0} takes another look at {1} before its next issues go out. {2}, and its issues wait until then.{3}": "Než odejdou další e-maily, podívá se člověk z Mailovny{0} na newsletter {1} ještě jednou. {2}, e-maily zatím počkají.{3}",
+		" What was going out paused where it was, and goes on once it's approved.": " Rozběhnuté odesílání se pozastavilo a po schválení bude pokračovat."
+	},
+	"lib/sending-checks.js": {
+		"An issue is in review": "Jeden e-mail kontrolujeme",
+		"A person at Mailovna{0} takes a look before the rest of {1} goes out. {2}, and it goes on as soon as it's approved.": "Než odejde zbytek {1}, podívá se na něj člověk z Mailovny{0}. {2} a po schválení bude odesílání hned pokračovat.",
+		"Your sending is in review": "Vaše odesílání kontrolujeme",
+		"A person at Mailovna{0} takes a look before your next emails go out. {1}, and your issues and automations go on as soon as it's approved. Welcome and confirmation emails keep going out meanwhile, and so do automation emails to people who just signed up on your forms.": "Než odejdou další e-maily, podívá se na ně člověk z Mailovny{0}. {1} a po schválení budou kampaně i automatizace hned pokračovat. Uvítací a potvrzovací e-maily mezitím odcházejí dál, stejně jako automatizace pro lidi, kteří se právě přihlásili přes formulář.",
+		"{0} {1}": "{0} {0|čtenář|čtenáři|čtenářů}",
+		"ended before it went out": "skončilo dřív, než se začalo odesílat",
+		"went out to {0}{1}": "dostalo {0}{1}",
+		", and ended there, before the {0} left": ", tím odesílání skončilo (zbývalo: {0})",
+		"Your issue finished sending": "Odesílání e-mailu skončilo",
+		"{0} {1}. Your next issue goes out as usual.": "{0} {1}. Další e-mail odejde jako obvykle.",
+		"Your sending is back on": "Odesílání zase běží",
+		"Your issues that waited go on now.": "Čekající e-maily teď pokračují.",
+		"Your next issues go out as usual.": "Další e-maily odejdou jako obvykle.",
+		"Send didn't go on": "Odesílání nepokračovalo",
+		"It was approved, but it couldn't go on: {0}. Resume it from its page.": "E-mail je schválený, ale nemohl pokračovat: {0}. Obnovte ho na jeho stránce."
+	},
+	"lib/content-review.js": {
+		"Issue approved": "E-mail je schválený",
+		"Issue under review": "E-mail kontrolujeme",
+		"{0} passed its review and is on its way.": "{0} prošlo kontrolou a je na cestě.",
+		"Your issue": "Váš e-mail",
+		"your issue": "e-mailů",
+		"A person at Mailovna{0} checks {1} before it goes out. {2}, and you'll get an email as soon as it's done.": "Než odejde {1}, zkontroluje ho člověk z Mailovny{0}. {2} a hned po kontrole vám pošleme e-mail.",
+		"The campaign changed, refresh and try again": "Kampaň se změnila, obnovte stránku a zkuste to znovu",
+		"Most issues have none: then an empty list. Never a tip for anything else, like style, length, tone, grammar, a sales pitch, one exclamation mark, a few emojis, or words like free, sale or discount used normally. At most {0}, the most important first. field: where the words are. quote: those words, a few of them, copied exactly as the issue writes them. tip: one short, friendly sentence in English on what to change and why, like \"Capitals read as shouting to spam filters: try sentence case.\" A tip never mentions this review, its verdict or its categories.": "Most issues have none: then an empty list. Never a tip for anything else, like style, length, tone, grammar, a sales pitch, one exclamation mark, a few emojis, or words like free, sale, discount, zdarma, sleva or akce used normally. At most {0}, the most important first. field: where the words are. quote: those words, a few of them, copied exactly as the issue writes them. tip: one short, friendly sentence in Czech, whatever language the issue is in, addressing its author formally (vykání) without giving away a gender, on what to change and why, like \"Velká písmena působí na spamové filtry jako křik, zkuste běžný zápis.\" A tip never mentions this review, its verdict or its categories.",
+		"- classic spam phrases, several of them or in the subject, like \"100% free\", \"act now\", \"risk-free\", \"cash bonus\", \"you're a winner\", \"no credit card required\" or \"earn $5,000 a week\";": "- classic spam phrases, several of them or in the subject, like \"100% free\", \"act now\", \"risk-free\", \"cash bonus\", \"you're a winner\", \"no credit card required\" \"earn $5,000 a week\", or in Czech \"100% zdarma\", \"jednejte hned\", \"jen dnes\", \"bez rizika\", \"vyhráli jste\", \"snadný výdělek\", \"nepotřebujete kartu\" or \"vydělejte 50 000 Kč týdně\";"
+	},
+	"lib/content-review-decisions.js": {
+		"It doesn't follow Mailovna's acceptable use policy.": "Nesplňuje pravidla používání Mailovny.",
+		"Send didn't start": "Odesílání nezačalo",
+		"Your issue was approved, but it couldn't go out: {0}. It's a draft again.": "E-mail je schválený, ale nepodařilo se ho odeslat: {0}. Najdete ho zpět v konceptech.",
+		"An issue can't be sent": "Jeden e-mail nejde odeslat",
+		"Your account is under review": "Účet kontrolujeme",
+		"Your {0} email can't be sent": "Jeden z e-mailů newsletteru nejde odeslat",
+		"{0} {1} until you change it.": "{0} {1}, dokud ho nezměníte.",
+		"An automation email can't be sent": "E-mail z automatizace nejde odeslat",
+		"{0} The people who reach it in {1} wait until you change it.": "{0} Lidé, kteří k němu v automatizaci {1} dojdou, počkají, dokud ho nezměníte.",
+		"its automation": "bez názvu"
+	},
+	"lib/signup-email-review.js": {
+		"New subscribers get the built-in confirmation email": "Noví odběratelé dostávají výchozí potvrzovací e-mail",
+		"New subscribers get no welcome email": "Noví odběratelé nedostávají uvítací e-mail",
+		"Contacts who stopped opening get the built-in last-chance email": "Neaktivní kontakty dostávají výchozí poslední výzvu"
+	},
+	"lib/confirmation-rates.js": {
+		"people who signed up on {0} forms": "lidí přihlášených přes formuláře",
+		"people {0} through the API": "lidí přidaných přes API",
+		" at {0}": " u poskytovatele {0}",
+		"{0} of the last {1} {2}{3} confirmed their subscription": "{0} z posledních {1} {2}{3}",
+		"what a bot signing up strangers' addresses on a form looks like": "robot přes formulář přihlašuje cizí adresy",
+		"what a list that didn't sign up for {0} looks like": "se lidé k odběru {0} sami nepřihlásili",
+		"Signup emails in review": "E-maily po přihlášení kontrolujeme",
+		"Only {0}, which is {1}. New contacts are still added, and their confirmation emails wait until a person at Mailovna takes a look. {2}.": "Odběr potvrdilo jen málo lidí: {0}. Tak to vypadá, když {1}. Nové kontakty se dál přidávají, ale potvrzovací e-maily počkají, než se na to podívá člověk z Mailovny. {2}."
+	},
+	"lib/customer-blocks.js": {
+		"Sending from {0} is under review": "Odesílání z {0} se kontroluje",
+		"this address": "této adresy",
+		"{0}. The campaign goes on once it's done": "{0}. Kampaň bude pokračovat po kontrole",
+		"Until it's done, {0}'s campaigns wait and new subscribers don't get their confirmation email.": "Do té doby kampaně newsletteru {0} čekají a noví odběratelé nedostávají potvrzovací e-mail."
+	},
+	"lib/email-events.js": {
+		"An email reached a spam trap, an address found only on bought, scraped or old lists": "E-mail dorazil do spamové pasti, tedy na adresu, která bývá jen v koupených, stažených nebo starých seznamech",
+		"Spam complaint": "Stížnost na spam",
+		"An address": "Některá adresa",
+		"{0} marked an email as spam. Contacts are suppressed.": "{0}: e-mail byl označen jako spam. Tomuto kontaktu už nepíšeme."
+	},
+	"lib/sender-check.js": {
+		"The campaign changed, refresh and try again": "Kampaň se změnila, obnovte stránku a zkuste to znovu",
+		"a later issue was discarded during review": "během kontroly byl novější e-mail zahozen",
+		"it couldn't go on by itself: {0}": "nemohlo samo pokračovat: {0}",
+		"Send didn't start": "Odesílání nezačalo",
+		"{0} couldn't go out: {1}. {2}": "{0} se nepodařilo odeslat: {1}. {2}",
+		"It's paused, and you can resume it from its page once that's sorted.": "Je pozastavené. Až to vyřešíte, obnovte ho na jeho stránce.",
+		"It's a draft again, ready to send once that's sorted.": "Najdete ho zpět v konceptech. Až to vyřešíte, můžete ho odeslat."
+	},
+	"lib/sending.js": {
+		"A web-only issue doesn't go out by email": "Kampaň jen pro web se e-mailem neposílá",
+		"Its send went on to its readers, and it would have been their first email": "Odesílání pokračovalo jen k těm, kdo vás čtou, a tohle by byl jejich první e-mail",
+		"the account has no active plan": "účet nemá aktivní tarif",
+		"this month's emails are used up": "e-maily na tento měsíc jsou vyčerpané",
+		"it couldn't go on by itself: {0}": "nemohlo samo pokračovat: {0}",
+		"Signup emails capped": "E-maily po přihlášení narazily na limit",
+		"Over {0} welcome and confirmation emails for {1} in 10 minutes. New signups get none until it slows down.{2}": "Newsletter {1} odeslal za 10 minut přes {0} uvítacích a potvrzovacích e-mailů. Dokud se to nezklidní, noví odběratelé je nedostanou.{2}",
+		" Bigger plans send more.": " Vyšší tarify mají limit vyšší.",
+		"Confirmation emails capped for today": "Potvrzovací e-maily jsou pro dnešek vyčerpané",
+		"{0} confirmation emails for {1} today, its plan's most in a day. Until tomorrow, new signups join without one, and signing up again then sends it.{2}": "Newsletter {1} dnes odeslal {0} potvrzovacích e-mailů, víc jich tarif za den nedovolí. Do zítřka se noví odběratelé přidají bez něj a dostanou ho, když se pak přihlásí znovu.{2}",
+		"An email reached a spam trap that signed up through your form in the last few days, as a script filling in your form would. Check its latest signups, then resume": "E-mail dorazil do spamové pasti, která se v posledních dnech přihlásila přes váš formulář. Tak to dělají roboti. Zkontrolujte poslední přihlášení a pak odesílání obnovte",
+		"{0} {1}": "{0} {0|člověk|lidé|lidí}",
+		" The {0} {1} yet get your last-chance email instead: a click on it keeps them.": " Kdo zatím žádný neotevřel, dostane místo newsletteru poslední výzvu ({0}). Kliknutím si odběr nechá.",
+		" The {0} you've never emailed are left out of this one.": " Kontakty, kterým jste ještě nikdy nepsali, jsme tentokrát vynechali ({0}).",
+		"Your next issue goes to your readers": "Další e-mail odejde těm, kdo vás čtou",
+		"Your issue goes on to your readers": "E-mail dál odchází těm, kdo vás čtou",
+		"{0} goes on to the people who read your emails.{1}{2}": "{0} dál odchází lidem, kteří vaše e-maily čtou.{1}{2}",
+		"Your issue": "Váš e-mail"
+	},
+	"lib/domain-records.js": {
+		"Found": "Nalezeno",
+		"Waiting for DNS": "Čeká na DNS",
+		"Retrying": "Zkoušíme znovu",
+		"Not found, check the records": "Nenalezeno, zkontrolujte záznamy",
+		"Not set up": "Nenastaveno",
+		"Not found, add it": "Nenalezeno, přidejte ho",
+		"More than one record, keep one": "Záznamů je víc, nechte jeden",
+		"Not valid, check the record": "Neplatný, zkontrolujte záznam",
+		"Found on {0}": "Nalezeno na {0}",
+		" {0} {1} record{2}.": " Typ {1}, počet záznamů: {0}.",
+		"One": "1",
+		"Two": "2",
+		"Three": "3",
+		"Signature (DKIM)": "Podpis (DKIM)",
+		"Proves the emails come from you.{0}": "Dokazuje, že e-maily jsou od vás.{0}",
+		"Return path": "Adresa pro vrácené e-maily",
+		"Bounces come back to {0}, so SPF passes for your domain.": "Nedoručené e-maily se vracejí na {0}, takže pro vaši doménu projde SPF.",
+		"Records need a fix": "Záznamy je potřeba opravit",
+		"Ready": "Připraveno",
+		"Records not found": "Záznamy nenalezeny"
+	},
+	"lib/domain-dns-rules.js": {
+		"return path": "adresa pro vrácené e-maily",
+		"{0}'s {1} record{2}": "{0}, {1}",
+		"{0} {1} behind a proxy, which hides {2} from inboxes. On Cloudflare, set {3} to DNS only.": "{0}: záznam je za proxy, která ho před schránkami skrývá. Na Cloudflare ho nastavte na DNS only.",
+		"{0} {1} match the Domains page. Copy {2} again from there.": "{0}: záznam neodpovídá stránce Domény. Zkopírujte ho odtud znovu.",
+		"{0} {1} in its DNS anymore. Add {2} back.": "{0}: záznam v DNS už chybí. Přidejte ho zpět."
+	},
+	"lib/warmup-status.js": {
+		"A part of your new contacts gets it first, to check the addresses work and the readers want it: it protects your sender reputation. It's only the first time: your next issues go to them at once.": "Nejdřív ho dostane jen část nových kontaktů. Ověříme tak, že adresy fungují a čtenáři o něj stojí, a chráníme vaši pověst odesílatele. Platí to jen poprvé, další e-maily dostanou všichni najednou.",
+		"Gmail trusts a domain more as its volume grows steadily, so Mailovna paces its Gmail readers: each good day lets the next send twice as many.": "Gmail doméně věří víc, když objem roste postupně. Mailovna proto čtenářům na Gmailu odesílá po částech a po každém dobrém dni může další den poslat dvojnásobek.",
+		"Waiting protects your reputation with Gmail. Resuming earlier still waits for those {0} hours.": "Čekání chrání vaši pověst u Gmailu. I po dřívějším obnovení se počká celých {0} hodin.",
+		"in about {0}": "asi za {0}",
+		"{0} {1}": "nejdřív {0} po předchozí části",
+		"{0} first ({1})": "Nejdřív {0} ({1})",
+		"All": "Všech",
+		"The other": "Zbývajících",
+		"first": "Nejdřív",
+		"more": "Dalších",
+		"{0} {1} ({2}), {3}": "{1} {0} ({2}), {3}",
+		"tomorrow": "zítra",
+		"This newsletter's domain": "Doména tohoto newsletteru",
+		"The other {0} Gmail readers get it from {1}.": "Zbývající čtenáři na Gmailu ({0}) ho dostanou od {1}.",
+		"over the next {0}": "v dalších dnech ({0})",
+		"Gmail gets it again in {0}.": "Na Gmail zase odejde za {0}.",
+		"your {0} Gmail readers over {1}.": "čtenáři na Gmailu ({0}) ho dostanou postupně ({1}).",
+		"Your {0} Gmail readers get it {1}.": "Čtenáři na Gmailu ({0}) ho dostanou {1}.",
+		"{0} of your {1} Gmail readers today.": "Dnes {0} z {1} čtenářů na Gmailu.",
+		"the other {0} {1}.": "zbývajících {0} {1}."
+	},
+	"lib/rate-levels.js": {
+		"{0}{1} of {2}{3} (limit {4})": "{0}{1} {2}{3} (limit {4})",
+		"{0} with {1} {2}": "{0} (od {1} případů)"
+	},
+	"lib/first-send.js": {
+		"{0} {1} of {2} (limit {3})": "{1} {2} (limit {3})",
+		"The {0} {1} new contacts had {2}": "U nových kontaktů ({1}) je {2}"
+	},
+	"lib/sending-rules.js": {
+		"Newsletter not found": "Newsletter jsme nenašli",
+		"Add a from email to the newsletter": "Doplňte newsletteru adresu odesílatele",
+		"Add a postal address to the newsletter": "Doplňte newsletteru poštovní adresu",
+		"Add a subject": "Doplňte předmět",
+		"The email is {0} KB. Gmail clips emails over 100 KB.": "E-mail má {0} kB. Gmail e-maily nad 100 kB ořezává.",
+		"Turn on the newsletter's website to publish on it": "Pro zveřejnění na webu zapněte web newsletteru",
+		"Add content": "Doplňte obsah",
+		"Check where these contacts came from": "Zkontrolujte, odkud tyto kontakty pocházejí",
+		"Check that these contacts asked for your emails": "Zkontrolujte, že tyto kontakty o vaše e-maily požádaly",
+		"Inboxes like Gmail refuse emails they read as unsolicited: check that these contacts asked for your emails": "Schránky jako Gmail odmítají e-maily, které považují za nevyžádané. Zkontrolujte, že o ně tyto kontakty požádaly",
+		"Check that these contacts expect your emails": "Zkontrolujte, že tyto kontakty vaše e-maily čekají",
+		"check that your contacts expect your emails": "zkontrolujte, že kontakty vaše e-maily čekají",
+		"on a campaign": "v kampani",
+		"on this campaign": "v této kampani",
+		"{0}, from contacts who signed up through your form in the last {1} days. Check where your latest signups come from before you resume": "{0} u kontaktů, které se přihlásily přes formulář za posledních {1} dní. Než odesílání obnovíte, zkontrolujte, odkud poslední přihlášení jsou",
+		": at {0}, the account is blocked": ". Při {0} se účet zablokuje",
+		": at {0}, a person at Mailovna takes a look before the rest goes out": ". Při {0} se na zbytek před odesláním podívá člověk z Mailovny",
+		"{0}. {1} before you resume{2}.": "{0}. {1}, a pak odesílání obnovte{2}.",
+		"over the last {0} days": "za posledních {0} dní",
+		"since the account was unblocked": "od odblokování účtu",
+		"{0}, from contacts who signed up through your form in the last {1} days. Nothing is paused: check where your latest signups come from.": "{0} u kontaktů, které se přihlásily přes formulář za posledních {1} dní. Nic se nepozastavilo, jen zkontrolujte, odkud poslední přihlášení jsou.",
+		"check where your recent contacts came from": "zkontrolujte, odkud pocházejí nové kontakty",
+		"{0}. Nothing is paused{1}: {2}.": "{0}. Nic se nepozastavilo{1}, ale {2}.",
+		", but at {0} the account is blocked": " (při {0} se účet zablokuje)"
+	},
+	"lib/automations.js": {
+		"Its account was blocked": "Účet byl zablokovaný",
+		"on an automation": "v automatizaci",
+		"on this automation": "v této automatizaci"
+	},
+	"lib/content-warnings.js": {
+		"HTML blocks": "Bloky HTML",
+		"{0} goes out as written: only {{first_name}}, {{email}} and your contact fields are filled in": "{0} se odešle tak, jak je. Doplňují se jen {{first_name}}, {{email}} a vaše pole kontaktů"
+	},
+	"lib/test-recipients.js": {
+		"Only the newsletter's admins send tests outside its team, and {0} isn't on it": "Mimo tým můžou testy posílat jen správci newsletteru a {0} v týmu není",
+		"to: {0} isn't an email address": "{0} není e-mailová adresa",
+		"This address unsubscribed, bounced or complained before": "Tato adresa se dřív odhlásila, nešla doručit nebo si stěžovala",
+		"Your tests reach {0} addresses outside your team a day. Try again tomorrow.": "Mimo tým můžete testy poslat nejvýš na {0} adres denně. Zkuste to zítra.",
+		"{0} got enough test emails today. Try again tomorrow.": "{0} dnes dostala testů dost. Zkuste to zítra."
+	},
+	"lib/contact-status.js": {
+		"A {0} contact can't become {1}": "Kontakt ve stavu {0} nejde změnit na {1}"
+	},
+	"lib/website-analytics.js": {
+		"Google Analytics takes a GA4 measurement ID, which starts with G-. UA- IDs are Universal Analytics', which no longer collects data": "Google Analytics potřebuje ID měření GA4, které začíná na G-. ID začínající na UA- patří starým Universal Analytics, které už data nesbírají",
+		"That's a Tag Manager container ID: paste it under Tag Manager": "Tohle je ID kontejneru Tag Manageru, vložte ho do pole Tag Manager",
+		"Google Analytics takes a measurement ID, which starts with G-": "Google Analytics potřebuje ID měření, které začíná na G-",
+		"That's a Google Analytics measurement ID: paste it under Google Analytics": "Tohle je ID měření Google Analytics, vložte ho do pole Google Analytics",
+		"Tag Manager takes a container ID, which starts with GTM-": "Tag Manager potřebuje ID kontejneru, které začíná na GTM-",
+		"The Meta pixel takes its pixel ID, the 15 or 16 digits under its name in Events Manager": "Meta pixel potřebuje své ID, 15 nebo 16 číslic pod názvem ve Správci událostí"
+	},
+	"lib/website-code-check.js": {
+		"Custom code, line {0}: {1}": "Vlastní kód, řádek {0}: {1}",
+		"this script nests too deeply for browsers to read.": "skript má příliš mnoho vnoření, prohlížeč ho nepřečte.",
+		"this script has curly quotes (“ ”), which JavaScript doesn't read. Type straight quotes (\") instead.": "skript obsahuje typografické uvozovky (“ ”), kterým JavaScript nerozumí. Napište rovné (\").",
+		"this script ends too early: a } or a ) is missing.": "skript končí předčasně, chybí } nebo ).",
+		"this script has a JavaScript error: {0}.": "skript obsahuje chybu JavaScriptu: {0}."
+	},
+	"lib/editor-undo-delete.js": {
+		"HTML block": "Blok HTML",
+		"HTML blocks": "Bloky HTML"
+	},
+	"lib/video-thumbnails.js": {
+		"Mailovna couldn't find this video: check that it's public or unlisted": "Tohle video jsme nenašli. Zkontrolujte, že je veřejné nebo neveřejné s odkazem",
+		"The video's site took too long to answer, try again": "Web s videem dlouho neodpovídal, zkuste to znovu",
+		"Mailovna couldn't read this video's picture": "Obrázek videa se nepodařilo načíst"
+	},
+	"components/ChartSendsDaily.jsx": {
+		"{0} emails sent over the last {1} days": "Za posledních {1} dní odesláno e-mailů: {0}",
+		"No emails sent in 30 days": "Za 30 dní neodešel žádný e-mail"
+	},
+	"components/DialogAttention.jsx": {
+		"Alerts keep their details since Oct 20, 2026, so this is the general explanation.": "Podrobnosti ukládáme až od 20. 10. 2026, tohle je proto jen obecné vysvětlení."
+	},
+	"app/(site)/help/list-cleanup/page.js": {
+		", while the cleanup is on.": ", když je čištění zapnuté."
+	},
+	"app/(site)/help/contacts/page.js": {
+		"A contact's page": "Stránka kontaktu",
+		"A segment's page": "Stránka segmentu"
+	},
+	"app/(site)/help/writing/page.js": {
+		"A picture and its toolbar": "Obrázek a jeho lišta",
+		"A video in an issue": "Video v e-mailu",
+		"A button and the bar above it": "Tlačítko a lišta nad ním",
+		"A box and its colors": "Rámeček a jeho barvy",
+		"A section and who sees it": "Sekce a kdo ji uvidí",
+		"A test email, sent as one of your contacts": "Testovací e-mail podle jednoho z kontaktů"
+	}
+}

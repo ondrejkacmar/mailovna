@@ -1,0 +1,18 @@
+/* The drawn dashboard on sign-in: its chart draws itself once, then notices take turns under it. Still, it shows the
+   finished chart and the first notice. */
+.notices { display: grid; }
+.notice { grid-area: 1 / 1; }
+.notice:not(:first-child) { opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+	.chart { animation: reveal 1200ms cubic-bezier(0.77, 0, 0.175, 1) 300ms both; }
+	.notice { animation: turn 10.5s linear calc(1200ms + var(--turn) * 3.5s) infinite both; }
+}
+
+@keyframes reveal { from { clip-path: inset(-2px 100% 0 0); } to { clip-path: inset(-2px 0 0 0); } }
+/* Three notices, a third of the round each. */
+@keyframes turn {
+	0% { opacity: 0; translate: 0 12px; filter: blur(2px); animation-timing-function: cubic-bezier(0.2, 0, 0, 1); }
+	4%, 29% { opacity: 1; translate: 0; filter: none; }
+	33%, 100% { opacity: 0; translate: 0 -8px; filter: blur(2px); }
+}

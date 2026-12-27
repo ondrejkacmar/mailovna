@@ -1,0 +1,536 @@
+{
+	"lib/newsletter-sections.js": {
+		"General": "Obecné",
+		"Design": "Vzhled",
+		"Signup forms": "Přihlašovací formuláře",
+		"Notifications": "Oznámení",
+		"Team": "Tým"
+	},
+	"components/NavLinks.jsx": {
+		"API keys": "API klíče"
+	},
+	"app/(app)/api-keys/page.js": {
+		"API keys": "API klíče"
+	},
+	"lib/website-code.js": {
+		"paste only the code the tool gives you, not a whole page.": "vložte jen kód, který vám nástroj dal, ne celou stránku.",
+		"meta tags are read before custom code runs, so this one would do nothing. To verify your domain for a tool, use the DNS record it offers instead.": "meta značky se čtou dřív, než se vlastní kód spustí, takže by nic neudělala. K ověření domény použijte DNS záznam, který nástroj nabízí.",
+		"custom code takes up to {0} tags.": "vlastní kód může mít nejvýš {0} značek.",
+		"that's {0} code. Paste it under {1} instead, where it also gets an event for each signup.": "tohle je kód služby {0}. Vložte ho do části {1}, kde zaznamená i každé přihlášení.",
+		"this script uses document.write, which would erase your website's page. Use the tool's async code instead.": "skript používá document.write, který by stránku smazal. Použijte asynchronní verzi kódu."
+	},
+	"lib/social.js": {
+		"Keep the link under 300 characters": "Odkaz může mít nejvýš 300 znaků",
+		"Use a {0} link like {1}": "Zadejte odkaz na {0}, třeba {1}",
+		"Add at most {0} social links": "Přidat můžete nejvýš {0} odkazů na sítě",
+		"Share on {0}": "Sdílet na {0}"
+	},
+	"lib/contacts.js": {
+		"This email's domain can't receive email": "Doména tohoto e-mailu nepřijímá poštu",
+		"There's already a field called \"{0}\"": "Pole „{0}“ už existuje",
+		"Their address bounced, so it can't be emailed again": "Adresa je nedoručitelná, takže na ni už nejde psát",
+		"They marked an email as spam, so they can't be emailed again": "Kontakt označil e-mail jako spam, takže mu už nejde psát",
+		"The email provider refused this address, so it can't be emailed again": "Odesílací služba adresu odmítla, takže na ni už nejde psát",
+		"This address is on your account's do-not-email list": "Adresa je na seznamu, kam váš účet nepíše",
+		"This contact just changed, try again": "Kontakt se právě změnil, zkuste to znovu"
+	},
+	"lib/contact-import.js": {
+		"Newsletter not found": "Newsletter nenalezen",
+		"Confirm that these people agreed to receive your emails": "Potvrďte, že tito lidé s e-maily souhlasili",
+		"Too many rows in a chunk": "Příliš mnoho řádků najednou",
+		"Import not found": "Import nenalezen",
+		"This import didn't leave this address out": "Tento import tuto adresu nevynechal",
+		"Only role addresses and throwaway inboxes can be brought back": "Vrátit jdou jen obecné adresy a dočasné schránky",
+		"This address unsubscribed, bounced or complained before": "Adresa se dřív odhlásila, byla nedoručitelná nebo si stěžovala"
+	},
+	"lib/use-send-campaign.js": {
+		"Under review: it goes out once it's checked": "Kontrolujeme ho, po schválení odejde",
+		"Published on your website": "Zveřejněno na webu",
+		"Sending started": "Odesílání začalo",
+		"Scheduled for {0}": "Naplánováno na {0}",
+		"Unscheduled, it's a draft again": "Plán je zrušený, je z ní zase koncept"
+	},
+	"lib/upload-image.js": {
+		"Use a PNG, JPEG, GIF or WebP image": "Použijte obrázek PNG, JPEG, GIF nebo WebP",
+		"Couldn't read {0}": "Soubor {0} se nepodařilo přečíst",
+		"Upload failed, try again": "Nahrání se nepodařilo, zkuste to znovu",
+		"Couldn't load your images": "Obrázky se nepodařilo načíst",
+		"Couldn't read the image": "Obrázek se nepodařilo přečíst"
+	},
+	"lib/team-rules.js": {
+		"Owner": "Vlastník",
+		"Admin": "Správce",
+		"Member": "Člen",
+		"Everything on this newsletter: writing, sending, contacts and settings. Not billing or domains.": "V tomto newsletteru může všechno: psát, odesílat, spravovat kontakty i nastavení. Kromě plateb a domén.",
+		"Writes and edits drafts, sends tests to the team, and adds, imports and edits contacts. Doesn't send, change settings, export or delete.": "Píše a upravuje koncepty, posílá testy týmu, přidává, importuje a upravuje kontakty. Neodesílá, nemění nastavení, neexportuje a nemaže."
+	},
+	"lib/remote-image.js": {
+		"The image link points at an address Mailovna can't reach": "Odkaz na obrázek vede na adresu, kam se Mailovna nedostane",
+		"The image link took too long to answer": "Odkaz na obrázek neodpověděl včas",
+		"Images must be under 4 MB": "Obrázek může mít nejvýš 4 MB",
+		"The image link answered {0}": "Odkaz na obrázek vrátil chybu {0}",
+		"The image link redirects too many times": "Odkaz na obrázek má příliš mnoho přesměrování"
+	},
+	"lib/providers.js": {
+		"Other": "Ostatní"
+	},
+	"lib/overview-series.js": {
+		"A period can be up to {0} days": "Období může mít nejvýš {0} dní",
+		"Last 7 days": "Posledních 7 dní",
+		"24 hours": "24 hodin",
+		"7 days": "7 dní",
+		"30 days": "30 dní",
+		"90 days": "90 dní",
+		"12 months": "12 měsíců",
+		"1 day": "1 den",
+		"{0} days": "{0} {0|den|dny|dní}"
+	},
+	"lib/inbox-check.js": {
+		"Reply so Mailovna's emails reach your inbox": "Odpovězte, ať vám e-maily z Mailovny chodí do schránky",
+		"Reply to this email with anything, like “got it”.": "Odpovězte na tento e-mail cokoli, třeba „mám to“.",
+		"It tells your mail app you want Mailovna's emails, so the ones that matter reach your inbox: a campaign that needs you, a problem with your domain, your summary.": "Vaše pošta tak pozná, že o e-maily z Mailovny stojíte, a ty důležité vám dorazí: kampaň, která čeká na vás, problém s doménou nebo souhrn.",
+		"Mailovna only emails you about your account, never marketing.": "Mailovna vám píše jen kvůli účtu, nikdy neposílá reklamu.",
+		"Found this in another folder? Move it to your inbox too.": "Našli jste ho v jiné složce? Přesuňte ho do doručené pošty."
+	},
+	"lib/editor-problems.js": {
+		"This button needs its text and a link": "Tlačítku chybí text a odkaz",
+		"This button needs a link": "Tlačítku chybí odkaz",
+		"This button needs its text": "Tlačítku chybí text",
+		"Buttons": "Tlačítka",
+		"Sections": "Sekce"
+	},
+	"lib/callouts.js": {
+		"Gray": "Šedá",
+		"Yellow": "Žlutá",
+		"Green": "Zelená",
+		"Blue": "Modrá",
+		"Pink": "Růžová"
+	},
+	"lib/scheduling.js": {
+		"Scheduled send didn't start": "Naplánované odeslání nezačalo",
+		"{0}. \"{1}\" is a draft again.": "{0}. Z „{1}“ je zase koncept."
+	},
+	"lib/content-review-codes.js": {
+		"Under review: a person checks it before it goes out. {0}": "Kontrolujeme: než odejde, projde ho člověk. {0}",
+		"This issue can't be sent": "Tento e-mail nejde odeslat",
+		"This change can't go on your website, so your page keeps its current version": "Tuto změnu nejde zveřejnit, na webu zůstává současná verze",
+		"Too many changes to check this hour: try again later": "Za tuto hodinu bylo změn ke kontrole příliš, zkuste to později"
+	},
+	"lib/welcome-content.js": {
+		"Thanks for joining {0}.": "Děkuji za odběr newsletteru {0}.",
+		"Welcome to {0}": "Vítá vás {0}",
+		"The next issue lands in your inbox. Hit reply to say hi.": "Další newsletter vám přijde do schránky. Klidně odpovězte a pozdravte."
+	},
+	"lib/confirmation-content.js": {
+		"Confirmation email needs a subject": "Potvrzovací e-mail musí mít předmět",
+		"Confirmation email needs its button: a link to {0}, which becomes each subscriber's own link": "V potvrzovacím e-mailu chybí tlačítko s odkazem {0}, ze kterého každý odběratel dostane vlastní odkaz"
+	},
+	"lib/last-chance-content.js": {
+		"Last-chance email needs its button: a link to {0}, which keeps each contact who clicks it": "V poslední výzvě chybí tlačítko s odkazem {0}, které kontakt po kliknutí ponechá v seznamu"
+	},
+	"lib/schedule.js": {
+		"Pick a date and time": "Vyberte datum a čas",
+		"Pick a time in the future": "Vyberte čas v budoucnosti",
+		"Pick a time within a year": "Vyberte čas do jednoho roku"
+	},
+	"lib/actions/shared.js": {
+		"Create a newsletter first": "Nejdřív vytvořte newsletter",
+		"Newsletter not found": "Newsletter nenalezen"
+	},
+	"lib/actions/dashboard.js": {
+		"This newsletter's owner needs a plan for this": "Vlastník newsletteru k tomu potřebuje tarif",
+		"This newsletter's account is paused for now: its owner knows why": "Účet newsletteru je teď pozastavený, vlastník zná důvod",
+		"This newsletter's plan has no emails left this month: its owner can upgrade it": "Newsletter má e-maily na tento měsíc vyčerpané, vlastník může přejít na vyšší tarif",
+		"This newsletter's plan is over its subscribers: its owner can upgrade it": "Newsletter má víc odběratelů, než tarif dovoluje, vlastník může přejít na vyšší"
+	},
+	"lib/contact-filters.js": {
+		"Before": "Před",
+		"After": "Po",
+		"Between": "Mezi"
+	},
+	"lib/automation-state.js": {
+		"Automation turned off": "Automatizace se vypnula",
+		"{0} stopped: {1}. The people in it wait where they are until you turn it back on.": "{0} se zastavila: {1}. Lidé v ní počkají, dokud ji znovu nezapnete.",
+		"An automation": "Automatizace"
+	},
+	"lib/signups.js": {
+		"This address signed up too many times today. Try again tomorrow.": "Tato adresa se dnes přihlásila příliš mnohokrát. Zkuste to zítra."
+	},
+	"lib/sending-check-codes.js": {
+		"In review: a person at Mailovna takes a look before the rest goes out. {0}": "Kontrolujeme: než odejde zbytek, podívá se na něj člověk z Mailovny. {0}",
+		"In review: a person at Mailovna takes a look before your next emails go out. {0}": "Kontrolujeme: než odejdou další e-maily, podívá se na ně člověk z Mailovny. {0}"
+	},
+	"lib/profile.js": {
+		"Keep your name under {0} characters": "Jméno může mít nejvýš {0} znaků",
+		"Choose a photo you uploaded": "Vyberte fotku, kterou jste nahráli"
+	},
+	"lib/newsletters.js": {
+		"An account has up to {0} newsletters": "Účet může mít nejvýš {0} newsletterů"
+	},
+	"lib/name-rules.js": {
+		"This name isn't available, pick another one": "Tento název není k dispozici, zvolte jiný",
+		"{0} isn't available, pick another slug": "{0} není k dispozici, zvolte jiný slug"
+	},
+	"lib/editor-undo-delete.js": {
+		"{0} deleted": "Smazáno: {0}",
+		"{0} {1} deleted": "Smazáno: {0} {1}"
+	},
+	"lib/editor-block-handle.js": {
+		"Drag to move": "Tažením přesunete"
+	},
+	"lib/video-links.js": {
+		"Paste a YouTube or Vimeo link": "Vložte odkaz na YouTube nebo Vimeo"
+	},
+	"lib/validation.js": {
+		"The content is {0} KB. The limit is {1} KB.": "Obsah má {0} KB. Limit je {1} KB."
+	},
+	"lib/use-autosave.js": {
+		"Couldn't save": "Nepodařilo se uložit"
+	},
+	"lib/review-reply.js": {
+		"We typically reply within {0} hours": "Obvykle odpovídáme do {0} hodin"
+	},
+	"lib/crop-image.js": {
+		"Couldn't crop the image": "Obrázek se nepodařilo oříznout"
+	},
+	"lib/buttons.js": {
+		"Add text and a link to each button": "Doplňte každému tlačítku text a odkaz"
+	},
+	"lib/merge-tags.js": {
+		"en-US": "cs-CZ",
+		"Jane": "Jana"
+	},
+	"lib/account-health.js": {
+		"Unsubscribes are high": "Hodně lidí se odhlašuje",
+		"Bounces, complaints or refusals are high": "Je hodně nedoručených e-mailů, stížností nebo odmítnutí"
+	},
+	"lib/sender-review-codes.js": {
+		"People who sign up on your forms still get their welcome and confirmation emails, and contacts added by hand or through the API get theirs once it's approved.": "Lidé z formulářů dál dostávají uvítací a potvrzovací e-maily. Kontakty přidané ručně nebo přes API je dostanou po schválení.",
+		"In review: a person at Mailovna looks at this newsletter before its next issues go out. {0}": "Kontrolujeme: než odejdou další e-maily, podívá se na newsletter člověk z Mailovny. {0}",
+		"In review: Mailovna has a few questions about this newsletter, on your overview": "Kontrolujeme: na stránce Přehled máte k newsletteru pár otázek",
+		"In review: a person at Mailovna reads your answers. {0}": "Kontrolujeme: vaše odpovědi čte člověk z Mailovny. {0}",
+		"This newsletter can't send for now": "Tento newsletter teď nemůže odesílat",
+		"Being checked: a quick look at this newsletter before it goes out, which usually takes a few minutes": "Probíhá rychlá kontrola newsletteru před odesláním, obvykle trvá pár minut"
+	},
+	"lib/plans.js": {
+		"Your list: {0} contacts.": "Váš seznam má {0} kontaktů.",
+		"{0} No plan covers a list that large.": "{0} Tak velký seznam žádný tarif nepokrývá.",
+		"{0} You need {1} (up to {2}).": "{0} Potřebujete {1} (až {2})."
+	},
+	"lib/summary.js": {
+		"yesterday": "včera",
+		"this week": "tento týden",
+		"1 person": "1 člověk",
+		"{0} people": "{0} {0|člověk|lidé|lidí}",
+		"You passed {0} subscribers {1}.": "Máte přes {0} odběratelů, hranici jste překročili {1}.",
+		"Every list starts here: {0} joined {1}.": "Tak začíná každý seznam. Noví odběratelé {1}: {0}.",
+		"Your last issue opened {0}% above your average.": "Poslední e-mail měl o {0} % vyšší otevření než váš průměr.",
+		"Your list grew {0}% {1}.": "Seznam {1} narostl o {0} %.",
+		"More people left than joined {0}. That happens after an issue goes out.": "Odešlo víc lidí, než přišlo ({0}). Po odeslání e-mailu se to stává.",
+		"A link to your website in your next post brings readers in.": "Nové čtenáře přivede odkaz na váš web v příštím příspěvku.",
+		"{0} joined {1}. Keep going.": "Noví odběratelé {1}: {0}. Jen tak dál.",
+		"{0} joined {1}, {2} more than the {3} before.": "Noví odběratelé {1}: {0}, o {2} víc než v předchozím období.",
+		"More people joined {0} than in any {1} of the last {2}.": "Tolik nových odběratelů jako {0} už dlouho nepřibylo.",
+		"Your list grew {0} {1}s in a row.": "Seznam roste už {0}. období za sebou."
+	},
+	"lib/team.js": {
+		"You'll write and send its issues, look after its contacts and change its settings.": "Budete psát a odesílat e-maily, starat se o kontakty a měnit nastavení.",
+		"You'll write and edit its drafts, send tests to its team, and add and edit its contacts.": "Budete psát a upravovat koncepty, posílat testy týmu, přidávat a upravovat kontakty.",
+		"Only the emails this server allows can sign in: add {0} to ALLOWED_EMAILS first": "Přihlásit se můžou jen povolené e-maily, nejdřív přidejte {0} do ALLOWED_EMAILS",
+		"Throwaway inboxes can't join a team": "Dočasné schránky se do týmu přidat nemůžou",
+		"Hi {0},": "Dobrý den, {0},",
+		"an admin": "správce",
+		"a member": "člen",
+		"{0} invited you to work on {1} with them on {2}, as {3}. {4}": "{0} vás zve ke spolupráci na {1} ve službě {2}, vaše role: {3}. {4}",
+		"The link works for {0} days: sign in with {1} to join. If you weren't expecting it, you can ignore this email.": "Odkaz platí {0} {0|den|dny|dní}. Přihlaste se adresou {1}. Pokud pozvánku nečekáte, e-mail ignorujte.",
+		"Join {0}": "Přidat se k {0}",
+		"Join {0} on {1}": "Pozvánka k {0} ve službě {1}",
+		"email is invalid": "e-mail není platný",
+		"This server can't send Mailovna's own emails, so it can't send invitations": "Tento server neumí posílat e-maily Mailovny, takže nemůže poslat pozvánku",
+		"That's your own address: you already have this newsletter": "To je vaše adresa, tento newsletter už máte",
+		"{0} is already on this newsletter's team: change their role instead": "{0} už v týmu je, změňte jen roli",
+		"A newsletter's team has {0} people at most. Remove someone to invite someone else.": "Tým může mít nejvýš {0} lidí. Chcete-li pozvat dalšího, někoho odeberte.",
+		"You can send {0} invitations {1}. Try again tomorrow.": "Můžete odeslat {0} pozvánek {1}. Zkuste to zítra.",
+		"This address got enough invitations today. Try again tomorrow.": "Tato adresa dnes dostala pozvánek dost. Zkuste to zítra.",
+		"{0} is already invited": "{0} už pozvánku má",
+		"Couldn't send the invitation. Try again in a minute.": "Pozvánku se nepodařilo odeslat. Zkuste to za minutu.",
+		"This invitation isn't valid anymore. Ask for a new one.": "Pozvánka už neplatí. Požádejte o novou.",
+		"This invitation is for {0}": "Pozvánka je pro {0}",
+		"You own this newsletter already": "Tento newsletter už vlastníte"
+	},
+	"lib/notifications.js": {
+		"Importing {0}": "Importujeme {0}",
+		"Import of {0} stopped": "Import {0} se zastavil",
+		"It stopped before the end of the file": "Zastavil se před koncem souboru",
+		"{0} added before it stopped.": "Do té doby přidáno: {0}.",
+		"Import the file again for the rest: the contacts already in stay as they are.": "Zbytek přidáte novým importem souboru. Kontakty, které už v seznamu jsou, se nezmění.",
+		"Imported {0} new {1}": "Nově importováno: {0}",
+		"{0} already there": "už v seznamu: {0}",
+		"{0} left out": "vynecháno: {0}",
+		"{0} into {1}": "{0}, newsletter {1}",
+		"Into {0}": "Do newsletteru {0}",
+		"Campaign sent": "Kampaň odeslaná",
+		"{0} went out to {1} {2}.": "{0}: odesláno, příjemců {1}.",
+		"Your issue": "Váš e-mail"
+	},
+	"lib/automations.js": {
+		"This automation starts on its own trigger: only one that starts when someone is added to it takes people by hand": "Automatizace má vlastní spouštěč. Ručně jde přidávat jen do té, která začíná přidáním kontaktu",
+		"Turn the automation on first": "Nejdřív automatizaci zapněte",
+		"Only active contacts can be added to an automation": "Do automatizace jde přidat jen aktivní kontakt",
+		"Automations are waiting: you've used this month's {0} emails": "Automatizace čekají, měsíční limit {0} e-mailů je vyčerpaný",
+		"Their emails go out as soon as you upgrade{0}. Nobody misses one: the people in them wait where they are.": "E-maily odejdou hned po přechodu na vyšší tarif{0}. Nikdo o žádný nepřijde, lidé v nich počkají.",
+		", or when your emails reset on {0}": ", nebo s novým obdobím {0}",
+		"the automation “{0}”": "automatizace „{0}“",
+		"Check where these contacts came from": "Ověřte, odkud tyto kontakty jsou",
+		"Check that these contacts asked for your emails": "Ověřte, že tyto kontakty o e-maily stály",
+		"{0}. {1} before you turn it back on": "{0}. Než ji znovu zapnete: {1}",
+		"Newsletter not found": "Newsletter nenalezen",
+		"Email {0}": "E-mail {0}",
+		"A newsletter on your plan has {0} at most: turn another one off first, or upgrade": "Ve vašem tarifu může mít newsletter nejvýš {0}. Vypněte jinou, nebo přejděte na vyšší tarif",
+		"{0}. Take out the contacts you can't vouch for, then turn it back on: the next ones go in a step checked like this one": "{0}. Odeberte kontakty, za které se nemůžete zaručit, a znovu ji zapněte. Další část pak zkontrolujeme stejně"
+	},
+	"lib/import-jobs.js": {
+		"en-US": "cs-CZ",
+		"The upload stopped before the end of the file": "Nahrávání se zastavilo před koncem souboru",
+		"An import takes {0} rows at most": "Import může mít nejvýš {0} řádků",
+		"Import not found": "Import nenalezen",
+		"No rows": "Žádné řádky",
+		"This import stopped: start a new one": "Import se zastavil, spusťte nový",
+		"Part of the file couldn't be imported": "Část souboru se nepodařilo importovat"
+	},
+	"lib/domains.js": {
+		"Domain not found": "Doména nenalezena",
+		"Subdomains of {0} can't send from Mailovna: add a domain you own, or send from your newsletter's Mailovna address": "Ze subdomén {0} odesílat nejde. Přidejte vlastní doménu, nebo použijte adresu od Mailovny",
+		"This domain can't be added": "Tuto doménu nejde přidat",
+		"{0} is already added": "Doména {0} už je přidaná",
+		"{0} is used by another Mailovna account": "Doménu {0} používá jiný účet Mailovny",
+		"A campaign is sending or scheduled from {0}. Wait until it's sent or cancel it first.": "Z domény {0} se odesílá nebo je naplánovaná kampaň. Počkejte na odeslání, nebo ji zrušte."
+	},
+	"lib/domain-dns.js": {
+		"Sending from {0} stopped": "Odesílání z {0} se zastavilo",
+		"Then click Check now on the Domains page. Until then nothing goes out from it, and a campaign sending from it pauses.": "Potom na stránce Domény klikněte na Zkontrolovat teď. Do té doby z ní nic neodejde a rozeslaná kampaň se pozastaví."
+	},
+	"lib/signup-bounces.js": {
+		"{0} of the last {1} confirmation and welcome emails to people who signed up on {2}'s forms bounced": "Z posledních {1} potvrzovacích a uvítacích e-mailů lidem z formulářů {2} se jich {0} vrátilo",
+		"Signup emails in review": "E-maily novým odběratelům kontrolujeme",
+		"{0}, which is what a bot typing made-up addresses into a form looks like. New signups are still added, and their emails wait until a person at Mailovna takes a look. {1}.": "{0}. Tak obvykle vypadá robot, který zadává vymyšlené adresy. Nové kontakty se dál přidávají a e-maily pro ně počkají, než se na to podívá člověk z Mailovny. {1}.",
+		"Signup emails are back on": "E-maily novým odběratelům zase odcházejí",
+		"The confirmation and welcome emails that waited for {0}'s new signups go out now, and the next ones go as usual.": "Čekající potvrzovací a uvítací e-maily newsletteru {0} teď odcházejí a další půjdou jako obvykle.",
+		"The confirmation emails that waited for the people you added to {0} through the API won't go out: they stay on your list as pending and get no issues. Add only people who asked for your newsletter.": "Potvrzovací e-maily lidem přidaným do {0} přes API neodejdou. Zůstanou v seznamu jako čekající a newsletter nedostanou. Přidávejte jen lidi, kteří o newsletter stáli.",
+		"The signups that waited were addresses a bot typed into {0}'s forms, so they're off your list and get no email. The next signups get theirs as usual.": "Čekající adresy zadal do formulářů {0} robot. Odebrali jsme je a žádný e-mail nedostanou. Další odběratelé ho dostanou jako obvykle."
+	},
+	"lib/account-blocks.js": {
+		"Your plan isn't billed while it's blocked, and ends on {0} if it's still blocked then. ": "Během zablokování tarif neplatíte. Pokud potrvá do {0}, tarif skončí. ",
+		"Account blocked": "Účet je zablokovaný",
+		"{0}Sending and imports are off, but you can still clean your list: make contacts dormant, unsubscribe or remove them. {1}{2}{3}": "{0}Odesílání a importy jsou vypnuté, seznam ale můžete pročistit: kontakty označte jako spící, odhlaste nebo smažte. {1}{2}{3}",
+		"Account unblocked": "Účet je odblokovaný",
+		"Your account can send again.": "Účet může zase odesílat.",
+		"Your account is unblocked: pick a plan on the billing page to send again.": "Účet je odblokovaný. K odesílání si na stránce Platby vyberte tarif.",
+		"The campaign the block paused waits for you to resume it from its page.": "Kampaň pozastavenou při zablokování spustíte znovu na její stránce.",
+		"The {0} campaigns the block paused wait for you to resume them from their pages.": "Kampaně pozastavené při zablokování ({0}) spustíte znovu na jejich stránkách.",
+		"Your plan starts a new {0} today, billed now.": "Dnes začíná nové období tarifu a hned se platí.",
+		"Your plan is billed again from its renewal on {0}.": "Tarif se začne znovu platit od obnovení {0}."
+	},
+	"lib/send-backoff.js": {
+		"Gmail asked to slow down, so this newsletter's sends wait {0} hours, then go on by themselves, more slowly at first": "Gmail požádal o zpomalení. Odesílání {0} hodin počká a pak bude samo pokračovat, nejdřív pomaleji",
+		"Yahoo asked to slow down, so this newsletter's sends wait {0} hours, then go on by themselves": "Yahoo požádalo o zpomalení. Odesílání {0} hodin počká a pak bude samo pokračovat"
+	},
+	"lib/sending.js": {
+		"This month's emails are used up": "E-maily na tento měsíc jsou vyčerpané",
+		"The welcome email is in review": "Uvítací e-mail kontrolujeme",
+		"Campaign paused": "Kampaň je pozastavená",
+		"Campaign not found": "Kampaň nenalezena",
+		"Campaign is already {0}": "Kampaň už má stav {0}",
+		"The campaign changed, refresh and try again": "Kampaň se změnila, načtěte stránku znovu",
+		"It isn't scheduled for this time anymore": "Na tento čas už není naplánovaná",
+		"No active contacts to send to": "Nejsou žádní aktivní příjemci",
+		"Could not queue the campaign, it is paused: {0}": "Odeslání se nepodařilo spustit, kampaň je pozastavená: {0}",
+		"Wait until the current step has gone out": "Počkejte, až odejde současná část",
+		"Everyone has received it already": "Všichni ji už dostali",
+		"Could not queue the next step, the campaign is paused: {0}": "Další část se nepodařilo spustit, kampaň je pozastavená: {0}",
+		"{0} Confirmation emails still go out.": "{0} Potvrzovací e-maily odcházejí dál.",
+		"Newsletter or email content not found": "Newsletter nebo obsah e-mailu nenalezen",
+		"The test email address is invalid": "Adresa pro test není platná",
+		"This test needs {0} and your plan has {1} left this month. Upgrade to send.": "Test potřebuje {0}, na tento měsíc zbývá {1}. Přejděte na vyšší tarif.",
+		"Newsletter not found": "Newsletter nenalezen",
+		"Save a subject and content first": "Nejdřív uložte předmět a obsah",
+		"Automation not found": "Automatizace nenalezena",
+		"Email not found": "E-mail nenalezen",
+		"Your issue": "Váš e-mail",
+		"{0}. The rest of the new contacts weren't sent.": "{0}. Zbylým novým kontaktům se nic neodeslalo.",
+		"{0}. The rest of the new contacts wait: clean the list of addresses you can't vouch for, then resume to send the next step, checked like this one.": "{0}. Zbylé nové kontakty čekají. Odeberte adresy, za které se nemůžete zaručit, a odesílání obnovte. Další část zkontrolujeme stejně."
+	},
+	"lib/actions/campaigns.js": {
+		"A sent issue needs a URL": "Odeslaný e-mail potřebuje adresu",
+		"A web-only issue doesn't go out by email": "Kampaň jen pro web se e-mailem neposílá",
+		"Campaign not found": "Kampaň nenalezena",
+		"Only the newsletter's admins can change a campaign once it's scheduled or sent": "Naplánovanou nebo odeslanou kampaň můžou měnit jen správci newsletteru",
+		"Segment not found": "Segment nenalezen",
+		"Author not found": "Autor nenalezen",
+		"Newsletter not found": "Newsletter nenalezen",
+		"Contact not found": "Kontakt nenalezen",
+		"This campaign is already sending": "Kampaň už se odesílá",
+		"This campaign is paused: resume it instead": "Kampaň je pozastavená, obnovte odesílání",
+		"This campaign was already sent: send it to more contacts instead": "Kampaň už je odeslaná, můžete ji poslat dalším kontaktům",
+		"Use lowercase letters, digits and hyphens": "Použijte malá písmena bez diakritiky, číslice a pomlčky",
+		"Another issue uses this URL": "Tuto adresu má jiný e-mail",
+		"This campaign isn't on the website": "Kampaň není na webu",
+		"The campaign changed, refresh and try again": "Kampaň se změnila, načtěte stránku znovu",
+		"The campaign changed. Refresh and try again.": "Kampaň se změnila. Načtěte stránku znovu.",
+		"Only drafts can be edited": "Upravovat jdou jen koncepty",
+		"Someone joined this newsletter's team: reload the page to keep writing with them": "Do týmu někdo přibyl. Načtěte stránku znovu, ať můžete psát společně",
+		"Only drafts, scheduled campaigns and issues held before sending can be discarded": "Zahodit jde jen koncept, naplánovaná kampaň nebo e-mail zadržený před odesláním",
+		"Only the newsletter's admins can discard an issue on hold": "Zadržený e-mail můžou zahodit jen správci newsletteru",
+		"Only an issue held for review before sending can be discarded while paused": "Z pozastavených jde zahodit jen e-mail zadržený před odesláním ke kontrole",
+		"Only drafts and scheduled campaigns get tips": "Tipy jsou jen pro koncepty a naplánované kampaně",
+		"Couldn't schedule it: {0}": "Nepodařilo se ji naplánovat: {0}",
+		"It isn't scheduled anymore": "Už není naplánovaná",
+		"Only sent campaigns can go to more contacts": "Dalším kontaktům jde poslat jen odeslaná kampaň",
+		"Only a campaign that is sending can pause": "Pozastavit jde jen kampaň, která se odesílá",
+		"Only paused campaigns can resume": "Obnovit jde jen pozastavená kampaň",
+		"Wait until the current step has gone out": "Počkejte, až odejde současná část"
+	},
+	"lib/actions/contacts.js": {
+		"Segment not found": "Segment nenalezen",
+		"Contact not found": "Kontakt nenalezen",
+		"Import not found": "Import nenalezen",
+		"Field not found": "Pole nenalezeno",
+		"Too many signups, try again later": "Příliš mnoho přihlášení, zkuste to později",
+		"You can add {0} contacts {1}. Try again later.": "Můžete přidat {0} kontaktů {1}. Zkuste to později.",
+		"Signups paused": "Přihlašování je pozastavené",
+		"The \"{0}\" key sent over {1} signups in an hour. New ones are refused until it slows down. If that isn't your site, revoke the key.": "Klíč „{0}“ poslal za hodinu přes {1} přihlášení. Dokud nezpomalí, další odmítáme. Pokud to není váš web, klíč zneplatněte.",
+		"Your API keys, connected apps and the dashboard added over {0} contacts in an hour. New signups are refused until it slows down. If that isn't you, revoke the key or app on the API keys page.": "API klíče, připojené aplikace a administrace přidaly za hodinu přes {0} kontaktů. Dokud to nezpomalí, další odmítáme. Pokud to nejste vy, zneplatněte klíč nebo odpojte aplikaci na stránce API klíče.",
+		"Check that this person agreed to get your emails": "Potvrďte, že tento člověk s e-maily souhlasil",
+		"email is required": "Zadejte e-mail",
+		"email is invalid": "E-mail není platný",
+		"Pick a plan to add more contacts": "K přidání dalších kontaktů si vyberte tarif",
+		"The \"{0}\" segment uses this field: change it first": "Pole používá segment „{0}“, nejdřív ho změňte",
+		"The \"{0}\" automation updates this field: change it first": "Pole mění automatizace „{0}“, nejdřív ji upravte",
+		"This contact just changed, try again": "Kontakt se právě změnil, zkuste to znovu",
+		"Confirm that these people agreed to receive your emails": "Potvrďte, že tito lidé s e-maily souhlasili"
+	},
+	"lib/actions/newsletters.js": {
+		"Use a hex color, like #1a1a1a": "Zadejte barvu v hex kódu, třeba #1a1a1a",
+		"Signup form not found": "Formulář nenalezen",
+		"This slug is already used": "Tento slug už někdo používá",
+		"{0}@ isn't available, pick another name": "{0}@ není k dispozici, zvolte jiný název",
+		"You can change slugs {0} times {1}. Try again later.": "Slug jde změnit {0}× {1}. Zkuste to později.",
+		"Newsletter not found": "Newsletter nenalezen",
+		"Contact not found": "Kontakt nenalezen",
+		"Only the account's owner can change the newsletter's notifications": "Oznámení může měnit jen vlastník účtu",
+		"A newsletter has {0} signup forms at most": "Newsletter může mít nejvýš {0} formulářů",
+		"Form {0}": "Formulář {0}"
+	},
+	"lib/actions/automations.js": {
+		"Automation not found": "Automatizace nenalezena",
+		"Segment not found": "Segment nenalezen",
+		"Email not found": "E-mail nenalezen",
+		"Contact not found": "Kontakt nenalezen",
+		"A newsletter has {0} automations at most": "Newsletter může mít nejvýš {0} automatizací"
+	},
+	"lib/actions/segments.js": {
+		"Segment not found": "Segment nenalezen",
+		"A newsletter has {0} segments at most": "Newsletter může mít nejvýš {0} segmentů"
+	},
+	"lib/actions/billing.js": {
+		"Pick a plan first: the account has no billing details yet": "Nejdřív vyberte tarif, účet ještě nemá platební údaje",
+		"The plan already ended: pick a new one with change_plan": "Tarif už skončil, vyberte nový"
+	},
+	"lib/actions/team.js": {
+		"Team member not found": "Člen týmu nenalezen"
+	},
+	"lib/actions/api-keys.js": {
+		"You're not on this newsletter's team anymore": "V týmu tohoto newsletteru už nejste",
+		"You have up to {0} active API keys on this newsletter. Revoke one to create another.": "Na tomto newsletteru můžete mít nejvýš {0} aktivních klíčů. Nejdřív některý zneplatněte.",
+		"An account has up to {0} active API keys. Revoke one to create another.": "Účet může mít nejvýš {0} aktivních klíčů. Nejdřív některý zneplatněte.",
+		"Key not found": "Klíč nenalezen"
+	},
+	"lib/actions/authors.js": {
+		"Author not found": "Autor nenalezen",
+		"A newsletter has {0} authors at most": "Newsletter může mít nejvýš {0} autorů"
+	},
+	"lib/time-zone.js": {
+		"en-US": "cs-CZ"
+	},
+	"app/(app)/contacts/[id]/page.js": {
+		"en-US": "cs-CZ"
+	},
+	"components/PanelSend.jsx": {
+		"en-US": "cs-CZ"
+	},
+	"components/PickerSendTime.jsx": {
+		"en-US": "cs-CZ"
+	},
+	"components/SectionRecipients.jsx": {
+		"en-US": "cs-CZ"
+	},
+	"components/TimeLocal.jsx": {
+		"en-US": "cs-CZ"
+	},
+	"components/CalendarMonth.jsx": {
+		"en-US": "cs-CZ"
+	},
+	"components/DialogAddContact.jsx": {
+		"{0} added as {1}": "{0} přidán, stav: {1}"
+	},
+	"components/StackCollaborators.jsx": {
+		"en": "cs",
+		"{0} {1} on this draft too": "Koncept má otevřený i {0}"
+	},
+	"components/TooltipMergeTag.jsx": {
+		"their {0}": "hodnota pole {0}"
+	},
+	"components/NoticeWarmup.jsx": {
+		"{0}: Gmail's days": "{0}: dny pro Gmail"
+	},
+	"components/PanelAutomationStep.jsx": {
+		"Counts from the email before. Emails go at least {0} hour apart, and each person gets {1} automation emails a day at most.": "Počítá se od předchozího e-mailu. Mezi e-maily je aspoň {0} h a každý dostane z automatizací nejvýš {1} e-maily denně."
+	},
+	"components/MenuSlash.jsx": {
+		"Bullets": "Odrážky",
+		"Numbers": "Číslování"
+	},
+	"components/BlockHtml.jsx": {
+		"HTML preview": "Náhled HTML"
+	},
+	"components/SheetAutomationPeople.jsx": {
+		"Reached the end with {0} · {1}": "Na konci: {0} · {1}"
+	},
+	"components/SliderPricing.jsx": {
+		"AI agents and API": "AI agenti a API"
+	},
+	"components/CardEndpoint.jsx": {
+		"Request": "Požadavek",
+		"Parameter": "Parametr",
+		"required": "povinné",
+		"Can't be undone": "Nejde vrátit zpět",
+		"Safe to repeat": "Jde bezpečně opakovat"
+	},
+	"components/NavDocs.jsx": {
+		"API and MCP": "API a MCP",
+		"For agents": "Pro agenty"
+	},
+	"components/FooterSite.jsx": {
+		"API and MCP": "API a MCP"
+	},
+	"app/confirm/page.js": {
+		"Confirm your subscription": "Potvrzení odběru"
+	},
+	"app/keep/page.js": {
+		"Keep getting the newsletter": "Zůstat v odběru"
+	},
+	"app/signin/actions.js": {
+		"New sign-in": "Nové přihlášení"
+	},
+	"app/join/actions.js": {
+		"Joined a team": "Připojení k týmu"
+	},
+	"app/api/embed/[id]/route.js": {
+		"signup from a form on another site": "přihlášení z formuláře na jiném webu",
+		"its forms on other sites": "formuláře na jiných webech",
+		"Signup form paused": "Formulář je pozastavený",
+		"Over {0} signups to {1} from {2} in {3}, so it refuses new ones until they slow down: no confirmation or welcome email goes to addresses a script typed.{4} Check new contacts for junk.": "Newsletter {1}: přes {0} přihlášení ({2}, {3}). Dokud nezpomalí, formulář další odmítá a na adresy zadané skriptem žádný e-mail neodejde.{4} Zkontrolujte nové kontakty.",
+		"HTML signup form refused": "HTML formulář byl odmítnutý",
+		"A signup to {0} came from its HTML form, which is off while the form's settings list your sites: a plain form can't prove which site it's on. If that form is on your site, paste the script there instead.": "Na {0} se někdo přihlásil přes HTML formulář, který je vypnutý, když máte vyjmenované weby. Prostý formulář neumí doložit, na kterém webu je. Pokud je váš, vložte místo něj skript."
+	}
+}

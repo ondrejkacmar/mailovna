@@ -1,0 +1,263 @@
+{
+	"components/MenuAccount.jsx": {
+		"<0/>Change limits": "<0/>Změnit limity",
+		"Change free plan": "Změnit tarif zdarma",
+		"Give a free plan": "Dát tarif zdarma",
+		"<0/>End free plan": "<0/>Ukončit tarif zdarma",
+		"Stop trusting its sends": "Přestat důvěřovat odesílání",
+		"Trust its sends": "Důvěřovat odesílání",
+		"<0/>Approve refund": "<0/>Schválit vrácení peněz",
+		"<0/>Decline refund": "<0/>Zamítnout vrácení peněz",
+		"<0/>Unblock account": "<0/>Odblokovat účet",
+		"<0/>Block account": "<0/>Zablokovat účet",
+		"Approved, Stripe finishes it": "Schváleno, dokončí to Stripe",
+		"Refund approved": "Vrácení peněz schváleno",
+		"Approve refund?": "Schválit vrácení peněz?",
+		"{0} gets its plan canceled and its first payment refunded in full.": "{0}: tarif se zruší a první platba se vrátí celá.",
+		"This account": "Tento účet",
+		"Approve refund": "Schválit vrácení",
+		"Refund declined": "Vrácení peněz zamítnuto",
+		"Decline refund?": "Zamítnout vrácení peněz?",
+		"{0} keeps what it paid.{1}": "{0}: platba se nevrátí.{1}",
+		"Decline refund": "Zamítnout vrácení",
+		"Account blocked": "Účet je zablokovaný",
+		"Block account?": "Zablokovat účet?",
+		"{0} sends nothing until you unblock it, welcome emails included, and can only read, pause and cancel.": "{0}: do odblokování nic neodejde, ani uvítací e-maily. Účet půjde jen prohlížet, pozastavit a zrušit.",
+		"Reason, shown to them": "Důvod, zákazník ho uvidí",
+		"Block": "Zablokovat",
+		"Account unblocked": "Účet je odblokovaný",
+		"Unblock account?": "Odblokovat účet?",
+		"{0} can send again. Its paused campaigns stay paused until its owner resumes them.": "{0}: odesílání bude zase fungovat. Pozastavené kampaně musí znovu spustit vlastník.",
+		"Unblock": "Odblokovat",
+		"Its sends are trusted": "Odesílání má důvěru",
+		"Trust its sends?": "Důvěřovat odesílání?",
+		"{0} sends without waiting for you: the review of who sends and the checks during a send never hold it again, and what waits for you now goes on. The content check, bounces, complaints and refusals still stop it.": "{0}: odesílání už nebude čekat na vás. Kontrola odesílatele ani kontroly během odesílání ho nezdrží a co teď čeká, odejde. Kontrola obsahu, nedoručitelnost, stížnosti a odmítnutí ho zastaví i tak.",
+		"Trust": "Důvěřovat",
+		"Its sends are checked again": "Odesílání se zase kontroluje",
+		"Stop trusting its sends?": "Přestat důvěřovat odesílání?",
+		"{0} is reviewed and checked like anyone again.": "{0}: kontroly budou zase stejné jako u ostatních.",
+		"Stop trusting": "Přestat důvěřovat",
+		"Limits saved": "Limity jsou uložené",
+		"Change limits": "Změnit limity",
+		"Leave a field empty to use the plan's number.": "Prázdné pole použije hodnotu z tarifu.",
+		"Free plan changed": "Tarif zdarma je změněný",
+		"Free plan given": "Tarif zdarma je přidělený",
+		"{0} gets the plan's emails and subscribers without paying. A paid plan takes over while there's one.": "{0}: e-maily a odběratelé podle tarifu bez placení. Placený tarif má přednost.",
+		"{0} emails · {1} subscribers": "{0} e-mailů · {1} odběratelů",
+		"Ends on <0>(optional)</0>": "Končí <0>(nepovinné)</0>",
+		"Without a date, it has no end.": "Bez data platí neomezeně.",
+		"Give plan": "Přidělit tarif",
+		"Free plan ended": "Tarif zdarma skončil",
+		"End free plan?": "Ukončit tarif zdarma?",
+		"{0} keeps its newsletters, contacts and campaigns, and stops sending unless it pays for a plan.": "{0}: newslettery, kontakty a kampaně zůstanou, ale bez placeného tarifu nepůjde odesílat.",
+		"End plan": "Ukončit tarif"
+	},
+	"components/DialogAttention.jsx": {
+		"Alert": "Upozornění",
+		"Blocked account": "Zablokovaný účet",
+		"Paused campaign": "Pozastavená kampaň",
+		"Couldn't dismiss it": "Nepodařilo se ho skrýt",
+		"Couldn't dismiss them": "Nepodařilo se je skrýt",
+		"Dismissed {0} alerts": "Skrytá upozornění: {0}",
+		"It's gone: nothing to show anymore.": "Už není co zobrazit.",
+		"Couldn't load it. Close and try again.": "Nepodařilo se načíst. Zavřete okno a zkuste to znovu.",
+		"Dismissed by {0}, {1}": "Skryto: {0}, {1}",
+		"Dismiss all like this ({0})": "Skrýt všechna podobná ({0})",
+		"{0} times in all": "Celkem {0}×",
+		"What happened": "Co se stalo",
+		"No details were kept for it.": "Podrobnosti se neuložily.",
+		"What Mailovna did": "Co udělala Mailovna",
+		"What to do": "Co dělat",
+		"Newsletter": "Newsletter",
+		"Who was told": "Kdo o tom ví",
+		"Trail": "Průběh",
+		"{0} recipients": "Příjemci: {0}",
+		"{0} delivered": "Doručeno: {0}",
+		"{0} bounced": "Nedoručitelné: {0}",
+		"{0} complaints": "Stížnosti: {0}"
+	},
+	"components/SliderPricing.jsx": {
+		"/year": "/rok",
+		"/month": "/měsíc",
+		"{0} months free": "{0} měsíce zdarma",
+		"For up to <0/> subscribers": "Až pro <0/> odběratelů",
+		"Current": "Současný",
+		"Fits": "Vyhovuje",
+		"{0} emails a month, the {1} plan{2}": "{0} e-mailů měsíčně, tarif {1}{2}",
+		"{0} emails a month": "{0} e-mailů měsíčně",
+		"Current plan": "Současný tarif",
+		"{0} per 1,000 emails": "{0} za 1 000 e-mailů",
+		"{0} a month, billed yearly": "{0} měsíčně při roční platbě",
+		"Billed monthly": "Platba měsíčně",
+		"Every plan includes": "Každý tarif obsahuje",
+		"Subscribe<0/>": "Předplatit<0/>",
+		"Monthly": "Měsíčně",
+		"Yearly": "Ročně",
+		"Scheduling": "Plánování",
+		"Signup forms": "Přihlašovací formuláře",
+		"Welcome emails": "Uvítací e-maily",
+		"Imports": "Importy",
+		"Stats": "Statistiky",
+		"Chat support": "Podpora e-mailem"
+	},
+	"components/CardContentReview.jsx": {
+		"Found": "Nález",
+		"Why": "Důvod",
+		"Classifier": "Klasifikátor",
+		"Moderation": "Moderace",
+		"Approved": "Schváleno",
+		"Rejected": "Zamítnuto",
+		"An admin": "Správce",
+		"Checked": "Zkontrolováno",
+		"Content check at the review step": "Kontrola obsahu před odesláním",
+		"Content check": "Kontrola obsahu",
+		"Approve": "Schválit",
+		"Approved, the people waiting for it get it": "Schváleno, čekající lidé ho dostanou",
+		"Reject this automation email?": "Zamítnout tento e-mail automatizace?",
+		"The people who reach it keep waiting until it's changed.": "Kdo k němu dojde, čeká, dokud se nezmění.",
+		"Approve and send": "Schválit a odeslat",
+		"Approved, it's going out": "Schváleno, odesílá se",
+		"Reject this issue?": "Zamítnout tento e-mail?",
+		"It stays paused for good.": "Zůstane natrvalo pozastavené.",
+		"Approved, new subscribers get it": "Schváleno, noví odběratelé ho dostanou",
+		"New subscribers keep getting no welcome email until it's changed.": "Dokud se nezmění, noví odběratelé uvítací e-mail nedostanou.",
+		"New subscribers keep getting the built-in confirmation email until it's changed.": "Dokud se nezmění, noví odběratelé dostávají výchozí potvrzovací e-mail.",
+		"Approved, it goes out from the next send": "Schváleno, použije se od příštího odeslání",
+		"Contacts who stopped opening keep getting the built-in last-chance email until it's changed.": "Dokud se nezmění, neaktivní kontakty dostávají výchozí poslední výzvu.",
+		"<0/>Reject": "<0/>Zamítnout",
+		"Rejected and account blocked": "Zamítnuto a účet zablokován",
+		"{0} gets an email saying it can't be sent, with your message if you write one. {1}": "{0} dostane e-mail, že ho nejde odeslat, i s vaší zprávou, pokud ji napíšete. {1}",
+		"Its owner": "Vlastník",
+		"Message to the owner (optional)": "Zpráva vlastníkovi (nepovinné)",
+		"Message to the owner": "Zpráva vlastníkovi",
+		"<0/>Block the account too": "<0/>Zablokovat i účet",
+		"Reject": "Zamítnout",
+		"Waiting for you": "Čeká na vás",
+		"Would be held": "Bylo by zadrženo",
+		"Flagged": "Označeno",
+		"Didn't run": "Neproběhla"
+	},
+	"components/ListAttention.jsx": {
+		"{0}: waiting for its owner's answers": "{0}: čeká na odpovědi vlastníka",
+		"{0} answered your questions": "{0}: odpovědi na vaše otázky",
+		"{0} waits for your review": "{0}: čeká na vaši kontrolu",
+		"Unknown owner": "Neznámý vlastník",
+		"{0}{1}Blocked by {2}{3}": "{0}{1}Zablokováno: {2}{3}",
+		"Asks for a review · ": "Žádá o kontrolu · ",
+		"{0} plan · ": "Tarif {0} · ",
+		"{0}+ times this week": "{0}+× tento týden",
+		"{0} times this week": "{0}× tento týden"
+	},
+	"components/ListAttentionItems.jsx": {
+		"Couldn't dismiss it": "Nepodařilo se ho skrýt",
+		"Dismiss {0}": "Skrýt {0}",
+		"<0/>Nothing needs a look": "<0/>Nic nečeká na kontrolu",
+		"Hide dismissed": "Schovat skryté",
+		"Show dismissed ({0})": "Zobrazit skryté ({0})",
+		"Dismissed by {0}, {1}": "Skryto: {0}, {1}"
+	},
+	"components/CardSignupHold.jsx": {
+		"{0} until a person at Mailovna{1} takes a look: we typically reply within {2} hours. Your issues aren't affected. {3}": "{0}, dokud se na to nepodívá člověk z Mailovny{1}. Obvykle odpovídáme do {2} hodin. Odesílání to neovlivní. {3}",
+		"Only {0} of the last {1} {2}{3} confirmed their subscription, which is what {4} looks like. New contacts are still added, and their confirmation emails wait": "Odběr potvrdilo jen {0} z posledních {1} lidí ({2}{3}). Tak obvykle vypadá {4}. Nové kontakty se dál přidávají a potvrzovací e-maily počkají",
+		"people you added through the API": "přidaní přes API",
+		"people who signed up on your forms": "přihlášení přes formuláře",
+		"a list that didn't sign up for your newsletter": "seznam lidí, kteří se k odběru nepřihlásili",
+		"a bot signing up strangers' addresses on a form": "robot, který do formuláře zadává cizí adresy",
+		"{0} of the last {1} confirmation and welcome emails to people who signed up on your forms bounced, which is what a bot typing made-up addresses into a form looks like. New signups are still added, and their emails wait": "Z posledních {1} potvrzovacích a uvítacích e-mailů lidem z formulářů se jich {0} vrátilo. Tak obvykle vypadá robot, který zadává vymyšlené adresy. Nové kontakty se dál přidávají a e-maily pro ně počkají"
+	},
+	"components/CardIssueHold.jsx": {
+		"A person at Mailovna{0} takes a look before your next emails go out, and {1}. Welcome and confirmation emails keep going out. <0/>": "Než odejdou další e-maily, podívá se na ně člověk z Mailovny{0}, {1}. Uvítací a potvrzovací e-maily odcházejí dál. <0/>",
+		"takes a look before the rest goes": "se podívá, než odejde zbytek",
+		"checks them before they go": "je zkontroluje, než odejdou",
+		"checks it before it goes": "ho zkontroluje, než odejde",
+		"A person at Mailovna{0} {1} out, and {2}. <0/>": "Člověk z Mailovny{0} {1}, {2}. <0/>"
+	},
+	"components/CardSenderReview.jsx": {
+		"To finish its review, we'd like to know a bit more. Your answers go straight to a person at Mailovna{0}, and {1} once you've sent them.": "K dokončení kontroly potřebujeme vědět trochu víc. Odpovědi půjdou přímo člověku z Mailovny{0}. Po odeslání {1}.",
+		"A person at Mailovna{0} reads them, and {1}.": "Čte je člověk z Mailovny{0}, {1}.",
+		"{0} A person at Mailovna{1} takes a look, and {2}.": "{0} Podívá se na něj člověk z Mailovny{1}, {2}."
+	},
+	"components/FormSignupForms.jsx": {
+		"Your forms only show on {0} subdomains.{1}": "Formuláře se zobrazí jen na {0} subdoménách.{1}",
+		"this site and its": "tomto webu a jeho",
+		"these sites and their": "těchto webech a jejich"
+	},
+	"app/(account)/account/actions.js": {
+		"Account deleted": "Účet je smazaný"
+	},
+	"app/(account)/billing/cancel/page.js": {
+		"Your {0} fit {1}": "Na váš seznam ({0}) stačí {1}",
+		"{0} is enough to start": "Pro začátek stačí {0}",
+		"Your {0} plan{1} stays on until {2}. Then:": "Tarif {0}{1} platí do {2}. Potom:",
+		"Your {0} plan{1} stays on until {2}, and you haven't sent your first issue yet. The {3} left are enough to:": "Tarif {0}{1} platí do {2} a první e-mail jste ještě neodeslali. Zbývá {3}, za tu dobu stihnete:",
+		"{0} and its {1}{2}. The Read online links in your emails stop working too.": "{0}, obsah: {1}{2}. Přestanou fungovat i odkazy Přečíst na webu v e-mailech.",
+		", read {0}": ", přečteno {0}",
+		"{0} {1} joined through them in the last {2} days. ": "Za posledních {2} dní se přes ně přihlásilo {0} lidí. ",
+		", and “{0}”, scheduled for {1}, won't go out{2}": ". Neodejde ani „{0}“, naplánované na {1}{2}",
+		"{0} {1} hearing from you": "Přestanete psát svým odběratelům ({0})",
+		"{0} {1} working.": "Přestane fungovat: {0}."
+	},
+	"app/(app)/(overview)/page.js": {
+		"{0} in {1}": "{0} · {1}",
+		"Previous {0}": "Předchozí období: {0}",
+		"Emails sent per {0}": "Odeslané e-maily"
+	},
+	"app/(app)/contacts/[id]/page.js": {
+		"from": " · zdroj: "
+	},
+	"app/summary/[token]/page.js": {
+		"This link doesn't work": "Tento odkaz nefunguje",
+		"It's too old or incomplete. Sign in to change your summary email in your newsletter's notifications.": "Je moc starý nebo neúplný. Přihlaste se a souhrn změňte v oznámeních newsletteru.",
+		"Open your notifications": "Otevřít oznámení",
+		"Too many changes. Try again in a few minutes.": "Příliš mnoho změn. Zkuste to za pár minut.",
+		"You can also change it in the newsletter's settings, under Notifications.": "Změnit ho můžete i v nastavení newsletteru v části Oznámení.",
+		"The summary of {0} comes every morning at {1} AM, your time. Days with no news are skipped.": "Souhrn newsletteru {0} chodí každé ráno v {1}:00 vašeho času. Dny bez novinek se přeskakují.",
+		"The summary of {0} comes every Monday at {1} AM, your time.": "Souhrn newsletteru {0} chodí každé pondělí v {1}:00 vašeho času.",
+		"It's off: Mailovna won't send you summaries of {0}.": "Souhrn je vypnutý, Mailovna vám ho pro {0} nebude posílat.",
+		"Every morning": "Každé ráno",
+		"Every Monday": "Každé pondělí",
+		"Turn off": "Vypnout"
+	},
+	"app/oauth/consent/actions.js": {
+		"App connected": "Aplikace je připojená"
+	},
+	"app/oauth/consent/page.js": {
+		"Your account has no plan yet. {0}<0/>.": "Účet zatím nemá tarif. {0}<0/>.",
+		"{0} can open checkout for you, or ": "{0} vám může otevřít platbu, nebo si ",
+		"Pick one here": "Vyberte ho tady",
+		"pick one here": "ho vyberte tady",
+		"{0} newsletters · {1}": "Newslettery: {0} · {1}",
+		"On {0}, it does only what you do there as {1}.": "V newsletteru {0} může jen to, co vy v roli {1}."
+	},
+	"app/archive/[slug]/authors/[author]/page.js": {
+		"Writes <0/> · {0} issues": "Píše <0/> · příspěvky: {0}",
+		"Issues by {0}": "Píše {0}"
+	},
+	"app/archive/actions.js": {
+		"This newsletter is not taking signups": "Tento newsletter teď nové odběratele nepřijímá",
+		"Couldn't sign you up. Reload the page and try again.": "Přihlášení se nepodařilo. Načtěte stránku znovu a zkuste to ještě jednou."
+	},
+	"app/embed/[id]/route.js": {
+		"Too many visits from your network. Try again in a few minutes.": "Příliš mnoho návštěv z vaší sítě. Zkuste to za pár minut.",
+		"Signups are closed for now.": "Přihlašování je teď uzavřené.",
+		"This form doesn't work on this site.": "Tento formulář na tomto webu nefunguje."
+	},
+	"app/api/embed/[id]/route.js": {
+		"This form isn't taking signups": "Tento formulář teď přihlášení nepřijímá",
+		"Couldn't sign you up. Try again from the form.": "Přihlášení se nepodařilo. Zkuste formulář odeslat znovu.",
+		"This form doesn't take signups on this site": "Tento formulář na tomto webu přihlášení nepřijímá",
+		"This form expired. Reload the page and try again.": "Platnost formuláře vypršela. Načtěte stránku znovu.",
+		"This form is busy. Try again in a few minutes.": "Formulář je teď vytížený. Zkuste to za pár minut.",
+		"This form was already used. Reload the page to sign up another address.": "Formulář už byl použitý. Pro další adresu načtěte stránku znovu."
+	},
+	"app/api/uploads/route.js": {
+		"Images must be under 4 MB": "Obrázek může mít nejvýš 4 MB"
+	},
+	"app/archive/[slug]/page.js": {
+		"Featured": "Doporučujeme"
+	},
+	"app/archive/[slug]/p/[post]/page.js": {
+		"Keep reading": "Čtěte dál",
+		"All issues →": "Celý archiv →"
+	}
+}

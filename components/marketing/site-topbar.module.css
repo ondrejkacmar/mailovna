@@ -1,0 +1,16 @@
+/* The phone menu opens at a fixed distance from the top of the screen, which the bar pushes the header past: it follows
+   the header instead, where the browser can. */
+.bar ~ :global(header) {
+	anchor-name: --site-header;
+}
+
+.bar ~ :global(header) :global(#site-menu) {
+	top: 6.5rem;
+}
+
+@supports (top: anchor(bottom)) {
+	.bar ~ :global(header) :global(#site-menu) {
+		position-anchor: --site-header;
+		top: calc(anchor(bottom, 6rem) + 0.5rem);
+	}
+}

@@ -1,0 +1,32 @@
+/* LogoSend. Distances are in the mark's own units: the envelope behind lies 7 right and 7 up of the one in front. */
+.mark { overflow: visible; }
+.front { transform-origin: 21px 26.5px; }
+.queue { transform: translate(7px, -7px); }
+.next { opacity: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+	.mark[data-sending] .front { animation: send 1000ms both; }
+	.mark[data-sending] .next { animation: step-up 1000ms both; }
+	.mark[data-sending] .fold { animation: fold 1000ms both; }
+	.mark[data-sending] .queue { animation: queue 1050ms both; }
+}
+
+@keyframes send {
+	0% { transform: none; animation-timing-function: cubic-bezier(0.3, 0, 0.4, 1); }
+	16% { transform: translate(-2.5px, 2px) rotate(-5deg); opacity: 1; animation-timing-function: cubic-bezier(0.5, 0, 0.8, 0.6); }
+	40% { transform: translate(40px, -22px) rotate(12deg) scale(0.9); opacity: 1; animation-timing-function: linear; }
+	52%, 100% { transform: translate(66px, -36px) rotate(18deg) scale(0.8); opacity: 0; }
+}
+/* 0.45 is LOGO_SHADE: it starts as the envelope behind. */
+@keyframes step-up {
+	0%, 24% { transform: translate(7px, -7px); opacity: 0.45; animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1.3); }
+	64%, 100% { transform: none; opacity: 1; }
+}
+@keyframes fold {
+	0%, 16% { opacity: 0; }
+	36%, 100% { opacity: 1; }
+}
+@keyframes queue {
+	0%, 60% { transform: none; animation-timing-function: cubic-bezier(0.2, 0.8, 0.3, 1.2); }
+	100% { transform: translate(7px, -7px); }
+}

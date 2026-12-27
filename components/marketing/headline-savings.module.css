@@ -1,0 +1,23 @@
+/* The headline's second line: one comparison at a time, each marked with a highlighter. Still, it keeps the first. */
+.turns { display: grid; }
+.turn { grid-area: 1 / 1; }
+.turn:not(:first-child) { opacity: 0; }
+.marked {
+	background: linear-gradient(color-mix(in oklab, var(--foreground) 14%, transparent) 0 0) no-repeat 0 88% / 100% 0.36em;
+	padding-inline: 0.06em;
+	margin-inline: -0.06em;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.turn { animation: turn 10.5s linear calc(var(--turn) * 3.5s) infinite both; }
+	.marked { animation: mark 800ms cubic-bezier(0.65, 0, 0.35, 1) 400ms both; }
+	.turns:hover .turn { animation-play-state: paused; }
+}
+
+@keyframes mark { from { background-size: 0 0.36em; } }
+/* Three comparisons, a third of the round each. */
+@keyframes turn {
+	0% { opacity: 0; translate: 0 0.3em; filter: blur(0.06em); animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+	4%, 30.5% { opacity: 1; translate: 0; filter: none; }
+	33.3%, 100% { opacity: 0; translate: 0 -0.2em; filter: blur(0.06em); }
+}

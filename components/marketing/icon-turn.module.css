@@ -1,0 +1,48 @@
+/* Each part runs on its turn's own round (headline-turns.module.css): 14s, of which the first fifth shows. */
+.trail, .line { stroke-dasharray: 1; }
+
+@media (prefers-reduced-motion: no-preference) {
+	.plane, .trail, .loop, .bolt, .bar, .line, .dot { animation: 14s linear calc(var(--turn) * 2.8s) infinite both; }
+	.plane { animation-name: fly; }
+	.trail { animation-name: trail; }
+	.loop { transform-origin: 16px 16px; animation-name: loop; }
+	.bolt { transform-origin: 16px 16px; animation-name: bolt; }
+	.bar { transform-origin: 16px 25.4px; animation-name: grow; animation-delay: calc(var(--turn) * 2.8s + var(--bar, 0) * 90ms); }
+	.line { animation-name: draw; }
+	.dot { transform-origin: 22.8px 7.2px; animation-name: dot; }
+}
+
+/* In from the corner, a moment still, and off again as the words leave. */
+@keyframes fly {
+	0%, 1% { transform: translate(-22px, 22px); animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+	6% { transform: none; }
+	13.5% { transform: none; animation-timing-function: cubic-bezier(0.55, 0, 0.8, 0.3); }
+	17%, 100% { transform: translate(24px, -24px); }
+}
+/* The wind behind the plane: drawn as it lands, gone as it leaves. */
+@keyframes trail {
+	0%, 3% { stroke-dashoffset: 1; opacity: 0; animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+	6.5%, 13.5% { stroke-dashoffset: 0; opacity: 1; }
+	16%, 100% { stroke-dashoffset: -1; opacity: 0; }
+}
+@keyframes loop {
+	0%, 1.5% { transform: rotate(-120deg); animation-timing-function: cubic-bezier(0.3, 0.2, 0.1, 1); }
+	16%, 100% { transform: rotate(540deg); }
+}
+@keyframes bolt {
+	0%, 3% { transform: scale(0.5); opacity: 0; animation-timing-function: cubic-bezier(0.34, 1.6, 0.64, 1); }
+	6%, 100% { transform: none; opacity: 1; }
+}
+@keyframes grow {
+	0%, 2% { transform: scaleY(0.12); animation-timing-function: cubic-bezier(0.23, 1, 0.32, 1); }
+	7%, 100% { transform: scaleY(1); }
+}
+@keyframes draw {
+	0%, 4.5% { stroke-dashoffset: 1; opacity: 0; }
+	4.6% { stroke-dashoffset: 1; opacity: 1; animation-timing-function: cubic-bezier(0.77, 0, 0.175, 1); }
+	8.5%, 100% { stroke-dashoffset: 0; opacity: 1; }
+}
+@keyframes dot {
+	0%, 7.8% { transform: scale(0); animation-timing-function: cubic-bezier(0.34, 1.6, 0.64, 1); }
+	10%, 100% { transform: none; }
+}
