@@ -165,7 +165,7 @@
 		"Choose a photo you uploaded": "Vyberte fotku, kterou jste nahráli"
 	},
 	"lib/newsletters.js": {
-		"An account has up to {0} newsletters": "Účet může mít nejvýš {0} newsletterů"
+		"An account has up to {0} newsletters": "Účet může mít nejvýš {0} {0|newsletter|newslettery|newsletterů}"
 	},
 	"lib/name-rules.js": {
 		"This name isn't available, pick another one": "Tento název není k dispozici, zvolte jiný",

@@ -6,7 +6,7 @@ import { ArrowRight, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import NumberTicker from "@/components/marketing/tiles/NumberTicker";
 import { COMPARISONS_PATH } from "@/lib/marketing/comparisons";
-import { COMPARED_SIZES, PRICES, RIVALS, YEARLY_MONTHS_PAID, formatNumber, formatPrice, getComparedPlan, getYearlyMonth } from "@/lib/marketing/prices";
+import { COMPARED_SIZES, PRICES, HOME_RIVALS, YEARLY_MONTHS_PAID, formatNumber, formatPrice, getComparedPlan, getYearlyMonth } from "@/lib/marketing/prices";
 import { getCheckoutPath } from "@/lib/plans";
 import { cn } from "@/lib/utils";
 
@@ -30,7 +30,7 @@ const getBarHeight = (plan) => Math.max(Math.sqrt(plan.price / PRICES[LAST].pric
 function getElsewhere(plan) {
 	const size = COMPARED_SIZES.findIndex((_, index) => getComparedPlan(index) === plan);
 	if (size === -1) return null;
-	const prices = RIVALS.map((rival) => rival.prices[size]);
+	const prices = HOME_RIVALS.map((rival) => rival.prices[size]);
 	return { from: Math.min(...prices), to: Math.max(...prices) };
 }
 

@@ -4,7 +4,6 @@ import { useMemo, useState, useTransition } from "react";
 import { createPortal } from "react-dom";
 import { useRouter } from "next/navigation";
 import { ChevronDown, FileUp, Loader2, Upload } from "lucide-react";
-import Papa from "papaparse";
 import { createContactField, importContacts } from "@/app/(app)/contacts/actions";
 import BadgeStatus, { statusLabel } from "@/components/BadgeStatus";
 import { notifyFinished } from "@/components/CardImports";
@@ -34,7 +33,6 @@ import {
 } from "@/components/ui/select";
 import { cleanTags } from "@/lib/contact-fields";
 import {
-	CSV_ACCEPT,
 	MAX_IMPORT_ROWS,
 	assignColumnTarget,
 	canBeNewField,
@@ -47,9 +45,9 @@ import {
 	readColumnPlan,
 	splitImportChunks,
 } from "@/lib/csv-import";
-import { decodeCsv } from "@/lib/csv-import-cs";
 import { formatNumber } from "@/lib/format";
 import { CONSENT_TEXT } from "@/lib/import-checks";
+import { IMPORT_ACCEPT, readImportFile } from "@/lib/import-file";
 import { toast } from "@/lib/toast";
 import { acceptsFile, useFileDrop, usePageFileDrop } from "@/lib/use-file-drop";
 import { usePaywall } from "@/lib/use-paywall";
@@ -58,6 +56,11 @@ import { cn } from "@/lib/utils";
 
 const MAX_FILE_MB = 100;
 const PREVIEW_ROWS = 6;
+const FILE_PROBLEMS = {
+	empty: "This file has no rows",
+	"no-csv": "This ZIP has no CSV with an email column",
+	several: "This ZIP has several CSV files: unzip it and pick the one with your contacts",
+};
 
 // Into the newsletter the page shows. The file is read in the browser: a preview of the first contacts and where each
 // column goes, then its rows go to MailCheap in chunks and are imported in the background, which the contacts page
@@ -122,9 +125,9 @@ export default function DialogImportContacts({
 	}
 
 	const isSending = sending !== null;
-	const { isDragging, dropProps } = useFileDrop({ accept: CSV_ACCEPT, onFile: takeFile, onReject: rejectFile });
+	const { isDragging, dropProps } = useFileDrop({ accept: IMPORT_ACCEPT, onFile: takeFile, onReject: rejectFile });
 	const isPageDragging = usePageFileDrop({
-		accept: CSV_ACCEPT,
+		accept: IMPORT_ACCEPT,
 		onFile(selected) {
 			if (!newsletter || isSending) return;
 			if (paywall && !paywall.allows("import")) return paywall.open("import");
@@ -135,41 +138,35 @@ export default function DialogImportContacts({
 	});
 
 	function rejectFile() {
-		toast.error("Drop a CSV file");
+		toast.error("Drop a CSV or ZIP file");
 	}
 
 	// A new file replaces the last one; the options, tags and consent already set stay.
 	function takeFile(selected) {
 		if (isSending) return;
-		if (!acceptsFile(selected, CSV_ACCEPT)) return rejectFile();
+		if (!acceptsFile(selected, IMPORT_ACCEPT)) return rejectFile();
 		readFile(selected);
 	}
 
 	async function readFile(selected) {
 		if (!selected) return;
 		if (selected.size > MAX_FILE_MB * 1024 * 1024) return void toast.error(`This file is over ${MAX_FILE_MB} MB: split it in parts`);
-		let text;
+		let read;
 		try {
-			text = decodeCsv(await selected.arrayBuffer());
+			read = await readImportFile(selected.name, await selected.arrayBuffer());
 		} catch {
 			return void toast.error("Could not read this file");
 		}
-		Papa.parse(text, {
-			header: true,
-			skipEmptyLines: true,
-			complete: ({ data, meta }) => {
-				if (data.length === 0) return void toast.error("This file has no rows");
-				if (data.length > MAX_IMPORT_ROWS) {
-					return void toast.error(`An import takes ${formatNumber(MAX_IMPORT_ROWS)} rows at most: split the file in parts`);
-				}
-				setFile(selected);
-				setParsed({ rows: data });
-				// The account's fields are shared by its newsletters: a team's members map columns to them, and leave the others out.
-				const planned = planColumns(meta.fields ?? [], fields, data);
-				setPlan(canCreateFields ? planned : planned.map((item) => (item.target.startsWith("new:") ? { ...item, target: "skip" } : item)));
-			},
-			error: () => toast.error("Could not read this file"),
-		});
+		const { problem, rows: data, headers, neverSubscribed } = read;
+		if (problem) return void toast.error(FILE_PROBLEMS[problem]);
+		if (data.length > MAX_IMPORT_ROWS) {
+			return void toast.error(`An import takes ${formatNumber(MAX_IMPORT_ROWS)} rows at most: split the file in parts`);
+		}
+		setFile(selected);
+		setParsed({ rows: data, neverSubscribed });
+		// The account's fields are shared by its newsletters: a team's members map columns to them, and leave the others out.
+		const planned = planColumns(headers, fields, data);
+		setPlan(canCreateFields ? planned : planned.map((item) => (item.target.startsWith("new:") ? { ...item, target: "skip" } : item)));
 	}
 
 	// Fields made from columns come first, so the rows' values for them are kept.
@@ -228,10 +225,10 @@ export default function DialogImportContacts({
 				<div className="flex flex-col gap-4">
 					<ZoneUpload
 						icon={FileUp}
-						title="Drop a CSV file or choose one"
+						title="Drop a CSV or ZIP file, or choose one"
 						hint={`Up to ${formatNumber(MAX_IMPORT_ROWS)} rows`}
 						dropTitle="Drop to read it"
-						accept={CSV_ACCEPT}
+						accept={IMPORT_ACCEPT}
 						isDragging={isDragging}
 						onFile={takeFile}
 						className="py-10"
@@ -243,6 +240,11 @@ export default function DialogImportContacts({
 		return (
 			<div className="flex min-w-0 flex-col gap-6">
 				<SummaryFile file={file} rowCount={parsed.rows.length} contacts={rows} hasEmail={Boolean(columns.email)} onReplace={reset} />
+				{parsed.neverSubscribed > 0 && (
+					<p className="rounded-lg bg-muted px-3 py-2 text-sm text-pretty text-muted-foreground">
+						{`Left out, as they never subscribed: ${formatNumber(parsed.neverSubscribed)}`}
+					</p>
+				)}
 				{mode === "file" && unknownStatuses.count > 0 && (
 					<p className="rounded-lg bg-amber-500/10 px-3 py-2 text-sm text-pretty text-amber-700 dark:text-amber-400">
 						{`Statuses the import doesn't know: ${unknownStatuses.samples.join(", ")}. Contacts with them come in as dormant and get no emails.`}
@@ -304,7 +306,7 @@ export default function DialogImportContacts({
 							Into <span className="font-medium text-foreground">{newsletter?.name}</span>.{" "}
 							{parsed
 								? "Check the first contacts and where each column goes."
-								: "A CSV with an email column: exports from beehiiv, Substack, Mailchimp, Kit and others work as they are."}
+								: "A CSV with an email column, or the whole ZIP from Mailchimp: exports from beehiiv, Substack, Kit and others work as they are."}
 						</DialogDescription>
 					</DialogHeader>
 

@@ -8,8 +8,8 @@ import { TRY } from "@/lib/marketing/start";
 import { COMPARED_AT, COMPARED_SIZES, HEADLINE_SIZE, formatNumber, formatPrice, getComparedPlan, getYearlyMonth } from "@/lib/marketing/prices";
 
 export const metadata = {
-	title: { absolute: "Srovnání newsletterových služeb: Mailovna, Ecomail, SmartEmailing" },
-	description: "Kolik stojí newsletter u Ecomailu, SmartEmailingu, Emailkampane.cz a Mailovny a co která služba umí. Ceny z veřejných ceníků.",
+	title: { absolute: "Srovnání newsletterových služeb: Mailovna, Ecomail, SmartEmailing, Mailchimp" },
+	description: "Kolik stojí newsletter u Ecomailu, SmartEmailingu, Emailkampane.cz, Mailchimpu a Mailovny a co která služba umí. Ceny z veřejných ceníků.",
 	alternates: { canonical: COMPARISONS_PATH },
 };
 
@@ -23,7 +23,7 @@ export default function ComparisonsPage() {
 				<div>
 					<h1 className="font-display text-[2.6rem] leading-[1.05] font-[520] tracking-[-0.035em] text-balance sm:text-6xl">Srovnání cen a&nbsp;funkcí</h1>
 					<p className="mt-6 max-w-md text-lg leading-8 text-pretty text-muted-foreground">
-						Kolik stojí Mailovna, Ecomail, SmartEmailing a&nbsp;Emailkampane.cz a&nbsp;co která služba umí. Píšeme i&nbsp;to, v&nbsp;čem jsou ostatní lepší.
+						Kolik stojí Mailovna, Ecomail, SmartEmailing, Emailkampane.cz a&nbsp;Mailchimp a&nbsp;co která služba umí. Píšeme i&nbsp;to, v&nbsp;čem jsou ostatní lepší.
 					</p>
 					<Button asChild size="lg" className="mt-8 h-11 px-5 text-[15px]">
 						<Link href={TRY.href}>{TRY.label}</Link>
@@ -34,7 +34,7 @@ export default function ComparisonsPage() {
 
 			<section className={`${WIDTH} py-28 sm:py-36`}>
 				<h2 className="max-w-xl font-display text-4xl leading-[1.08] font-[480] tracking-[-0.03em] text-balance sm:text-5xl">Porovnejte jednotlivé služby</h2>
-				<ul className="mt-12 grid gap-4 md:grid-cols-3">
+				<ul className="mt-12 grid gap-4 md:grid-cols-2">
 					{COMPARISONS.map(({ slug, name, path, summary, rival }) => (
 						<li key={slug} className="relative flex flex-col rounded-3xl bg-card p-6 shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_2px_4px_rgb(0_0_0/0.03)] transition-shadow duration-150 hover:shadow-[0_0_0_1px_rgb(0_0_0/0.14),0_2px_4px_rgb(0_0_0/0.03)] dark:shadow-border">
 							<LogoPlate name={name} />

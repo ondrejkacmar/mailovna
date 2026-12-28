@@ -48,9 +48,7 @@
 	"components/CardAddContacts.jsx": {
 		"beehiiv": "Ecomail",
 		"substack": "SmartEmailing",
-		"Substack": "SmartEmailing",
-		"mailchimp": "Emailkampane.cz",
-		"Mailchimp": "Emailkampane.cz"
+		"Substack": "SmartEmailing"
 	},
 	"lib/onboarding.js": {
 		"beehiiv": "Ecomail",

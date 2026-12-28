@@ -13,6 +13,13 @@ const WIDTH = "mx-auto w-full max-w-(--site-width) px-4 sm:px-6 lg:px-8";
 const HEADING = "font-display text-4xl leading-[1.08] font-[480] tracking-[-0.03em] text-balance sm:text-5xl";
 const PANEL = "rounded-3xl bg-card shadow-[0_0_0_1px_rgb(0_0_0/0.06),0_2px_4px_rgb(0_0_0/0.03),0_24px_48px_-24px_rgb(0_0_0/0.16)] dark:shadow-border";
 
+const MOVING = {
+	title: "Přecházíte z\u00a0jiné služby?",
+	text: "Kontakty si stáhnete jako soubor CSV a nahrajete ho do Mailovny. Rozpozná sloupce i stav odběru, takže odhlášení lidé odhlášení zůstanou.",
+	href: "/help/importing-contacts",
+	label: "Jak nahrát kontakty",
+};
+
 export const dynamicParams = false;
 export const generateStaticParams = () => COMPARISONS.map(({ slug }) => ({ sluzba: slug }));
 
@@ -29,7 +36,7 @@ export async function generateMetadata({ params }) {
 export default async function ComparisonPage({ params }) {
 	const comparison = getComparison((await params).sluzba);
 	if (!comparison) notFound();
-	const { name, summary, choose, rows, notes, rival } = comparison;
+	const { name, summary, choose, rows, notes, rival, moving = MOVING } = comparison;
 	const prices = COMPARED_SIZES.map((contacts, size) => {
 		const plan = getComparedPlan(size);
 		return { contacts, plan, ours: Math.round(getYearlyMonth(plan)), theirs: rival.prices[size] };
@@ -112,7 +119,7 @@ export default async function ComparisonPage({ params }) {
 			<section className={cn(WIDTH, "grid gap-10 pt-28 sm:pt-36 lg:grid-cols-[minmax(0,4fr)_minmax(0,8fr)] lg:gap-16")}>
 				<div>
 					<h2 className={HEADING}>Měsíční cena</h2>
-					<p className="mt-5 leading-7 text-pretty text-muted-foreground">Nejlevnější placený tarif, do kterého se seznam vejde, při roční platbě a včetně DPH.</p>
+					<p className="mt-5 leading-7 text-pretty text-muted-foreground">Nejlevnější placený tarif, do kterého se seznam vejde, včetně DPH a {rival.isMonthly ? `při roční platbě. ${name} při měsíční, jinou u tohoto tarifu nemá` : "při roční platbě"}.</p>
 				</div>
 				<div>
 					<table className="w-full table-fixed text-left tabular-nums">
@@ -155,16 +162,16 @@ export default async function ComparisonPage({ params }) {
 
 			<section className={cn(WIDTH, "py-28 sm:py-36")}>
 				<div className={cn(PANEL, "p-7 sm:p-12")}>
-					<h2 className={HEADING}>Přecházíte z&nbsp;jiné služby?</h2>
+					<h2 className={HEADING}>{moving.title}</h2>
 					<p className="mt-4 max-w-xl leading-7 text-pretty text-muted-foreground">
-						Kontakty si stáhnete jako soubor CSV a nahrajete ho do Mailovny. Rozpozná sloupce i stav odběru, takže odhlášení lidé odhlášení zůstanou.
+						{moving.text}
 					</p>
 					<div className="mt-7 flex flex-wrap gap-3">
 						<Button asChild size="lg" className="h-11 px-5 text-[15px]">
 							<Link href={TRY.href}>{TRY.label}</Link>
 						</Button>
 						<Button asChild size="lg" variant="outline" className="h-11 px-5 text-[15px]">
-							<Link href="/help/importing-contacts">Jak nahrát kontakty</Link>
+							<Link href={moving.href}>{moving.label}</Link>
 						</Button>
 					</div>
 				</div>

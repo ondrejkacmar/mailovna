@@ -1,3 +1,4 @@
+import IconBrand from "@/components/IconBrand";
 import { LOGO_FACETS, LOGO_SHADE, LOGO_VIEWBOX } from "@/components/LogoMailcheap";
 import { cn } from "@/lib/utils";
 
@@ -38,6 +39,8 @@ export function findRival(brand) {
 }
 
 export default function IconRival({ name, className }) {
+	// The app has its icon already, for the import.
+	if (name === "Mailchimp") return <IconBrand brand="mailchimp" className={cn("inline size-7", className)} />;
 	return (
 		<svg viewBox="0 0 32 32" aria-hidden="true" className={cn("inline size-7 shrink-0", className)}>
 			<rect x="0.5" y="0.5" width="31" height="31" rx="7.5" fill={name === "Mailovna" ? "#0a0a0a" : "#fff"} stroke={name === "Mailovna" ? "#fff" : "#000"} strokeOpacity="0.12" />

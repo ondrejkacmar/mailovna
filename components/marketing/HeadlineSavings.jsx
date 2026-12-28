@@ -1,8 +1,8 @@
 import IconRival from "@/components/marketing/IconRival";
-import { RIVALS, getSaving } from "@/lib/marketing/prices";
+import { HOME_RIVALS, getSaving } from "@/lib/marketing/prices";
 import styles from "./headline-savings.module.css";
 
-const COMPARED = RIVALS.filter((rival) => rival.isInHeadline).map((rival) => ({ name: rival.name, saving: `o\u00a0${getSaving(rival)}\u00a0% levněji` }));
+const COMPARED = HOME_RIVALS.map((rival) => ({ name: rival.name, saving: `o\u00a0${getSaving(rival)}\u00a0% levněji` }));
 
 // The landing page's headline. What it's compared with takes turns; screen readers get it all in one sentence.
 // Its lines are whole pixels high, so the pictures under it land on whole ones too and stay sharp.

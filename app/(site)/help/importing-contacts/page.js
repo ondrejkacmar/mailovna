@@ -47,6 +47,22 @@ export default function ImportingContactsPage() {
 				works too, but only brings email and status.
 			</p>
 
+			<h2 id="mailchimp">From Mailchimp</h2>
+			<ol>
+				<li>In Mailchimp, open Audience and click Export audience, then Export CSV. Only the account&apos;s owner and admins can.</li>
+				<li>Mailchimp emails you once the ZIP is ready. It&apos;s also in Audience, under More options, Export history, for 30 days.</li>
+				<li>
+					On the <LinkApp href="/contacts">Contacts page</LinkApp>, click Add contacts, pick Import a CSV and drop the whole ZIP there. No need
+					to unzip it.
+				</li>
+			</ol>
+			<p>
+				The ZIP has a file for each kind of contact, and the import reads them together: subscribed contacts come in as active,
+				unsubscribed ones stay unsubscribed and cleaned ones stay bounced, so none of them gets an email by mistake. Names, tags, signup
+				dates and your own fields come along. Non-subscribed contacts, who never agreed to get emails, are left out. Mailchimp exports
+				archived contacts separately, and they come in as dormant. Opens and clicks aren&apos;t in its export.
+			</p>
+
 			<h2 id="columns">What the import reads</h2>
 			<ul>
 				<li>

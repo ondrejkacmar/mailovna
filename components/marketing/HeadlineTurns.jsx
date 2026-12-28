@@ -1,7 +1,7 @@
 import IconBrand from "@/components/IconBrand";
 import IconRival from "@/components/marketing/IconRival";
 import IconTurn from "@/components/marketing/IconTurn";
-import { RIVALS } from "@/lib/marketing/prices";
+import { HOME_RIVALS } from "@/lib/marketing/prices";
 import styles from "./headline-turns.module.css";
 
 const ICON = "size-[0.78em]";
@@ -11,7 +11,7 @@ const Icons = ({ children }) => <span className={styles.icons}>{children}</span>
 
 // The homepage's headline: its second line takes turns, each drawn over with a highlighter and with its own moving
 // symbol. Every turn fits one line on a phone, so nothing under it moves. Screen readers get it all in one sentence.
-// "Cheaper" holds for every service in RIVALS, at every size compared. Its lines are whole pixels high, so the video
+// "Cheaper" holds for every service in HOME_RIVALS, at every size compared. Its lines are whole pixels high, so the video
 // under it lands on whole ones too and stays sharp.
 const TURNS = [
 	<span key="easy">
@@ -20,7 +20,7 @@ const TURNS = [
 	</span>,
 	<span key="cheaper" className={styles.long}>
 		<span className={styles.marked}>levněji</span> než konkurence
-		<Icons>{RIVALS.map((rival) => <IconRival key={rival.name} name={rival.name} className={ICON} />)}</Icons>
+		<Icons>{HOME_RIVALS.map((rival) => <IconRival key={rival.name} name={rival.name} className={ICON} />)}</Icons>
 	</span>,
 	<span key="automatic">
 		<span className={styles.marked}>automaticky</span>

@@ -4,7 +4,7 @@ import { useId, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
 import IconRival from "@/components/marketing/IconRival";
 import TilePlay, { useStep } from "@/components/marketing/tiles/TilePlay";
-import { COMPARED_AT, COMPARED_SIZES, HEADLINE_SIZE, RIVALS, formatNetPrice, formatNumber, formatPrice, getComparedPlan, getSaving, getYearlyMonth } from "@/lib/marketing/prices";
+import { COMPARED_AT, COMPARED_SIZES, EURO, HEADLINE_SIZE, RIVALS, formatNetPrice, formatNumber, formatPrice, getComparedPlan, getSaving, getYearlyMonth } from "@/lib/marketing/prices";
 import { cn } from "@/lib/utils";
 
 // What the same list costs elsewhere, each price linked to the list it was read from.
@@ -64,7 +64,7 @@ export default function TablePrices() {
 			</ul>
 			<p className="mt-7 border-t border-border/70 pt-5 text-xs leading-5 text-pretty text-muted-foreground">
 				Ceny z veřejných ceníků k {COMPARED_AT}, přepočtené na měsíc při roční platbě, za nejlevnější placený tarif, do kterého se {formatNumber(COMPARED_SIZES[size])} kontaktů vejde. Ostatní služby uvádějí ceny bez DPH, tady jsou i s DPH 21&nbsp;%, kterou k nim zaplatíte. Kdo je plátce, může si ji odečíst. Mailovna není plátcem DPH, její cena je konečná. U Mailovny jde o cenu{" "}
-				{formatNumber(plan.emails)} e‑mailů měsíčně. Služby se liší funkcemi, Ecomail a SmartEmailing počet e‑mailů neomezují a Emailkampane.cz ho mají vyšší. Zdarma je Ecomail do 200 a Emailkampane.cz do 500 kontaktů.
+				{formatNumber(plan.emails)} e‑mailů měsíčně. Služby se liší funkcemi, Ecomail počet e‑mailů neomezuje, SmartEmailing limit v ceníku neuvádí, Emailkampane.cz a Mailchimp ho mají vyšší. Zdarma je Ecomail do 200, Mailchimp do 250 a Emailkampane.cz do 500 kontaktů. Mailchimp se u tarifu Essentials platí jen měsíčně, jeho ceník v eurech je přepočítaný kurzem ČNB {EURO.toLocaleString("cs-CZ")}&nbsp;Kč a bez slevy 15&nbsp;% na první rok, kterou dává nad 5&nbsp;000 kontaktů.
 			</p>
 		</TilePlay>
 	);

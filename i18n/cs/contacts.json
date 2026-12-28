@@ -3,12 +3,15 @@
 		"Statuses the import doesn't know: {0}. Contacts with them come in as dormant and get no emails.": "Tyto stavy import nezná: {0}. Kontakty s nimi nahrajeme jako spící, takže jim žádný e‑mail nepřijde.",
 		"row": "řádek",
 		"rows": "řádků",
-		"Drop a CSV file": "Přetáhněte sem soubor CSV",
+		"Drop a CSV or ZIP file": "Přetáhněte sem soubor CSV nebo ZIP",
 		"This file is over {0} MB: split it in parts": "Soubor má víc než {0} MB, rozdělte ho na části",
 		"This file has no rows": "Soubor neobsahuje žádné řádky",
+		"This ZIP has no CSV with an email column": "V tomhle ZIPu není žádné CSV se sloupcem s e‑mailem",
+		"This ZIP has several CSV files: unzip it and pick the one with your contacts": "V ZIPu je víc souborů CSV. Rozbalte ho a vyberte ten s kontakty",
+		"Left out, as they never subscribed: {0}": "Vynechali jsme {0} {0|kontakt, který se|kontakty, které se|kontaktů, které se} k odběru nikdy {0|nepřihlásil|nepřihlásily|nepřihlásily}",
 		"An import takes {0} rows at most: split the file in parts": "Najednou jde importovat nejvýš {0} řádků, rozdělte soubor na části",
 		"Could not read this file": "Soubor se nepodařilo přečíst",
-		"Drop a CSV file or choose one": "Přetáhněte sem soubor CSV, nebo ho vyberte",
+		"Drop a CSV or ZIP file, or choose one": "Přetáhněte sem soubor CSV nebo ZIP, nebo ho vyberte",
 		"Up to {0} rows": "Nejvýš {0} řádků",
 		"Drop to read it": "Pusťte ho a načteme ho",
 		"Drop to use this file instead": "Pusťte a použije se tento soubor",
@@ -166,8 +169,12 @@
 		"Back to active": "Zpět mezi aktivní",
 		"en-US": "cs-CZ"
 	},
-	"app/(app)/contacts/actions.js": { "{0} is already a contact": "{0} už v kontaktech je" },
-	"app/(app)/contacts/segments/[id]/loading.js": { "Segments<0/>": "Segmenty<0/>" },
+	"app/(app)/contacts/actions.js": {
+		"{0} is already a contact": "{0} už v kontaktech je"
+	},
+	"app/(app)/contacts/segments/[id]/loading.js": {
+		"Segments<0/>": "Segmenty<0/>"
+	},
 	"app/(app)/contacts/segments/[id]/page.js": {
 		"Segment": "Segment",
 		"No one on your list yet": "V seznamu zatím nikdo není",

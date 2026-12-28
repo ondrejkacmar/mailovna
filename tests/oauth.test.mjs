@@ -317,6 +317,13 @@ before(async () => {
 
 after(() => app?.stop());
 
+test("the site extensions' own tools: the operator's overview is an admin's alone", async () => {
+	const admin = await customer("admin@example.com");
+	const names = async (user) => (await (await connectApp(user)).listTools()).tools.map(({ name }) => name);
+	assert.ok((await names(admin)).includes("get_service_overview"));
+	assert.ok(!(await names(users.stranger)).includes("get_service_overview"));
+});
+
 describe("discovery", () => {
 	test("/mcp answers a request without credentials with a 401 pointing at its protected resource metadata", async () => {
 		const { status, headers, body } = await mcpRequest(null);

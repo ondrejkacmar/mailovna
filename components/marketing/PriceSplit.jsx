@@ -11,7 +11,7 @@ export default function PriceSplit({ rival }) {
 				<Side name={rival.name} price={rival.prices[HEADLINE_SIZE]} note={`S DPH, v ceníku ${formatNetPrice(rival)}`} />
 			</div>
 			<figcaption className="mt-4 text-center text-xs leading-5 text-balance text-muted-foreground">
-				{formatNumber(COMPARED_SIZES[HEADLINE_SIZE])} kontaktů, cena za měsíc při roční platbě.{" "}
+				{formatNumber(COMPARED_SIZES[HEADLINE_SIZE])} kontaktů, cena za měsíc {rival.isMonthly ? `při roční platbě, u služby ${rival.name} při měsíční` : "při roční platbě"}.{" "}
 				<a href={rival.href} target="_blank" rel="nofollow noopener" className="underline underline-offset-4 hover:text-foreground">
 					Ceník služby {rival.name}
 				</a>{" "}
