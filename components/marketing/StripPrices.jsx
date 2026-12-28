@@ -1,12 +1,19 @@
 import Link from "next/link";
 import PriceCells from "@/components/marketing/PriceCells";
 import { COMPARISONS_PATH } from "@/lib/marketing/comparisons";
-import { COMPARED_AT, COMPARED_SIZES, HEADLINE_SIZE, RIVALS, formatNetPrice, formatNumber, getComparedPlan, getYearlyMonth } from "@/lib/marketing/prices";
+import { COMPARED_AT, COMPARED_SIZES, HEADLINE_SIZE, RIVALS, formatNetPrice, formatNumber, getComparedPlan, getSaving, getYearlyMonth } from "@/lib/marketing/prices";
 
 const plan = getComparedPlan(HEADLINE_SIZE);
 const contacts = formatNumber(COMPARED_SIZES[HEADLINE_SIZE]);
+const savings = RIVALS.map((rival) => getSaving(rival));
 const SERVICES = [
-	{ name: "Mailovna", price: Math.round(getYearlyMonth(plan)), note: "konečná cena", isOurs: true },
+	{
+		name: "Mailovna",
+		price: Math.round(getYearlyMonth(plan)),
+		note: "konečná cena",
+		wideNote: <>o&nbsp;{Math.min(...savings)} až {Math.max(...savings)}&nbsp;% levněji<br />než ostatní</>,
+		isOurs: true,
+	},
 	...RIVALS.map((rival) => ({ name: rival.name, price: rival.prices[HEADLINE_SIZE], note: formatNetPrice(rival) })).sort((a, b) => a.price - b.price),
 ];
 
