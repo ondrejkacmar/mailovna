@@ -99,6 +99,10 @@ function rewriteTo(request, pathname) {
 }
 
 export async function proxy(request) {
+	return siteExtensions.onProxyResponse(request, await route(request));
+}
+
+async function route(request) {
 	const { pathname } = request.nextUrl;
 	if (pathname.startsWith(BOTID_PATH_PREFIX)) return NextResponse.next();
 

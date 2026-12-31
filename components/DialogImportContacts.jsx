@@ -157,13 +157,13 @@ export default function DialogImportContacts({
 		} catch {
 			return void toast.error("Could not read this file");
 		}
-		const { problem, rows: data, headers, neverSubscribed } = read;
+		const { problem, rows: data, headers, neverSubscribed, isStatusMissing } = read;
 		if (problem) return void toast.error(FILE_PROBLEMS[problem]);
 		if (data.length > MAX_IMPORT_ROWS) {
 			return void toast.error(`An import takes ${formatNumber(MAX_IMPORT_ROWS)} rows at most: split the file in parts`);
 		}
 		setFile(selected);
-		setParsed({ rows: data, neverSubscribed });
+		setParsed({ rows: data, neverSubscribed, isStatusMissing });
 		// The account's fields are shared by its newsletters: a team's members map columns to them, and leave the others out.
 		const planned = planColumns(headers, fields, data);
 		setPlan(canCreateFields ? planned : planned.map((item) => (item.target.startsWith("new:") ? { ...item, target: "skip" } : item)));
@@ -243,6 +243,11 @@ export default function DialogImportContacts({
 				{parsed.neverSubscribed > 0 && (
 					<p className="rounded-lg bg-muted px-3 py-2 text-sm text-pretty text-muted-foreground">
 						{`Left out, as they never subscribed: ${formatNumber(parsed.neverSubscribed)}`}
+					</p>
+				)}
+				{mode === "file" && parsed.isStatusMissing && (
+					<p className="rounded-lg bg-amber-500/10 px-3 py-2 text-sm text-pretty text-amber-700 dark:text-amber-400">
+						{"This file doesn't say who unsubscribed from a list. In SmartEmailing, export the contacts in your list, with the Status field."}
 					</p>
 				)}
 				{mode === "file" && unknownStatuses.count > 0 && (

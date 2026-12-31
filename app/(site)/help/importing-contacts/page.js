@@ -47,6 +47,58 @@ export default function ImportingContactsPage() {
 				works too, but only brings email and status.
 			</p>
 
+			<h2 id="ecomail">From Ecomail</h2>
+			<ol>
+				<li>In Ecomail, open Kontakty and pick your list. Switch to the tab Všechny, so people who unsubscribed come along too.</li>
+				<li>Click Exportovat seznam. Ecomail emails you a link to the CSV file once it&apos;s ready.</li>
+				<li>
+					On the <LinkApp href="/contacts">Contacts page</LinkApp>, click Add contacts, pick Import a CSV and drop the file there as it is.
+				</li>
+			</ol>
+			<p>
+				Active contacts come in as active, unsubscribed ones stay unsubscribed, and returned ones and spam complaints get no emails
+				either. Unconfirmed contacts come in as dormant. Names, tags, signup dates and your own fields come along, and so does the first
+				name as a greeting has it, in the field Oslovení. What Ecomail works out by itself, like gender, name day and rating, is left
+				out unless you pick it. Opens and clicks aren&apos;t in its export.
+			</p>
+
+			<h2 id="smartemailing">From SmartEmailing</h2>
+			<ol>
+				<li>In SmartEmailing, open Kontakty a seznamy, Exporty, and click Nový export.</li>
+				<li>
+					Pick Kontakty ve vybraných seznamech, then your list, and leave the contacts in every status. Exporting all contacts at once
+					doesn&apos;t say who unsubscribed from a list.
+				</li>
+				<li>Among the fields, pick them all, or at least E-mail, Křestní jméno, Status and Vrácený. Pick UTF-8 as the format.</li>
+				<li>
+					Download the CSV file. On the <LinkApp href="/contacts">Contacts page</LinkApp>, click Add contacts, pick Import a CSV and drop it
+					there as it is.
+				</li>
+			</ol>
+			<p>
+				Unsubscribed contacts stay unsubscribed, and so do the ones on the blacklist. Returned ones stay bounced. Someone who left one of
+				the lists you export stays out, even if they&apos;re still on another. Names, signup dates, the last open and click and your own
+				fields come along, and so does the first name as a greeting has it, in the field Oslovení.
+			</p>
+
+			<h2 id="emailkampane">From Emailkampane.cz</h2>
+			<ol>
+				<li>In Emailkampane.cz, open Kontakty, Adresář všech kontaktů, and click Segmentace &amp; Export, then Export.</li>
+				<li>Pick vše, všechny atributy kontaktů and UTF-8, and click Exportovat data.</li>
+				<li>
+					On the <LinkApp href="/contacts">Contacts page</LinkApp>, click Add contacts, pick Import a CSV and drop the file there as it is.
+				</li>
+				<li>
+					If you have any returned contacts, open Kontakty, Nedoručitelné kontakty, export them the same way and import that file too.
+				</li>
+			</ol>
+			<p>
+				Active contacts come in as active and unsubscribed ones stay unsubscribed. Someone who left one of your groups stays out, even
+				if they&apos;re still in another. Names and your own fields come along, and so does the first name as a greeting has it, in the
+				field Oslovení. The file from Exportovat odhlášené kontakty works too, as long as you keep its name: it&apos;s the only thing
+				that says those people unsubscribed.
+			</p>
+
 			<h2 id="mailchimp">From Mailchimp</h2>
 			<ol>
 				<li>In Mailchimp, open Audience and click Export audience, then Export CSV. Only the account&apos;s owner and admins can.</li>

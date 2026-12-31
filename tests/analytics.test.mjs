@@ -74,3 +74,23 @@ test("a browser that turned measuring off counts as one without consent and isn'
 	assert.equal(readVisitorId(cookies), null);
 	assert.ok(!isMeasuringOff("mailovna_measuring="));
 });
+
+test("the operator's own address turns measuring off for a day, on the app's host alone", async (t) => {
+	const { NextRequest, NextResponse } = await import("next/server");
+	const { skipOwnVisits } = await import("../lib/marketing/own-visits.js");
+	const before = { APP_URL: process.env.APP_URL, MAILOVNA_OWN_IPS: process.env.MAILOVNA_OWN_IPS };
+	t.after(() => Object.entries(before).forEach(([name, value]) => (value === undefined ? delete process.env[name] : (process.env[name] = value))));
+	Object.assign(process.env, { APP_URL: "https://app.example.com", MAILOVNA_OWN_IPS: "192.0.2.1, 192.0.2.2" });
+	const visit = ({ ip = "192.0.2.2", host = "app.example.com", path = "/", cookie = "" } = {}) =>
+		skipOwnVisits(new NextRequest(`https://${host}${path}`, { headers: { host, cookie, "x-forwarded-for": ip } }), NextResponse.next()).cookies.get("mailovna_measuring");
+	assert.equal(visit().value, "off");
+	assert.equal(visit().maxAge, 86_400);
+	assert.equal(visit({ ip: "192.0.2.3" }), undefined);
+	assert.equal(visit({ ip: "192.0.2.3, 192.0.2.2" }), undefined);
+	assert.equal(visit({ host: "news.example.com" }), undefined);
+	assert.equal(visit({ path: "/api/health" }), undefined);
+	// Turned off for a year already: a day wouldn't be longer.
+	assert.equal(visit({ cookie: "mailovna_measuring=off" }), undefined);
+	process.env.MAILOVNA_OWN_IPS = "";
+	assert.equal(visit(), undefined);
+});

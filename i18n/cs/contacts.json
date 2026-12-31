@@ -1,5 +1,6 @@
 {
 	"components/DialogImportContacts.jsx": {
+		"This file doesn't say who unsubscribed from a list. In SmartEmailing, export the contacts in your list, with the Status field.": "Z tohoto souboru se nepozná, kdo se odhlásil z jednotlivého seznamu. Ve SmartEmailingu radši exportujte Kontakty ve vybraných seznamech s polem Status.",
 		"Statuses the import doesn't know: {0}. Contacts with them come in as dormant and get no emails.": "Tyto stavy import nezná: {0}. Kontakty s nimi nahrajeme jako spící, takže jim žádný e‑mail nepřijde.",
 		"row": "řádek",
 		"rows": "řádků",
